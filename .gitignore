@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.build/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Editor / tools
+.obsidian/
+.claude/
+*.bkp
+*.dtmp
+
+# Data — keep the law JSON files, ignore the rest
+backend/data/*
+!backend/data/.gitkeep
+!backend/data/*.json
+
+# Source PDFs (large, not for git)
+manuals/
+
+# Temp / scratch
+temp/
+markdown/
+claude_code/
