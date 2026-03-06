@@ -1,0 +1,11 @@
+# Direct runtime dependencies, pinned to the versions tested locally.
+# Transitive packages (starlette, anyio, certifi, ...) resolve from these.
+argon2-cffi==25.1.0
+boto3==1.43.6
+fastapi==0.136.1
+itsdangerous==2.2.0
+psycopg2-binary==2.9.12
+pydantic==2.13.4
+PyMuPDF==1.27.2.3
+python-dotenv==1.2.2
+uvicorn==0.46.0
