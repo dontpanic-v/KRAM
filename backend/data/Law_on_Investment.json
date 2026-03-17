@@ -1,0 +1,1661 @@
+[
+  {
+    "chunk_index": 2723,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "General",
+    "page_number": 1,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Unofficial translation by the CDC \n \n 1"
+      },
+      {
+        "type": "text",
+        "content": "LAW"
+      },
+      {
+        "type": "text",
+        "content": "ON"
+      },
+      {
+        "type": "text",
+        "content": "INVESTMENT OF THE KINGDOM OF CAMBODIA"
+      }
+    ]
+  },
+  {
+    "chunk_index": 2724,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Chapter 1",
+    "page_number": 1,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "CHAPTER 1"
+      },
+      {
+        "type": "text",
+        "content": "GENERAL PROVISIONS"
+      }
+    ]
+  },
+  {
+    "chunk_index": 2725,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 1",
+    "page_number": 1,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 1:"
+      },
+      {
+        "type": "text",
+        "content": "This Law aims to establish an open, transparent, predictable and favorable legal framework to attract \nand promote quality, effective and efficient investments by Cambodian nationals or foreigners for \nsocio-economic development in the Kingdom of Cambodia by:"
+      },
+      {
+        "type": "text",
+        "content": "1. Increasing Cambodia's competitiveness so its economic structure may diversify and become"
+      },
+      {
+        "type": "text",
+        "content": "resilient to regional and global crises;"
+      },
+      {
+        "type": "text",
+        "content": "2. Modernizing and increasing the productivity of local industries and strengthening connectivity"
+      },
+      {
+        "type": "text",
+        "content": "with regional and global supply chains by promoting increased capital inflows, and the transfer \nof technology, knowledge and know-how;"
+      },
+      {
+        "type": "text",
+        "content": "3. Establishing an investment incentive regime that is transparent, predictable, non-"
+      },
+      {
+        "type": "text",
+        "content": "discriminatory and competitive that supports socio-economic policies; and"
+      },
+      {
+        "type": "text",
+        "content": "4. Providing protection to investors’ rights and legitimate interests in the Kingdom of Cambodia"
+      },
+      {
+        "type": "text",
+        "content": "through the establishment of a comprehensive and equitable legal framework in line with \nnational interests."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2726,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 2",
+    "page_number": 1,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 2:"
+      },
+      {
+        "type": "text",
+        "content": "This Law applies to all Qualified Investment Projects, Expanded Qualified Investment Projects and \nGuaranteed Investment Projects registered with the Council for the Development of Cambodia or \nMunicipal-Provincial Investment Sub-Committees."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2727,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 3",
+    "page_number": 1,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 3:"
+      },
+      {
+        "type": "text",
+        "content": "The terms used in this Law are defined as follows:"
+      },
+      {
+        "type": "text",
+        "content": "\"Investment Project\" refers to a Qualified Investment Project, an Expanded Qualified Investment \nProject or a Guaranteed Investment Project."
+      },
+      {
+        "type": "text",
+        "content": "\"Qualified Investment Project\" abbreviated as \"QIP\" refers to an investment project that has received \na registration certificate from the Council for the Development of Cambodia or a Municipal-Provincial \nInvestment Sub-Committee."
+      },
+      {
+        "type": "text",
+        "content": "\"Export Qualified Investment Project\" refers to a QIP that sells or transfers any proportion of its \nproducts to purchasers or recipients outside the Kingdom of Cambodia."
+      },
+      {
+        "type": "text",
+        "content": "\"Supporting Industry Qualified Investment Project\" refers to a QIP in which any proportion of its \nproducts is supplied to export industries."
+      },
+      {
+        "type": "text",
+        "content": "\"Domestically Oriented Qualified Investment Project\" refers to a QIP that does not export."
+      },
+      {
+        "type": "text",
+        "content": "\"Expanded Qualified Investment Project\" abbreviated as \"EQIP\" refers to an expansion of a QIP in \nany form, including expansion of existing production, expansion through product line diversification \nwithin the same lines, expansion through the use of new technologies that enhance productivity or"
+      },
+      {
+        "type": "text",
+        "content": "Unofficial translation by the CDC \n \n 2"
+      },
+      {
+        "type": "text",
+        "content": "protect the environment, expansion of infrastructure to serve basic telecommunications services, or \nexpansion in any other forms to be determined by the Sub-Decree."
+      },
+      {
+        "type": "text",
+        "content": "\"Guaranteed Investment Project\" abbreviated as \"GIP\" refers to an investment project registered \nwith the Council for the Development of Cambodia or a Municipal-Provincial Investment Sub-\nCommittee, and being clearly mentioned as a GIP not eligible for tax incentives."
+      },
+      {
+        "type": "text",
+        "content": "\"Working Day\" refers to a calendar day which is an official working day of the Royal Government of \nCambodia."
+      },
+      {
+        "type": "text",
+        "content": "\"Production Inputs\" refer to raw materials, semi-finished products and production accessories, and \ngoods that are transformed in the production process, except for petroleum products and spare parts \nfor motor vehicles."
+      },
+      {
+        "type": "text",
+        "content": "\"Cambodian Legal Entity\" refers to a company that has a place of business and is registered in the \nKingdom of Cambodia, whose 51 (fifty-one) percent or more of its shares are held by persons of \nCambodian nationality."
+      },
+      {
+        "type": "text",
+        "content": "\"Construction Equipment\" refers to equipment that is assembled, made or produced to be used in or \naffixed to a construction to increase quality, comfort and ease of use, namely lamps, electric wires, \nfiber optic cables, sinks, faucets, bathtubs, elevators/escalators and pipes, except for air conditioners. \nThe import of air conditioners for investment activities or projects in any sector will receive specific \nincentives to be stipulated in the Law on Financial Management or the Sub-Decree."
+      },
+      {
+        "type": "text",
+        "content": "\"Person\" refers to a natural person or a legal entity."
+      },
+      {
+        "type": "text",
+        "content": "\"Registration Certificate\" refers to the certificate issued by the Council for the Development of \nCambodia or a Municipal-Provincial Investment Sub-Committee recognizing the investment project."
+      },
+      {
+        "type": "text",
+        "content": "“Investor\" refers to a person carrying out an investment project registered with the Council for the \nDevelopment of Cambodia or a Municipal-Provincial Investment Sub-Committee."
+      },
+      {
+        "type": "text",
+        "content": "\"Investment Activity\" refers to a business activity in the Kingdom of Cambodia that is established, \nacquired, sold, transferred, expanded or merged and authorized in writing by the institution in charge \nin accordance with the laws and regulations in force."
+      },
+      {
+        "type": "text",
+        "content": "\"Investment Project Application\" refers to an application submitted by a person to the Council for \nthe Development of Cambodia or a Municipal-Provincial Investment Sub-Committee for establishing \na QIP and a GIP. This application may include one or more phases, including a QIP expansion \napplication."
+      },
+      {
+        "type": "text",
+        "content": "\"Production Equipment\" refers to heavy machinery, machine tools and other equipment used \nsubstantially in the production chain, except motor vehicles. The import of motor vehicles for \ninvestment activities or projects in any sector will receive specific incentives to be stipulated in the \nLaw on Financial Management or the Sub-Decree."
+      },
+      {
+        "type": "text",
+        "content": "\"Construction Material\" refers to construction items wholly converted or used in construction \nincluding the Construction Equipment of a QIP used to carry out its investment activities in the initial \nconstruction phase or expansion."
+      },
+      {
+        "type": "text",
+        "content": "Construction Material, Construction Equipment and Production Equipment as stated in this Article \nshall meet technical standards and quantities relevant to the Investment Project."
+      },
+      {
+        "type": "text",
+        "content": "\"Applicant\" refers to a person who applies for registration of an investment project with the Council \nfor the Development of Cambodia or a Municipal -Provincial Investment Sub-Committee."
+      },
+      {
+        "type": "text",
+        "content": "\"Sub-Decree\" refers to the Sub-Decree on the Implementation of the Law on Investment of the \nKingdom of Cambodia."
+      },
+      {
+        "type": "text",
+        "content": "Unofficial translation by the CDC \n \n 3"
+      }
+    ]
+  },
+  {
+    "chunk_index": 2728,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Chapter 2",
+    "page_number": 3,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "CHAPTER 2"
+      },
+      {
+        "type": "text",
+        "content": "THE COUNCIL FOR THE DEVELOPMENT OF CAMBODIA"
+      }
+    ]
+  },
+  {
+    "chunk_index": 2729,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 4",
+    "page_number": 3,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 4:"
+      },
+      {
+        "type": "text",
+        "content": "The Council for the Development of Cambodia abbreviated as “CDC” shall be established as an \nexecutive body acting as the “Etat-Major” and One-Stop Service of the Royal Government of \nCambodia responsible for overseeing and managing development cooperation, private investment, \nand special economic zones."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2730,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 5",
+    "page_number": 3,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 5:"
+      },
+      {
+        "type": "text",
+        "content": "The CDC is chaired by the Prime Minister and includes one or several vice-chairpersons and members \nas necessary. To ensure effective implementation of the missions stipulated in Article 4 of this Law, \nthe Prime Minister may at his sole discretion delegate his authority to a member of the Royal \nGovernment or CDC management to undertake his duties to a certain extent or in any activities of the \nCDC. Such delegation includes management and use of budget and human resources in compliance \nwith the laws and regulations in force."
+      },
+      {
+        "type": "text",
+        "content": "The appointment of the members of the CDC shall be made by Royal Decree."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2731,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 6",
+    "page_number": 3,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 6:"
+      },
+      {
+        "type": "text",
+        "content": "The CDC has the following organizational structure:"
+      },
+      {
+        "type": "text",
+        "content": "- \n General Secretariat of the CDC;"
+      },
+      {
+        "type": "text",
+        "content": "- \n Cambodian Cooperation Development Board abbreviated as “CCDB”; and"
+      },
+      {
+        "type": "text",
+        "content": "- \n Cambodian Investment Board abbreviated as “CIB”;"
+      },
+      {
+        "type": "text",
+        "content": "The General Secretariats of the CDC, CCDB, and CIB shall each be led by one Secretary General assisted \nby Deputy Secretaries General as deemed necessary."
+      },
+      {
+        "type": "text",
+        "content": "The CDC may establish additional structures or mechanisms by the Sub-Decree as deemed necessary."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2732,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 7",
+    "page_number": 3,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 7:"
+      },
+      {
+        "type": "text",
+        "content": "The CDC has its separate budget under the national budget, and civil servants and employees under \ncontract in compliance with laws and regulations in force."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2733,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 8",
+    "page_number": 3,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 8:"
+      },
+      {
+        "type": "text",
+        "content": "The organization and functioning of the CDC shall be determined by Royal Decree."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2734,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Chapter 3",
+    "page_number": 3,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "CHAPTER 3"
+      },
+      {
+        "type": "text",
+        "content": "INVESTMENT MECHANISM AT MUNICIPAL-PROVINCIAL LEVEL"
+      }
+    ]
+  },
+  {
+    "chunk_index": 2735,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 9",
+    "page_number": 3,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 9:"
+      },
+      {
+        "type": "text",
+        "content": "To enhance the effectiveness of services rendered to Investors, the review and approval of private \ninvestments and settlement of disputes related to investment projects shall be delegated to \nmunicipal-provincial administrations in accordance with a decision of the Royal Government to \nestablish Municipal-Provincial Investment Sub-Committees as the “Etat-Major” of the municipal-\nprovincial administrations. Rights, authorities, size of investments, and the organization and \nfunctioning of Municipal-Provincial Investment Sub-Committees shall be determined by a separate \nSub-Decree."
+      },
+      {
+        "type": "text",
+        "content": "Unofficial translation by the CDC \n \n 4"
+      }
+    ]
+  },
+  {
+    "chunk_index": 2736,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Chapter 4",
+    "page_number": 4,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "CHAPTER 4"
+      },
+      {
+        "type": "text",
+        "content": "REGISTRATION AND IMPLEMENTATION OF INVESTMENT PROJECTS"
+      }
+    ]
+  },
+  {
+    "chunk_index": 2737,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 10",
+    "page_number": 4,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 10:"
+      },
+      {
+        "type": "text",
+        "content": "Any person who wishes to implement a QIP, EQIP, or GIP shall submit a written application to the CDC \nor a Municipal-Provincial Investment Sub-Committee."
+      },
+      {
+        "type": "text",
+        "content": "The Investment Project Application may be made through information technology platforms."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2738,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 11",
+    "page_number": 4,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 11:"
+      },
+      {
+        "type": "text",
+        "content": "The Investment Project Application shall be accompanied by information to be specified in the Sub-\nDecree."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2739,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 12",
+    "page_number": 4,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 12:"
+      },
+      {
+        "type": "text",
+        "content": "Upon receipt of the Investment Project Application, the CDC shall review and make a decision on the \napplication through the One-Stop Service mechanism."
+      },
+      {
+        "type": "text",
+        "content": "The One-Stop Service mechanism stipulated in paragraph 1 of this Article is the mechanism for \nreviewing and deciding on the Investment Project Application by representatives of relevant ministries \nand institutions seconded to the CDC according to the assignment and delegation of authority from \nthe head of relevant ministries and institutions under the coordination of the CDC."
+      },
+      {
+        "type": "text",
+        "content": "If the proposed Investment Project is not on the Negative List, to be determined separately by the \nSub-Decree, the CDC shall issue the Registration Certificate to the Applicant within 20 (twenty) \nWorking Days."
+      },
+      {
+        "type": "text",
+        "content": "The Registration Certificate shall be affixed with a barcode with identification number or QR code or \nother technology that contains preliminary data related to the registered Investment Project for the \nbenefit of other registrations and the implementation of the Investment Project."
+      },
+      {
+        "type": "text",
+        "content": "Relevant ministries and institutions requiring registrations and conducting compliance reviews of the \nInvestment Project implementation shall not require the Applicants or Investors to provide \ndocumentation already included in the barcode with identification number or QR code or other \ntechnology affixed to the Registration Certificate issued by the CDC."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2740,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 13",
+    "page_number": 4,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 13:"
+      },
+      {
+        "type": "text",
+        "content": "Investment Projects that have obtained a Registration Certificate may be implemented automatically \nbut it does not exempt the Investment Project from obtaining other permits as required by the laws \nand regulations in force."
+      },
+      {
+        "type": "text",
+        "content": "All Investment Projects shall be subject to monitoring and inspection through the One-Stop Service \nmechanism coordinated by the CDC to ensure their compliance with the laws and requirements for \nobtaining the Registration Certificate."
+      },
+      {
+        "type": "text",
+        "content": "The person carrying out an Investment Project shall provide a report on the implementation of the \nproject according to the specific schedule set by the CDC. The detailed format of the report template \nshall be determined by the CDC’s guidelines."
+      },
+      {
+        "type": "text",
+        "content": "The provision of the report on the implementation of the Investment Project is not a basis for \nexemption from an on-site inspection if the CDC deems necessary or if there is any complaint from \npersons who claim to have been affected by the implementation of the Investment Project."
+      },
+      {
+        "type": "text",
+        "content": "Unofficial translation by the CDC \n \n 5"
+      }
+    ]
+  },
+  {
+    "chunk_index": 2741,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 14",
+    "page_number": 5,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 14:"
+      },
+      {
+        "type": "text",
+        "content": "The procedures for registration of Investment Project with Municipal-Provincial Investment Sub-\nCommittees shall be determined by a separate Sub-Decree."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2742,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Chapter 5",
+    "page_number": 5,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "CHAPTER 5"
+      },
+      {
+        "type": "text",
+        "content": "INVESTMENT GUARANTEES AND PROTECTION"
+      }
+    ]
+  },
+  {
+    "chunk_index": 2743,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 15",
+    "page_number": 5,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 15:"
+      },
+      {
+        "type": "text",
+        "content": "Investors will be treated without discrimination in relation to restitution, compensation or other \neconomic remedies in the event that their investment suffers losses due to armed conflict, civil \ndisturbance or state of emergency provided that there are laws and policies of the Royal Government \nof Cambodia on any reasonable restitution or compensation."
+      },
+      {
+        "type": "text",
+        "content": "Foreign investors shall not be subject to any discrimination on the basis of foreign nationality, except \nfor land ownership as stipulated in the Constitution of the Kingdom of Cambodia and any other \nregulations in force."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2744,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 16",
+    "page_number": 5,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 16:"
+      },
+      {
+        "type": "text",
+        "content": "The State shall not undertake any nationalization actions which may affect the assets of the Investors \nin the Kingdom of Cambodia."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2745,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 17",
+    "page_number": 5,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 17:"
+      },
+      {
+        "type": "text",
+        "content": "The State shall not undertake any expropriation which may affect, either directly or indirectly, an \napproved Investment Project or undertake any measures similar to expropriation, except for the \npurpose of public interest and that such expropriation shall meet the following conditions:"
+      },
+      {
+        "type": "text",
+        "content": "1. Non-discrimination;"
+      },
+      {
+        "type": "text",
+        "content": "2. Fair and just compensation; and"
+      },
+      {
+        "type": "text",
+        "content": "3. Compliance with the laws and procedures in force for expropriation."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2746,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 18",
+    "page_number": 5,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 18:"
+      },
+      {
+        "type": "text",
+        "content": "The Royal Government of Cambodia shall not fix the price of products or services created or rendered \nby the Investment Project."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2747,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 19",
+    "page_number": 5,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 19:"
+      },
+      {
+        "type": "text",
+        "content": "In accordance with applicable laws and regulations, the Investors are entitled to freely purchase \nforeign currencies and to repatriate those foreign currencies to settle financial obligations associated \nwith their investment through authorized intermediary banks. These transfers include:"
+      },
+      {
+        "type": "text",
+        "content": "1. Capital contributions including initial capital contributions;"
+      },
+      {
+        "type": "text",
+        "content": "2. Income, capital gains, dividends, royalties, license fees, management and technical assistance"
+      },
+      {
+        "type": "text",
+        "content": "fees, interest and other income from investments;"
+      },
+      {
+        "type": "text",
+        "content": "3. Income from total or partial sale or dissolution of the company implementing the Investment"
+      },
+      {
+        "type": "text",
+        "content": "Project;"
+      },
+      {
+        "type": "text",
+        "content": "4. Payment of import and repatriation of both principal and interest of the loan;"
+      },
+      {
+        "type": "text",
+        "content": "5. Payment of compensation in case of civil disturbance, expropriation or confiscation by the"
+      },
+      {
+        "type": "text",
+        "content": "State;"
+      },
+      {
+        "type": "text",
+        "content": "6. Payment arising from the settlement of a dispute by any means including court decisions or"
+      },
+      {
+        "type": "text",
+        "content": "arbitration awards; and"
+      },
+      {
+        "type": "text",
+        "content": "Unofficial translation by the CDC \n \n 6"
+      },
+      {
+        "type": "text",
+        "content": "7. Other income and salary of employees."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2748,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 20",
+    "page_number": 6,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 20:"
+      },
+      {
+        "type": "text",
+        "content": "Investors' intellectual property is protected in accordance with the laws and regulations related to the \nintellectual property of the Kingdom of Cambodia."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2749,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 21",
+    "page_number": 6,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 21:"
+      },
+      {
+        "type": "text",
+        "content": "Investors' ownership of land for the purpose of implementing Investment Projects is granted only to \npersons of Cambodian nationality in accordance with the laws and regulations in force."
+      },
+      {
+        "type": "text",
+        "content": "Investors have the right to use land through economic land concessions or perpetual leases or leases \nfor a fixed duration in accordance with the laws and regulations in force."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2750,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 22",
+    "page_number": 6,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 22:"
+      },
+      {
+        "type": "text",
+        "content": "A person who is considered as an Investor pursuant to this Law has the following rights:"
+      },
+      {
+        "type": "text",
+        "content": "1. The right to hire foreign employees to manage or operate an Investment Project within a"
+      },
+      {
+        "type": "text",
+        "content": "quota not exceeding the number stipulated by the laws and regulations in force in the event \nthat it is not possible to find qualified Cambodian employees to manage or operate the \nInvestment Project. The permission to hire foreign employees is based on current \ncircumstances and is not permanent."
+      },
+      {
+        "type": "text",
+        "content": "2. The right to obtain a temporary long-term stay permit for oneself, spouse and children who"
+      },
+      {
+        "type": "text",
+        "content": "are minors during the period when the Investment Project is operating."
+      },
+      {
+        "type": "text",
+        "content": "3. The right to request temporary long-term stay permits for foreign employees and their"
+      },
+      {
+        "type": "text",
+        "content": "spouses and children who are minors during the valid period of the employment contract."
+      },
+      {
+        "type": "text",
+        "content": "4. The right to obtain a work permit and employment book for oneself and foreign employees."
+      },
+      {
+        "type": "text",
+        "content": "The CDC or the Municipal-Provincial Investment Sub-Committee shall issue a letter to certify the \ninvestment status for the persons involved in the Investment Project at the request of the Investor to \nbe used for applying for a temporary long-term stay permit, work permit, employment book and other \nnecessary purposes in accordance with the procedures in force."
+      },
+      {
+        "type": "text",
+        "content": "Special procedures for applying for work permits and employment books as stated in this Article shall \nbe set out in the joint Prakas between the CDC and the Ministry in charge of Labor."
+      },
+      {
+        "type": "text",
+        "content": "Formalities and special procedures for applying for a temporary long-term stay permit as stated in this \nArticle shall be determined by a separate Sub-Decree."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2751,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 23",
+    "page_number": 6,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 23:"
+      },
+      {
+        "type": "text",
+        "content": "The Investor is entitled to receive after-care services for the Investment Project registered with the \nCDC or a Municipal-Provincial Investment Sub-Committee."
+      },
+      {
+        "type": "text",
+        "content": "Conditions, formalities and procedures for providing after-care services for the Investment Project as \nstated in paragraph 1 of this Article shall be determined by the Sub-Decree."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2752,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Chapter 6",
+    "page_number": 6,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "CHAPTER 6"
+      },
+      {
+        "type": "text",
+        "content": "INVESTMENT INCENTIVES"
+      }
+    ]
+  },
+  {
+    "chunk_index": 2753,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 24",
+    "page_number": 6,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 24:"
+      },
+      {
+        "type": "text",
+        "content": "The following investment sectors and activities are entitled to investment incentives:"
+      },
+      {
+        "type": "text",
+        "content": "1. High-tech industries involving innovation or research and development;"
+      },
+      {
+        "type": "text",
+        "content": "2. Innovative or highly competitive new industries or manufacturing with high added value;"
+      },
+      {
+        "type": "text",
+        "content": "Unofficial translation by the CDC \n \n 7"
+      },
+      {
+        "type": "text",
+        "content": "3. Industries supplying regional and global production chains;"
+      },
+      {
+        "type": "text",
+        "content": "4. Industries supporting agriculture, tourism, manufacturing, regional and global production"
+      },
+      {
+        "type": "text",
+        "content": "chains and supply chains;"
+      },
+      {
+        "type": "text",
+        "content": "5. Electrical and electronic industries;"
+      },
+      {
+        "type": "text",
+        "content": "6. Spare parts, assembly and installation industries;"
+      },
+      {
+        "type": "text",
+        "content": "7. Mechanical and machinery industries;"
+      },
+      {
+        "type": "text",
+        "content": "8. Agriculture, agro-industry, agro-processing industry and food processing industries serving"
+      },
+      {
+        "type": "text",
+        "content": "the domestic market or export;"
+      },
+      {
+        "type": "text",
+        "content": "9. Small and medium-sized enterprises in priority sectors and small and medium-sized enterprise"
+      },
+      {
+        "type": "text",
+        "content": "cluster development, industrial parks, and science, technology and innovation parks;"
+      },
+      {
+        "type": "text",
+        "content": "10. Tourism and tourism-related activities;"
+      },
+      {
+        "type": "text",
+        "content": "11. Special economic zones;"
+      },
+      {
+        "type": "text",
+        "content": "12. Digital industries;"
+      },
+      {
+        "type": "text",
+        "content": "13. Education, vocational training and productivity promotion;"
+      },
+      {
+        "type": "text",
+        "content": "14. Health;"
+      },
+      {
+        "type": "text",
+        "content": "15. Physical infrastructure;"
+      },
+      {
+        "type": "text",
+        "content": "16. Logistics;"
+      },
+      {
+        "type": "text",
+        "content": "17. Environmental management and protection, and biodiversity conservation and the circular"
+      },
+      {
+        "type": "text",
+        "content": "economy;"
+      },
+      {
+        "type": "text",
+        "content": "18. Green energy, technology contributing to climate change adaptation and mitigation;"
+      },
+      {
+        "type": "text",
+        "content": "19. Other sectors and investment activities not listed by this Law deemed by the Royal"
+      },
+      {
+        "type": "text",
+        "content": "Government of Cambodia to have potential for socio-economic development."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2754,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 25",
+    "page_number": 7,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 25:"
+      },
+      {
+        "type": "text",
+        "content": "The sectors and investment activities listed in Article 24 of this Law that are not on the Negative List \nshall receive basic tax and/or customs duties incentives in whole or in part after obtaining the \nRegistration Certificate certifying the QIP status."
+      },
+      {
+        "type": "text",
+        "content": "The sectors and investment activities listed in Article 24 of this Law that are not entitled to both tax \nand customs duties incentives will be stipulated in the Negative List of the Sub-Decree."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2755,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 26",
+    "page_number": 7,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 26:"
+      },
+      {
+        "type": "text",
+        "content": "Investment activities registered as QIP are entitled to choose basic incentives under the following two \noptions:"
+      },
+      {
+        "type": "text",
+        "content": "1. Option 1:"
+      },
+      {
+        "type": "text",
+        "content": "o Income Tax exemption for 3 (three) to 9 (nine) years, depending on the sector and"
+      },
+      {
+        "type": "text",
+        "content": "investment activities, from the time of earning its first income. Sectors and \ninvestment activities, as well as the period of income tax exemption, shall be \ndetermined in the law on financial management and/or the Sub-Decree. After the \nincome tax exemption period has expired, the QIP is entitled to paying income \ntax at a progressive rate proportional to the total tax due as follows:"
+      },
+      {
+        "type": "text",
+        "content": "• \n25 (twenty-five) percent for the first 2 (two) years;"
+      },
+      {
+        "type": "text",
+        "content": "• \n50 (fifty) percent for the next 2 (two) years; and"
+      },
+      {
+        "type": "text",
+        "content": "Unofficial translation by the CDC \n \n 8"
+      },
+      {
+        "type": "text",
+        "content": "• \n75 (seventy-five) percent for the last 2 (two) years."
+      },
+      {
+        "type": "text",
+        "content": "o Prepayment Tax exemption during income tax exemption period;"
+      },
+      {
+        "type": "text",
+        "content": "o Minimum Tax exemption provided that an independent audit report has been"
+      },
+      {
+        "type": "text",
+        "content": "carried out;"
+      },
+      {
+        "type": "text",
+        "content": "o Export Tax exemption, unless otherwise provided in other laws and regulations;"
+      },
+      {
+        "type": "text",
+        "content": "or"
+      },
+      {
+        "type": "text",
+        "content": "2. Option 2:"
+      },
+      {
+        "type": "text",
+        "content": "o Deduction of capital expenditure through special depreciation as stated in the tax"
+      },
+      {
+        "type": "text",
+        "content": "regulations in force;"
+      },
+      {
+        "type": "text",
+        "content": "o Eligibility of deducting up to 200 (two hundred) percent of specific expenses"
+      },
+      {
+        "type": "text",
+        "content": "incurred for up to 9 (nine) years. Sectors and investment activities, specific \nexpenses, as well as the deductible period, shall be determined in the Law on \nFinancial Management and/or the Sub-Decree;"
+      },
+      {
+        "type": "text",
+        "content": "o Prepayment Tax exemption for a specific period of time based on sectors and"
+      },
+      {
+        "type": "text",
+        "content": "investment activities to be determined in the Law on Financial Management \nand/or the Sub-Decree;"
+      },
+      {
+        "type": "text",
+        "content": "o Minimum Tax exemption provided that an independent audit report has been"
+      },
+      {
+        "type": "text",
+        "content": "carried out;"
+      },
+      {
+        "type": "text",
+        "content": "o Export Tax exemption, unless otherwise provided in other laws and regulations."
+      },
+      {
+        "type": "text",
+        "content": "In addition to the incentives stated in paragraph 1 of this Article:"
+      },
+      {
+        "type": "text",
+        "content": "a. Export QIP and Supporting Industry QIP are entitled to customs duty, special tax"
+      },
+      {
+        "type": "text",
+        "content": "and value-added tax exemption for the import of Construction Material, \nConstruction Equipment, Production Equipment and Production Inputs;"
+      },
+      {
+        "type": "text",
+        "content": "b. Domestically Oriented QIP is entitled to customs duty, special tax and value-"
+      },
+      {
+        "type": "text",
+        "content": "added tax exemption for the import of Construction Material, Construction \nEquipment, and Production Equipment. The incentives for Production Inputs shall \nbe determined in the Law on Financial Management and/or the Sub-Decree."
+      },
+      {
+        "type": "text",
+        "content": "QIP located in special economic zones is entitled to the same incentives and protections as other QIP \nset forth in this Law."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2756,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 27",
+    "page_number": 8,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 27:"
+      },
+      {
+        "type": "text",
+        "content": "In addition to the basic incentives set out in Article 26 of this Law, investment activities registered as \nQIP receive additional incentives as follows:"
+      },
+      {
+        "type": "text",
+        "content": "1. Value-added tax exemption for the purchase of locally made Production Inputs for the"
+      },
+      {
+        "type": "text",
+        "content": "implementation of the QIP."
+      },
+      {
+        "type": "text",
+        "content": "2. Deduction of 150 (one hundred and fifty) percent from the tax base for any of the following"
+      },
+      {
+        "type": "text",
+        "content": "activities:"
+      },
+      {
+        "type": "text",
+        "content": "a. Research, development and innovation;"
+      },
+      {
+        "type": "text",
+        "content": "b. Human resource development through the provision of vocational training and skills"
+      },
+      {
+        "type": "text",
+        "content": "to Cambodian workers/employees;"
+      },
+      {
+        "type": "text",
+        "content": "c. Construction of accommodation, food courts or canteens where reasonably priced"
+      },
+      {
+        "type": "text",
+        "content": "foods are sold, nurseries and other facilities for workers/employees;"
+      },
+      {
+        "type": "text",
+        "content": "d. Upgrade of machinery to serve the production line; and"
+      },
+      {
+        "type": "text",
+        "content": "Unofficial translation by the CDC \n \n 9"
+      },
+      {
+        "type": "text",
+        "content": "e. Provision of welfare for Cambodian workers/employees, such as comfortable means"
+      },
+      {
+        "type": "text",
+        "content": "of transportation to commute from their homes to factories, accommodation, food \ncourts or canteens where foods are sold at reasonable prices, nurseries and other \nfacilities."
+      },
+      {
+        "type": "text",
+        "content": "3. Entitlement to income tax exemption for the Expansion of QIP which will be determined in"
+      },
+      {
+        "type": "text",
+        "content": "the Sub-Decree."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2757,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 28",
+    "page_number": 9,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 28:"
+      },
+      {
+        "type": "text",
+        "content": "In addition to the incentives set out in Article 26 and Article 27 of this Law, any specific sector and \ninvestment activities having high potential to contribute to national economic development may \nreceive specific special incentives to be set out in the Law on Financial Management."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2758,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Chapter 7",
+    "page_number": 9,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "CHAPTER 7"
+      },
+      {
+        "type": "text",
+        "content": "ACQUISITION, SALE OR MERGER OF INVESTMENT PROJECT"
+      }
+    ]
+  },
+  {
+    "chunk_index": 2759,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 29",
+    "page_number": 9,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 29:"
+      },
+      {
+        "type": "text",
+        "content": "Rights, privileges and other entitlements of the QIP may not be transferred to any third party, except \nthe transfer through acquisition, sale and merger of the Investment Project."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2760,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 30",
+    "page_number": 9,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 30:"
+      },
+      {
+        "type": "text",
+        "content": "Investment Project may be acquired, sold or merged without losing the incentives, investment \nguarantee and any obligations attached thereto if the acquisition, sale or merger is done in accordance \nwith applicable laws and regulations and through a written request to the CDC or the Municipal-\nProvincial Investment Sub-Committee, where detailed procedures shall be determined by the Sub-\nDecree."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2761,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Chapter 8",
+    "page_number": 9,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "CHAPTER 8"
+      },
+      {
+        "type": "text",
+        "content": "NULLIFICATION OF INVESTMENT PROJECT"
+      }
+    ]
+  },
+  {
+    "chunk_index": 2762,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 31",
+    "page_number": 9,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 31:"
+      },
+      {
+        "type": "text",
+        "content": "Investment Project may be nullified for any of the following cases:"
+      },
+      {
+        "type": "text",
+        "content": "1. Inability to continue to implement the QIP;"
+      },
+      {
+        "type": "text",
+        "content": "2. Dissolution of the legal entity implementing the QIP;"
+      },
+      {
+        "type": "text",
+        "content": "3. Failure to fulfil the obligations set out in the laws and regulations in force;"
+      },
+      {
+        "type": "text",
+        "content": "4. At the request of the relevant ministries/institutions for the Investment Project which"
+      },
+      {
+        "type": "text",
+        "content": "adversely affects environment or national security or public interests or people’s welfare or \nat the request of the Investor."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2763,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 32",
+    "page_number": 9,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 32:"
+      },
+      {
+        "type": "text",
+        "content": "In the case of nullification under Article 31-1 of this Law, the Investor shall apply for nullification \ndirectly or through an authorized representative to the CDC or the Municipal-Provincial Investment \nSub-Committee. The request shall be signed by the Investor or the authorized representative, stating \nthe reasons for the inability with supporting documents."
+      },
+      {
+        "type": "text",
+        "content": "In the case of nullification due to dissolution under Article 31-2 of this Law, if the dissolution is made \nby voluntary liquidation and dissolution, the Investor shall apply for nullification directly or through \nan authorized representative to the CDC or the Municipal-Provincial Investment Sub-Committee."
+      },
+      {
+        "type": "text",
+        "content": "In the case of nullification due to dissolution under Article 31-2 of this Law, if the dissolution is made \nby a court decision, the Investor shall apply for nullification directly to the CDC or the Municipal-\nProvincial Investment Sub-Committee, enclosing the final court decision and relevant documents of"
+      },
+      {
+        "type": "text",
+        "content": "Unofficial translation by the CDC \n \n 10"
+      },
+      {
+        "type": "text",
+        "content": "dissolution of the legal entity implementing the QIP, as well as a statement of interest with relation \nto the QIP to be nullified."
+      },
+      {
+        "type": "text",
+        "content": "QIP may be nullified at the discretion of the CDC or the Municipal-Provincial Investment Sub-\nCommittee in accordance with the conditions set out in Article 31-3 of this Law."
+      },
+      {
+        "type": "text",
+        "content": "The detailed procedures for nullification by request and nullification by discretion under paragraphs \n1 to 4 of Article 31 of this Law shall be determined by the Sub-Decree."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2764,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 33",
+    "page_number": 10,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 33:"
+      },
+      {
+        "type": "text",
+        "content": "Even if the Investment Project is nullified, the Investor is not exempt from fulfilling tax and other \nobligations."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2765,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 34",
+    "page_number": 10,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 34:"
+      },
+      {
+        "type": "text",
+        "content": "Investors may appeal the nullification of the Investment Project by submitting a written complaint to \nthe CDC or the Municipal-Provincial Investment Sub-Committee in accordance with procedures in \nforce."
+      },
+      {
+        "type": "text",
+        "content": "In case of appeal, the CDC or a Municipal-Provincial Investment Sub-Committee shall make a decision \non such appeal."
+      },
+      {
+        "type": "text",
+        "content": "In case of dissatisfaction with the above decision, the appealing Investor may file a complaint to the \nrelevant court of the Kingdom of Cambodia."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2766,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 35",
+    "page_number": 10,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 35:"
+      },
+      {
+        "type": "text",
+        "content": "If the Investment Project is nullified, the Investor may transfer the residual assets abroad or use them \nin the Kingdom of Cambodia. If the Investment Project used imported Construction Material, \nConstruction Equipment, Production Equipment or Production Inputs with the exemption of customs \nduty, special tax and value-added tax for less than 5 (five) years, the Investor is obliged to pay taxes \non Construction Material, Construction Equipment, Production Equipment and other Production \nInputs, which shall be determined by the Sub-Decree in accordance with the laws and regulations in \nforce."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2767,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Chapter 9",
+    "page_number": 10,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "CHAPTER 9"
+      },
+      {
+        "type": "text",
+        "content": "DISPUTES AND DISPUTE RESOLUTION"
+      }
+    ]
+  },
+  {
+    "chunk_index": 2768,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 36",
+    "page_number": 10,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 36:"
+      },
+      {
+        "type": "text",
+        "content": "Disputes between Investors and Investors related to the Investment Project may be resolved by the \nCDC or Municipal-Provincial Investment Sub-Committees through reconciliation in accordance with \nprocedures in force and upon written request to the CDC or the Municipal-Provincial Investment Sub-\nCommittees by any party to the dispute."
+      },
+      {
+        "type": "text",
+        "content": "Within 30 (thirty) days following receipt of the written request for reconciliation, the CDC or the \nMunicipal-Provincial Investment Sub-Committee shall arrange for reconciliation with Investors and \nother stakeholders, as needed, to find a suitable solution."
+      },
+      {
+        "type": "text",
+        "content": "If the above reconciliation is not successful, the dispute may be resolved through:"
+      },
+      {
+        "type": "text",
+        "content": "1. National or international arbitration with the consent of the disputing parties;"
+      },
+      {
+        "type": "text",
+        "content": "2. Relevant courts of the Kingdom of Cambodia."
+      },
+      {
+        "type": "text",
+        "content": "Unofficial translation by the CDC \n \n 11"
+      }
+    ]
+  },
+  {
+    "chunk_index": 2769,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Chapter 10",
+    "page_number": 11,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "CHAPTER 10"
+      },
+      {
+        "type": "text",
+        "content": "IMPLEMENTATION"
+      }
+    ]
+  },
+  {
+    "chunk_index": 2770,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 37",
+    "page_number": 11,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 37:"
+      },
+      {
+        "type": "text",
+        "content": "Upon the entry into force of this Law, the Royal Government of Cambodia shall issue a Sub-Decree on \nthe Implementation of the Law on Investment of the Kingdom of Cambodia for an effective and \ncomprehensive implementation of the provisions of this Law."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2771,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Chapter 11",
+    "page_number": 11,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "CHAPTER 11"
+      },
+      {
+        "type": "text",
+        "content": "TRANSITIONAL PROVISIONS"
+      }
+    ]
+  },
+  {
+    "chunk_index": 2772,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 38",
+    "page_number": 11,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 38:"
+      },
+      {
+        "type": "text",
+        "content": "The following Sub-Decrees shall remain in full force until they are replaced by new Sub-Decrees or \nlegal instruments:"
+      },
+      {
+        "type": "text",
+        "content": "1. Sub-Decree No. 111 ANK/BK dated 27 September 2005 on the Implementation of the"
+      },
+      {
+        "type": "text",
+        "content": "Amendment to the Law on Investment of the Kingdom of Cambodia;"
+      },
+      {
+        "type": "text",
+        "content": "2. Sub-Decree No. 79 dated 8 June 2021 on the Establishment of Municipal-Provincial"
+      },
+      {
+        "type": "text",
+        "content": "Investment Sub-Committees;"
+      },
+      {
+        "type": "text",
+        "content": "3. Sub-Decree No. 34 ANK/BK dated 23 April 2007 on the Amendment of Section 1, Annex 1 of"
+      },
+      {
+        "type": "text",
+        "content": "Sub-Decree No. 111, dated 27 September 2005, on the Implementation of the Amendment to \nthe Law on Investment of the Kingdom of Cambodia;"
+      },
+      {
+        "type": "text",
+        "content": "4. Sub-Decree No. 60 ANK/BK dated 5 April 2016 on the Organization and Functioning of the"
+      },
+      {
+        "type": "text",
+        "content": "Council for the Development of Cambodia;"
+      },
+      {
+        "type": "text",
+        "content": "5. Sub-Decree No. 33 ANK/BK dated 13 February 2019 on the Revision of Article 15 of Sub-Decree"
+      },
+      {
+        "type": "text",
+        "content": "No. 111, dated 27 September 2005, on the Implementation of the Amendment to the Law on \nInvestment of the Kingdom of Cambodia;"
+      },
+      {
+        "type": "text",
+        "content": "6. Sub-Decree No. 148 ANK/BK dated 29 December 2005 on the Establishment and Management"
+      },
+      {
+        "type": "text",
+        "content": "of Special Economic Zones;"
+      },
+      {
+        "type": "text",
+        "content": "7. Other relevant legal instruments."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2773,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 39",
+    "page_number": 11,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 39:"
+      },
+      {
+        "type": "text",
+        "content": "The CDC shall continue to perform its duties until the promulgation of a Royal Decree on the \nOrganization and Functioning of the Council for the Development of Cambodia."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2774,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 40",
+    "page_number": 11,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 40:"
+      },
+      {
+        "type": "text",
+        "content": "Investments that have received investment incentives and are authorized by the Law on Investment \nof the Kingdom of Cambodia promulgated by Royal Kram No. 03/NS/94 dated 05 August 1994, and \nthe Law on Amendment to the Law on Investment of the Kingdom of Cambodia promulgated by Royal \nKram No. NS/RKM/0303/009 dated 24 March 2003, and other Sub-Decrees are considered as QIPs \nunder this Law and the relevant Sub-Decree."
+      },
+      {
+        "type": "text",
+        "content": "Investments that have not received investment incentives but received investment guarantees and \nare authorized by the Law on Investment of the Kingdom of Cambodia promulgated by Royal Kram \nNo. 03/NS/94 dated 05 August 1994, and the Law on Amendment to the Law on Investment of the \nKingdom of Cambodia promulgated by Royal Kram No. NS/RKM/0303/009 dated 24 March 2003, and \nother Sub-Decrees are considered as GIPs under this Law and the relevant Sub-Decree."
+      },
+      {
+        "type": "text",
+        "content": "QIPs that have been entitled to income tax exemption prior to the promulgation of this Law, shall \ncontinue to receive the incentives for the remaining income tax exemption."
+      },
+      {
+        "type": "text",
+        "content": "Unofficial translation by the CDC \n \n 12"
+      }
+    ]
+  },
+  {
+    "chunk_index": 2775,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Chapter 12",
+    "page_number": 12,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "CHAPTER 12"
+      },
+      {
+        "type": "text",
+        "content": "FINAL PROVISIONS"
+      }
+    ]
+  },
+  {
+    "chunk_index": 2776,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 41",
+    "page_number": 12,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 41:"
+      },
+      {
+        "type": "text",
+        "content": "The Law on Investment of the Kingdom of Cambodia promulgated by Royal Kram No. 03/NS/94 dated \n05 August 1994 and the Law on Amendment to the Law on Investment of the Kingdom of Cambodia \npromulgated by Royal Kram No. NS/RKM/0303/009 dated 24 March 2003 and any other regulations \ncontrary to this Law shall be abrogated."
+      }
+    ]
+  },
+  {
+    "chunk_index": 2777,
+    "law_name": "Law on Investment",
+    "law_code": "INV",
+    "section_title": "Article 42",
+    "page_number": 12,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "Article 42:"
+      },
+      {
+        "type": "text",
+        "content": "This Law shall be promulgated immediately."
+      }
+    ]
+  }
+]
