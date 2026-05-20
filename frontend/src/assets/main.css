@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* class-based dark mode — .dark on any ancestor activates dark: variants */
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans:        'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Deep blue-gold — authoritative legal palette.
+     Every color in the app derives from this block; recolor here only. */
+  --color-brand:        #1B4B8A;
+  --color-brand-dim:    #143D72;
+  --color-brand-soft:   #3A7BD5; /* polygon gradient, light end */
+  --color-brand-deep:   #0E2F5A; /* polygon gradient, dark end */
+
+  --color-bg:           #F5F3EE; /* page — warm off-white */
+  --color-surface:      #FAFAF7; /* input cards */
+  --color-surface-soft: #F0EDE6; /* chips */
+
+  --color-border:       #D4CFC4; /* input outlines, nav rule */
+  --color-border-soft:  #E2DDD4; /* dividers, chips, timeline rail */
+
+  --color-ink:          #1A1A1A; /* primary text */
+  --color-ink-mid:      #3D3D3D; /* timeline steps, shimmer base */
+  --color-ink-muted:    #5C5C5C; /* secondary text */
+  --color-ink-faint:    #9A9590; /* hints, stamps, notes */
+}
