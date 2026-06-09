@@ -1,0 +1,1281 @@
+<script setup>
+import { ref, nextTick, watch, onMounted, onUnmounted } from "vue";
+import { useRouter, useRoute } from "vue-router";
+import { marked } from "marked";
+import DOMPurify from "dompurify";
+import PasteChips from "@/components/PasteChips.vue";
+import Sidebar from "@/components/Sidebar.vue";
+import { auth, logout as doLogout } from "@/auth";
+
+const router = useRouter();
+const route = useRoute();
+const baseUrl = import.meta.env.VITE_API_URL;
+
+const conversations = ref([]);
+const currentConversationId = ref(null);
+const sidebarOpen = ref(true);
+const usage = ref(null);
+
+async function fetchConversations() {
+  try {
+    const resp = await fetch(`${baseUrl}/api/conversations`, {
+      credentials: "include",
+    });
+    if (resp.ok) conversations.value = await resp.json();
+  } catch {
+    /* best-effort */
+  }
+}
+
+async function fetchUsage() {
+  try {
+    const resp = await fetch(`${baseUrl}/api/usage`, {
+      credentials: "include",
+    });
+    if (resp.ok) usage.value = await resp.json();
+  } catch {
+    /* best-effort */
+  }
+}
+
+async function loadConversation(id) {
+  try {
+    const resp = await fetch(`${baseUrl}/api/conversations/${id}`, {
+      credentials: "include",
+    });
+    if (!resp.ok) return false;
+    const data = await resp.json();
+    currentConversationId.value = id;
+    messages.value = data.messages.map((m, i) => ({
+      id: `loaded-${i}`,
+      role: m.role,
+      content: m.content,
+      sources: m.sources || [],
+      usage: m.usage || null,
+      toolGroups: [],
+      toolsExpanded: false,
+      researching: false,
+      researchStart: null,
+      researchSeconds: null,
+      timestamp: null,
+    }));
+    await nextTick();
+    if (mc.value) mc.value.scrollTop = mc.value.scrollHeight;
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+async function selectConversation(id) {
+  if (id === currentConversationId.value) return;
+  if (await loadConversation(id)) {
+    router.replace({ name: "chat", params: { id } });
+  }
+}
+
+function newChat() {
+  currentConversationId.value = null;
+  messages.value = [];
+  userInput.value = "";
+  pastedItems.value = [];
+  inputError.value = "";
+  router.replace({ name: "home" });
+}
+
+async function deleteConversation(id) {
+  try {
+    await fetch(`${baseUrl}/api/conversations/${id}`, {
+      method: "DELETE",
+      credentials: "include",
+    });
+    conversations.value = conversations.value.filter((c) => c.id !== id);
+    if (currentConversationId.value === id) newChat();
+  } catch {
+    /* best-effort */
+  }
+}
+
+const renderMarkdown = (src) => DOMPurify.sanitize(marked(src));
+
+const messages = ref([]);
+const userInput = ref("");
+const mc = ref(null);
+const isLoading = ref(false);
+const wi = ref(null);
+const ci = ref(null);
+
+const INPUT_MAX_PX = 240;
+
+const autoResize = (el) => {
+  if (!el) return;
+  el.style.height = "auto";
+  el.style.height = Math.min(el.scrollHeight, INPUT_MAX_PX) + "px";
+  el.style.overflowY = el.scrollHeight > INPUT_MAX_PX ? "auto" : "hidden";
+};
+
+const onInput = (e) => autoResize(e.target);
+
+const resetInputHeights = async () => {
+  await nextTick();
+  autoResize(wi.value);
+  autoResize(ci.value);
+};
+
+watch(userInput, () => {
+  autoResize(wi.value);
+  autoResize(ci.value);
+  inputError.value = "";
+});
+
+// Long pastes fold into a chip instead of flooding the input. The model
+// still receives the full text; the screen never has to lay it out.
+const PASTE_FOLD_CHARS = 1000;
+const MESSAGE_MAX_CHARS = 200_000;
+const pastedItems = ref([]);
+const inputError = ref("");
+
+// collapse before slicing, or a newline-heavy paste previews as blank
+const pastePreview = (text) => text.replace(/\s+/g, " ").trim().slice(0, 220);
+
+const onPaste = (e) => {
+  const text = e.clipboardData?.getData("text/plain") || "";
+  if (text.length <= PASTE_FOLD_CHARS) return;
+  e.preventDefault();
+  // Standard paste semantics replace the selection; folding to a chip
+  // must not resurrect text the user meant to overwrite.
+  const { selectionStart, selectionEnd, value } = e.target;
+  if (selectionStart !== selectionEnd) {
+    userInput.value = value.slice(0, selectionStart) + value.slice(selectionEnd);
+  }
+  inputError.value = "";
+  pastedItems.value.push({
+    id: Date.now() + Math.random(),
+    text,
+    preview: pastePreview(text),
+  });
+};
+
+const removePasted = (id) => {
+  pastedItems.value = pastedItems.value.filter((p) => p.id !== id);
+  inputError.value = "";
+};
+
+// The viewport never chases the stream. The one scroll happens at send
+// time: the question slides to the top of the screen and the rest of the
+// viewport is reserved for the answer, which fills downward into it.
+const turnMinPx = ref(0);
+
+const placeQuestion = async (id) => {
+  await nextTick();
+  const c = mc.value;
+  const el = document.getElementById("m-" + id);
+  if (!c || !el) return;
+  // Reserve: viewport minus the question itself, its offset, and the gap.
+  turnMinPx.value = Math.max(0, c.clientHeight - el.offsetHeight - 92);
+  await nextTick(); // the reserved min-height must land before we measure
+  const top =
+    el.getBoundingClientRect().top - c.getBoundingClientRect().top + c.scrollTop;
+  c.scrollTo({ top: top - 16, behavior: "smooth" });
+};
+
+// Start typing anywhere and the keystroke lands in the input bar — focusing
+// during keydown means the character itself still gets inserted.
+const onGlobalKeydown = (e) => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key.length !== 1) return; // printable keys only
+  const tag = document.activeElement?.tagName;
+  if (tag === "TEXTAREA" || tag === "INPUT") return;
+  const el = ci.value || wi.value;
+  if (el && !el.disabled) el.focus();
+};
+
+async function awaitPendingResponse(convId) {
+  const msgs = messages.value;
+  if (!msgs.length) return;
+  const last = msgs[msgs.length - 1];
+  if (last.role === "assistant" && last.content && last.usage) return;
+
+  // Ensure there's an assistant bubble to fill
+  let assistantIdx = msgs.length - 1;
+  if (last.role === "user") {
+    messages.value.push({
+      id: "pending-" + Date.now(),
+      role: "assistant",
+      content: "",
+      sources: [],
+      usage: null,
+      toolGroups: [],
+      toolsExpanded: false,
+      researching: false,
+      researchStart: null,
+      researchSeconds: null,
+      timestamp: null,
+    });
+    assistantIdx = messages.value.length - 1;
+  }
+
+  isLoading.value = true;
+  for (let attempt = 0; attempt < 60; attempt++) {
+    await new Promise((r) => setTimeout(r, 1000));
+    if (currentConversationId.value !== convId) break;
+    try {
+      const resp = await fetch(`${baseUrl}/api/conversations/${convId}`, {
+        credentials: "include",
+      });
+      if (!resp.ok) break;
+      const data = await resp.json();
+      const lastMsg = data.messages[data.messages.length - 1];
+      if (lastMsg && lastMsg.role === "assistant") {
+        const msg = messages.value[assistantIdx];
+        if (lastMsg.content) msg.content = lastMsg.content;
+        msg.sources = lastMsg.sources || [];
+        msg.usage = lastMsg.usage || null;
+        if (lastMsg.usage) break;
+      }
+    } catch {
+      break;
+    }
+  }
+  isLoading.value = false;
+}
+
+const onBeforeUnload = (e) => {
+  if (isLoading.value) e.preventDefault();
+};
+
+onMounted(async () => {
+  window.addEventListener("keydown", onGlobalKeydown);
+  window.addEventListener("beforeunload", onBeforeUnload);
+  fetchConversations();
+  fetchUsage();
+  const routeId = route.params.id;
+  if (routeId) {
+    const ok = await loadConversation(routeId);
+    if (!ok) router.replace({ name: "home" });
+    else awaitPendingResponse(routeId);
+  }
+});
+onUnmounted(() => {
+  window.removeEventListener("keydown", onGlobalKeydown);
+  window.removeEventListener("beforeunload", onBeforeUnload);
+  stopTicker();
+});
+
+async function sendMessage() {
+  if (!userInput.value.trim() && pastedItems.value.length === 0) return;
+  if (isLoading.value) return;
+
+  const userMessage = userInput.value.trim();
+  const attachments = pastedItems.value.map((p) => ({
+    preview: p.preview,
+    text: p.text,
+    expanded: false,
+  }));
+  // What the model sees: pasted material first, the typed question after.
+  const fullMessage = [...attachments.map((a) => a.text), userMessage]
+    .filter(Boolean)
+    .join("\n\n");
+
+  // The backend rejects oversized messages with a bare 422; catching it
+  // here turns that into an explanation the user can act on.
+  if (fullMessage.length > MESSAGE_MAX_CHARS) {
+    inputError.value = `Message is ${fullMessage.length.toLocaleString()} characters; the limit is ${MESSAGE_MAX_CHARS.toLocaleString()}. Remove or shorten a pasted item.`;
+    return;
+  }
+  inputError.value = "";
+
+  const userMsgId = Date.now().toString();
+  messages.value.push({
+    id: userMsgId,
+    role: "user",
+    content: userMessage,
+    attachments,
+    fullContent: fullMessage,
+    timestamp: new Date().toISOString(),
+  });
+
+  // The assistant turn goes in immediately — its reserved min-height is
+  // what gives the question room to slide to the top of the screen.
+  messages.value.push({
+    id: (Date.now() + 1).toString(),
+    role: "assistant",
+    content: "",
+    sources: [],
+    toolGroups: [],
+    toolsExpanded: false,
+    researching: false,
+    researchStart: null,
+    researchSeconds: null,
+    usage: null,
+    timestamp: new Date().toISOString(),
+  });
+  const lastIndex = messages.value.length - 1;
+
+  userInput.value = "";
+  pastedItems.value = [];
+  isLoading.value = true;
+  startTicker();
+  await resetInputHeights();
+
+  placeQuestion(userMsgId);
+
+  // Tool events land in the message as they arrive, so the research card
+  // narrates progress in real time.
+  //
+  // Text that arrives mid-research is buffered silently: short bursts are
+  // narration destined for the card, and streaming them would jolt the
+  // screen for a sentence that vanishes moments later. Past this length we
+  // assume it is the actual answer and release it to the normal stream.
+  const NARRATION_MAX = 400;
+  let pending = "";
+
+  const toolStart = (event) => {
+    const step = {
+      toolId: event.tool_id,
+      tool: event.tool,
+      label: (toolLabels[event.tool] || ["Working"])[0],
+      input: event.input || {},
+      status: "running",
+      startTick: tick.value,
+      summary: null,
+    };
+
+    const groups = messages.value[lastIndex].toolGroups;
+    const current = groups[groups.length - 1];
+    if (groupStarters.has(event.tool) || !current) {
+      groups.push({
+        label: step.label,
+        tool: event.tool,
+        input: step.input,
+        status: "running",
+        steps: [step],
+      });
+    } else {
+      current.steps.push(step);
+      current.status = "running";
+    }
+  };
+
+  const toolDone = (event) => {
+    for (const group of messages.value[lastIndex].toolGroups) {
+      const step = group.steps.find((s) => s.toolId === event.tool_id);
+      if (step) {
+        step.status = event.is_error ? "error" : "done";
+        step.summary = event.summary;
+        if (group.steps.every((s) => s.status !== "running"))
+          group.status = "done";
+        break;
+      }
+    }
+  };
+
+  try {
+    const body = { message: fullMessage };
+    if (currentConversationId.value) {
+      body.conversation_id = currentConversationId.value;
+    }
+
+    const response = await fetch(`${baseUrl}/api/chat/stream`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      credentials: "include",
+      body: JSON.stringify(body),
+    });
+
+    if (response.status === 401) {
+      auth.user = null;
+      router.push({ name: "login" });
+      return;
+    }
+    if (!response.ok) throw new Error(`Server error: ${response.status}`);
+
+    const reader = response.body.getReader();
+    const decoder = new TextDecoder();
+    let buffer = "";
+
+    while (true) {
+      const { value, done } = await reader.read();
+      if (done) break;
+
+      buffer += decoder.decode(value, { stream: true });
+      const frames = buffer.split("\n\n");
+      buffer = frames.pop();
+
+      for (const frame of frames) {
+        if (!frame.startsWith("data: ")) continue;
+        const event = JSON.parse(frame.slice(6));
+
+        if (event.type === "conversation_id") {
+          currentConversationId.value = event.conversation_id;
+          router.replace({ name: "chat", params: { id: event.conversation_id } });
+        } else if (event.type === "sources") {
+          messages.value[lastIndex].sources = event.sources;
+        } else if (event.type === "content") {
+          const msg = messages.value[lastIndex];
+          if (msg.researching) {
+            pending += event.text;
+            if (pending.length > NARRATION_MAX) {
+              msg.researching = false;
+              msg.content += pending;
+              pending = "";
+            }
+          } else {
+            msg.content += event.text;
+          }
+        } else if (event.type === "tool_start") {
+          const msg = messages.value[lastIndex];
+          // Text gathered before this tool call is research narration, not
+          // the answer — fold it into the card and clear the stage. Only
+          // text that nothing follows survives as the answer.
+          const note = (msg.content + pending).trim();
+          if (note) msg.toolGroups.push({ note, status: "done", steps: [] });
+          msg.content = "";
+          pending = "";
+          if (!msg.researchStart) msg.researchStart = Date.now();
+          msg.researching = true;
+          toolStart(event);
+        } else if (event.type === "tool_done") {
+          toolDone(event);
+          const msg = messages.value[lastIndex];
+          msg.synthTick = tick.value; // the between-tools phase starts here
+          if (msg.researchStart)
+            msg.researchSeconds = Math.max(
+              1,
+              Math.round((Date.now() - msg.researchStart) / 1000),
+            );
+        } else if (event.type === "usage") {
+          messages.value[lastIndex].usage = {
+            input_tokens: event.input_tokens,
+            output_tokens: event.output_tokens,
+            cache_read: event.cache_read_input_tokens || 0,
+            cache_write: event.cache_creation_input_tokens || 0,
+          };
+        } else if (event.type === "done") {
+          const msg = messages.value[lastIndex];
+          msg.researching = false;
+          // A short final answer may still sit in the narration buffer.
+          msg.content += pending;
+          pending = "";
+        } else if (event.type === "error") {
+          const msg = messages.value[lastIndex];
+          msg.researching = false;
+          msg.toolGroups.forEach((g) => {
+            if (g.status === "running") g.status = "error";
+            g.steps.forEach((s) => {
+              if (s.status === "running") s.status = "error";
+            });
+          });
+          // Append, never assign: a mid-run failure must not destroy the
+          // partial answer already on screen. Only an answerless message
+          // is a pure error and excluded from future history.
+          const notice = `Error: ${event.message}`;
+          msg.isError = !msg.content;
+          msg.content = msg.content ? `${msg.content}\n\n*${notice}*` : notice;
+        }
+      }
+    }
+  } catch {
+    const errorText = "Sorry, I could not reach the server. Please try again";
+    if (lastIndex >= 0) {
+      const msg = messages.value[lastIndex];
+      msg.researching = false;
+      msg.toolGroups.forEach((g) => {
+        if (g.status === "running") g.status = "error";
+        g.steps.forEach((s) => {
+          if (s.status === "running") s.status = "error";
+        });
+      });
+      msg.isError = !msg.content;
+      msg.content = msg.content ? `${msg.content}\n\n*${errorText}*` : errorText;
+    } else {
+      messages.value.push({
+        id: (Date.now() + 1).toString(),
+        role: "assistant",
+        content: errorText,
+        isError: true,
+        timestamp: new Date().toISOString(),
+      });
+    }
+  } finally {
+    isLoading.value = false;
+    stopTicker();
+    fetchConversations();
+    fetchUsage();
+  }
+}
+
+// Status verbs per phase: the original word leads, then the entertaining
+// variants rotate in while the phase runs long.
+const toolLabels = {
+  law_index: ["Browsing law", "Scanning sections", "Checking the index"],
+  law_read: ["Reading law", "Studying provisions", "Reviewing articles"],
+  list_laws: ["Checking database", "Reviewing laws", "Scanning legal corpus"],
+};
+
+const SYNTH_LABELS = [
+  "Synthesizing",
+  "Composing the answer",
+  "Connecting the provisions",
+  "Drafting the response",
+];
+
+// The ticker that drives word rotation — one beat every 2.6 seconds while
+// a response streams. Each step remembers the beat it started on, so its
+// rotation always begins at the original word.
+const tick = ref(0);
+let tickTimer = null;
+const startTicker = () => {
+  tick.value = 0;
+  tickTimer = setInterval(() => tick.value++, 2600);
+};
+const stopTicker = () => {
+  clearInterval(tickTimer);
+  tickTimer = null;
+};
+
+const groupStarters = new Set([
+  "list_laws",
+  "law_index",
+]);
+
+const isToolsRunning = (msg) =>
+  msg.toolGroups?.some((g) => g.status === "running") || false;
+
+const runningStep = (msg) => {
+  const running = (msg.toolGroups || []).find((g) => g.status === "running");
+  return running?.steps.find((s) => s.status === "running") || null;
+};
+
+// Live detail shown beside the verb: the query being searched, the domain
+// being read, or the machine being looked up.
+const phaseDetail = (msg) => {
+  const step = runningStep(msg);
+  if (!step) return "";
+  const inp = step.input || {};
+  if (step.tool === "law_index" || step.tool === "law_read")
+    return inp.law_name || "";
+  return "";
+};
+
+const toolsSummaryLabel = (msg) => {
+  const groups = msg.toolGroups || [];
+  const step = runningStep(msg);
+  if (step) {
+    const labels = toolLabels[step.tool] || ["Working"];
+    return labels[(tick.value - (step.startTick || 0)) % labels.length];
+  }
+  if (msg.researching)
+    return SYNTH_LABELS[(tick.value - (msg.synthTick || 0)) % SYNTH_LABELS.length];
+
+  const hasLaw = groups.some(
+    (g) => g.tool === "law_index" || g.tool === "law_read",
+  );
+  const hasInventory = groups.some((g) => g.tool === "list_laws");
+
+  if (!hasLaw && !hasInventory) return "Researched";
+  return hasLaw ? "Searched legal texts" : "Checked database";
+};
+
+const handleLogout = async () => {
+  await doLogout();
+  router.push({ name: "login" });
+};
+
+const greeting = (() => {
+  const h = new Date().getHours();
+  const name = auth.user?.username;
+  const time = h < 12 ? "Good morning" : h < 17 ? "Good afternoon" : "Good evening";
+  return name ? `${time}, ${name}` : time;
+})();
+
+const suggestions = [
+  {
+    label: "My landlord won't return my deposit. What does the law say?",
+    icon: "M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-4 0h4",
+  },
+  {
+    label: "I got fired without notice. What are my rights?",
+    icon: "M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z",
+  },
+  {
+    label: "What are the conditions to file for divorce in Cambodia?",
+    icon: "M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z",
+  },
+  {
+    label: "Someone stole my motorbike. What penalties do they face?",
+    icon: "M12 9v2m0 4h.01M5.07 19H19a2 2 0 001.75-2.96l-6.93-12a2 2 0 00-3.5 0l-6.93 12A2 2 0 005.07 19z",
+  },
+];
+</script>
+
+<template>
+  <div
+    class="font-sans antialiased h-screen overflow-hidden bg-[var(--color-bg)] text-[var(--color-ink)] flex"
+  >
+    <Sidebar
+      :conversations="conversations"
+      :currentId="currentConversationId"
+      :open="sidebarOpen"
+      :user="auth.user"
+      :usage="usage"
+      @toggle="sidebarOpen = !sidebarOpen"
+      @new-chat="newChat"
+      @select="selectConversation"
+      @delete="deleteConversation"
+      @logout="handleLogout"
+    />
+
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- Nav bar — always visible -->
+      <nav
+        class="shrink-0 h-12 flex items-center justify-between px-6 border-b border-[var(--color-border)]"
+      >
+        <div class="flex items-center gap-2 text-brand">
+          <span class="poly-mini-static shrink-0"></span>
+          <span
+            class="text-[0.8125rem] font-bold tracking-[0.12em] uppercase text-[var(--color-ink)]"
+          >
+            Kram
+          </span>
+        </div>
+      </nav>
+
+      <!-- Content area -->
+        <div
+          v-if="messages.length === 0"
+          key="welcome"
+          class="flex-1 flex flex-col bg-[var(--color-bg)]"
+        >
+          <div
+            class="flex-1 flex flex-col items-center justify-center px-6 pb-20 w-full max-w-[40rem] mx-auto"
+          >
+          <h1
+            class="flex items-center gap-2.5 font-normal tracking-[-0.015em] leading-[1.2] text-[clamp(1.75rem,3vw,2.4rem)] text-[var(--color-ink)] mb-6"
+          >
+            <span class="poly-loader shrink-0"></span>
+            {{ greeting }}
+          </h1>
+
+          <div
+            class="w-full bg-[var(--color-surface)] border border-[var(--color-border)] rounded-2xl p-4 pb-2.5 transition-colors duration-150 focus-within:border-brand"
+          >
+            <PasteChips :items="pastedItems" @remove="removePasted" />
+            <p
+              v-if="inputError"
+              class="m-0 mb-2 text-[0.75rem] leading-[1.5] text-[#dc2626]"
+            >
+              {{ inputError }}
+            </p>
+            <textarea
+              ref="wi"
+              v-model="userInput"
+              @input="onInput"
+              @paste="onPaste"
+              @keydown.enter.exact.prevent="sendMessage"
+              :disabled="isLoading"
+              placeholder="How can I help you today?"
+              rows="3"
+              class="block w-full bg-transparent resize-none outline-none border-0 font-sans text-[0.9375rem] leading-[1.65] text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] max-h-[15rem] overflow-y-hidden"
+            ></textarea>
+            <div
+              class="flex items-center justify-between mt-2.5 pt-2 border-t border-[var(--color-border)]"
+            >
+              <span
+                class="text-[0.6875rem] tracking-[0.02em] select-none text-[var(--color-ink-faint)]"
+              >
+                Kram · Cambodian Legal Intelligence
+              </span>
+              <button
+                @click="sendMessage"
+                :disabled="isLoading"
+                class="w-[1.875rem] h-[1.875rem] rounded-full flex items-center justify-center shrink-0 bg-brand text-white border-0 cursor-pointer transition-colors duration-[120ms] hover:bg-brand-dim disabled:opacity-35 disabled:cursor-not-allowed"
+              >
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 19V5M5 12l7-7 7 7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="flex gap-2 flex-wrap justify-center mt-4">
+            <button
+              v-for="s in suggestions"
+              :key="s.label"
+              @click="userInput = s.label"
+              class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-[var(--color-border)] bg-transparent font-sans text-[0.8125rem] cursor-pointer text-[var(--color-ink-muted)] transition-colors duration-[120ms] hover:border-brand hover:text-[var(--color-ink)]"
+            >
+              <svg
+                width="13"
+                height="13"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path :d="s.icon" />
+              </svg>
+              {{ s.label }}
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div v-else key="chat" class="flex-1 min-h-0 flex flex-col bg-[var(--color-bg)]">
+        <div class="flex-1 overflow-y-auto px-6 py-8" ref="mc">
+          <TransitionGroup
+            name="msg"
+            tag="div"
+            class="max-w-[44rem] mx-auto flex flex-col gap-7"
+          >
+            <div
+              v-for="msg in messages"
+              :key="msg.id"
+              :id="'m-' + msg.id"
+              class="flex"
+              :class="msg.role === 'user' ? 'justify-end' : 'justify-start'"
+              :style="
+                msg.role === 'assistant' &&
+                msg.id === messages[messages.length - 1]?.id
+                  ? { minHeight: turnMinPx + 'px' }
+                  : null
+              "
+            >
+              <template v-if="msg.role === 'user'">
+                <div class="flex flex-col items-end gap-1.5 max-w-[68%]">
+                  <!-- Pasted text folds into chips; click one to unfold it -->
+                  <div
+                    v-if="msg.attachments && msg.attachments.length"
+                    class="flex flex-wrap gap-2 justify-end"
+                  >
+                    <button
+                      v-for="(a, ai) in msg.attachments"
+                      :key="ai"
+                      @click="a.expanded = !a.expanded"
+                      class="w-44 text-left rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-2.5 cursor-pointer font-sans transition-colors duration-150 hover:border-brand/40"
+                    >
+                      <p
+                        class="m-0 text-[0.5625rem] leading-[1.6] text-[var(--color-ink-faint)] line-clamp-5 break-words"
+                      >
+                        {{ a.preview }}
+                      </p>
+                      <span
+                        class="inline-block mt-2 px-1.5 py-px rounded border border-[var(--color-border)] text-[0.5625rem] font-semibold tracking-[0.08em] uppercase text-[var(--color-ink-faint)]"
+                      >
+                        Pasted
+                      </span>
+                    </button>
+                  </div>
+                  <template v-for="(a, ai) in msg.attachments" :key="'x-' + ai">
+                    <div
+                      v-if="a.expanded"
+                      class="w-full max-h-64 overflow-y-auto rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-3 text-[0.75rem] leading-[1.6] text-[var(--color-ink-muted)] whitespace-pre-wrap break-words"
+                    >{{ a.text }}</div>
+                  </template>
+                  <div
+                    v-if="msg.content"
+                    class="bg-brand text-white px-4 py-2.5 rounded-[1.125rem] rounded-br-[0.25rem] text-[0.9375rem] leading-[1.65]"
+                  >
+                    {{ msg.content }}
+                  </div>
+                </div>
+              </template>
+
+              <template v-else>
+                <div class="max-w-[84%]">
+                  <!-- Research activity — closed by default; the header
+                       narrates live progress, click to see the step timeline -->
+                  <div
+                    v-if="msg.toolGroups && msg.toolGroups.length"
+                    class="research-card mb-3"
+                  >
+                    <button
+                      @click="msg.toolsExpanded = !msg.toolsExpanded"
+                      class="inline-flex items-center gap-2.5 py-1.5 px-2 -ml-2 rounded-lg bg-transparent hover:bg-black/[0.04] text-left cursor-pointer border-0 font-sans transition-colors duration-150"
+                    >
+                      <span
+                        v-if="msg.researching || isToolsRunning(msg)"
+                        class="poly-mini shrink-0"
+                      ></span>
+                      <svg
+                        v-else
+                        class="w-[14px] h-[14px] text-brand shrink-0"
+                        viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round"
+                      >
+                        <path d="M20 6L9 17l-5-5" />
+                      </svg>
+
+                      <span class="word-box">
+                        <Transition name="word">
+                          <span
+                            :key="toolsSummaryLabel(msg)"
+                            class="text-[0.875rem] font-medium whitespace-nowrap"
+                            :class="msg.researching ? 'shimmer-text' : 'text-[var(--color-ink)]'"
+                          >{{ toolsSummaryLabel(msg) }}</span>
+                        </Transition>
+                      </span>
+
+                      <span
+                        v-if="msg.researching && phaseDetail(msg)"
+                        class="text-[0.8125rem] text-[var(--color-ink-faint)] truncate max-w-[15rem]"
+                      >{{ phaseDetail(msg) }}</span>
+
+                      <span
+                        v-if="!msg.researching && msg.researchSeconds"
+                        class="text-[0.75rem] text-[var(--color-ink-faint)] tabular-nums"
+                      >{{ msg.researchSeconds }}s</span>
+
+                      <svg
+                        class="w-3 h-3 text-[var(--color-ink-faint)] shrink-0 transition-transform duration-200"
+                        :class="{ 'rotate-90': msg.toolsExpanded }"
+                        viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round"
+                      >
+                        <path d="M9 18l6-6-6-6" />
+                      </svg>
+                    </button>
+
+                    <!-- Expanded: step timeline (CSS grid slide animation) -->
+                    <div
+                      class="tool-panel"
+                      :class="{ expanded: msg.toolsExpanded }"
+                    >
+                      <div class="overflow-hidden">
+                        <div class="pt-1.5 pb-1">
+                          <div class="relative flex flex-col">
+                            <div class="absolute left-[5px] top-2.5 bottom-2.5 w-px bg-[var(--color-border-soft)]"></div>
+
+                            <template v-for="group in msg.toolGroups" :key="group">
+                              <!-- narration the model wrote between tool calls -->
+                              <div
+                                v-if="group.note"
+                                class="tool-step note pl-[22px] py-1 pr-2 text-[0.8125rem] leading-[1.6] text-[var(--color-ink-faint)]"
+                                v-html="renderMarkdown(group.note)"
+                              ></div>
+
+                              <template v-for="step in group.steps" :key="step.toolId">
+                                <div class="tool-step relative flex items-center gap-2 min-w-0 py-[3px] pl-[22px] text-[0.875rem] leading-[1.5]">
+                                  <span class="absolute left-0 top-1/2 -translate-y-1/2 flex w-[11px] h-[11px] items-center justify-center rounded-full bg-[var(--color-bg)]">
+                                    <span v-if="step.status === 'running'" class="node node-live"></span>
+                                    <span v-else-if="step.status === 'done'" class="node node-done"></span>
+                                    <span v-else class="node node-error"></span>
+                                  </span>
+                                  <span class="text-[var(--color-ink-mid)] shrink-0">{{ step.label }}</span>
+                                  <span v-if="step.input.law_name" class="text-[var(--color-ink-faint)] truncate">{{ step.input.law_name }}</span>
+                                </div>
+                              </template>
+                            </template>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <Transition name="fold">
+                  <div
+                    v-if="msg.content"
+                    class="msg-content m-0 text-[0.9375rem] leading-[1.75] text-[var(--color-ink)] [&_p]:mb-4 [&_p:last-child]:mb-0 [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:mb-4 [&_ol]:list-decimal [&_ol]:pl-5 [&_ol]:mb-4 [&_li]:mb-1 [&_strong]:font-semibold [&_h1]:text-xl [&_h1]:font-bold [&_h1]:mt-6 [&_h1]:mb-2 [&_h2]:text-lg [&_h2]:font-bold [&_h2]:mt-4 [&_h2]:mb-2 [&_h3]:text-base [&_h3]:font-bold [&_h3]:mt-3 [&_h3]:mb-1.5 [&_blockquote]:border-l-[3px] [&_blockquote]:border-brand/30 [&_blockquote]:pl-4 [&_blockquote]:text-[var(--color-ink-muted)] [&_blockquote]:my-4 [&_hr]:border-[var(--color-border-soft)] [&_hr]:my-4 [&_code]:bg-black/10 [&_code]:px-1 [&_code]:rounded [&_code]:font-mono [&_code]:text-[0.85em] [&_pre]:rounded-lg [&_pre]:p-4 [&_pre]:my-4 [&_pre]:overflow-x-auto [&_pre_code]:bg-transparent [&_pre_code]:p-0 [&_table]:w-full [&_table]:border-collapse [&_table]:my-4 [&_table]:text-[0.8125rem] [&_th]:bg-[var(--color-bg)] [&_th]:text-left [&_th]:font-semibold [&_th]:px-3 [&_th]:py-2 [&_th]:border [&_th]:border-[var(--color-border-soft)] [&_td]:px-3 [&_td]:py-2 [&_td]:border [&_td]:border-[var(--color-border-soft)]"
+                    v-html="renderMarkdown(msg.content)"
+                  ></div>
+                  </Transition>
+
+                  <!-- Polygon below the text — slides down as the stream grows -->
+                  <div
+                    v-if="
+                      isLoading &&
+                      !msg.researching &&
+                      msg.id === messages[messages.length - 1]?.id
+                    "
+                    class="poly-wrap flex items-center py-2"
+                  >
+                    <span class="poly-loader"></span>
+                  </div>
+
+                  <details
+                    v-if="msg.sources && msg.sources.length"
+                    class="mt-3 pt-2.5 border-t border-[var(--color-border-soft)] group"
+                  >
+                    <summary
+                      class="text-[0.6875rem] font-semibold tracking-[0.06em] uppercase text-[var(--color-ink-faint)] cursor-pointer select-none list-none flex items-center gap-1"
+                    >
+                      <svg
+                        class="w-3 h-3 transition-transform duration-150 group-open:rotate-90"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path d="M9 18l6-6-6-6" />
+                      </svg>
+                      Sources ({{ msg.sources.length }})
+                    </summary>
+                    <ul class="list-none p-0 m-0 mt-1.5 flex flex-col gap-1">
+                      <li
+                        v-for="(src, idx) in msg.sources"
+                        :key="idx"
+                        class="text-[0.8125rem] leading-[1.5] text-[var(--color-ink-muted)]"
+                      >
+                        <template v-if="src.law_name">
+                          <span
+                            class="text-[0.6875rem] font-semibold uppercase tracking-[0.04em] text-[var(--color-ink-faint)] mr-1"
+                            >Law</span
+                          >
+                          {{ src.law_name }} · {{ src.section_title }} ·
+                          p.{{ src.page_number }}
+                        </template>
+                      </li>
+                    </ul>
+                  </details>
+
+                  <div
+                    v-if="
+                      msg.content &&
+                      !msg.isError &&
+                      (!msg.sources || !msg.sources.length) &&
+                      !(
+                        isLoading &&
+                        msg.id === messages[messages.length - 1]?.id
+                      )
+                    "
+                    class="mt-2 text-[0.75rem] text-[var(--color-ink-faint)] italic"
+                  >
+                    Answered from general legal knowledge
+                  </div>
+                </div>
+              </template>
+            </div>
+          </TransitionGroup>
+        </div>
+
+        <div class="shrink-0 px-6 py-3.5 pb-5 bg-[var(--color-bg)]">
+          <div
+            class="w-full max-w-[44rem] mx-auto bg-[var(--color-surface)] border border-[var(--color-border)] rounded-2xl px-3.5 py-3 pb-2 transition-colors duration-150 focus-within:border-brand"
+          >
+            <PasteChips :items="pastedItems" @remove="removePasted" />
+            <p
+              v-if="inputError"
+              class="m-0 mb-2 text-[0.75rem] leading-[1.5] text-[#dc2626]"
+            >
+              {{ inputError }}
+            </p>
+            <textarea
+              ref="ci"
+              v-model="userInput"
+              @input="onInput"
+              @paste="onPaste"
+              @keydown.enter.exact.prevent="sendMessage"
+              placeholder="How can I help you today?"
+              rows="1"
+              class="block w-full bg-transparent resize-none outline-none border-0 font-sans text-[0.9375rem] leading-[1.65] text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] max-h-[15rem] overflow-y-hidden"
+            ></textarea>
+            <div
+              class="flex items-center justify-between mt-2 pt-2 border-t border-[var(--color-border)]"
+            >
+              <span
+                class="text-[0.6875rem] tracking-[0.02em] select-none text-[var(--color-ink-faint)]"
+              >
+                Kram · Cambodian Legal Intelligence
+              </span>
+              <button
+                @click="sendMessage"
+                :disabled="isLoading"
+                class="w-[1.875rem] h-[1.875rem] rounded-full flex items-center justify-center shrink-0 bg-brand text-white border-0 cursor-pointer transition-colors duration-[120ms] hover:bg-brand-dim disabled:opacity-35 disabled:cursor-not-allowed"
+              >
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 19V5M5 12l7-7 7 7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<style scoped>
+/* Polygon loader — a brand-colored shape that morphs hexagon, diamond,
+   triangle while spinning, waiting for the first token */
+.poly-wrap {
+  animation: fade-in 0.5s ease;
+}
+.poly-loader {
+  width: 28px;
+  height: 28px;
+  background: linear-gradient(
+    135deg,
+    var(--color-brand-soft) 0%,
+    var(--color-brand) 55%,
+    var(--color-brand-deep) 100%
+  );
+  clip-path: polygon(50% 0%, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
+  animation:
+    poly-morph 3.6s ease-in-out infinite,
+    poly-spin 8s linear infinite,
+    poly-breathe 3.6s ease-in-out infinite;
+}
+@keyframes poly-morph {
+  0%,
+  100% {
+    clip-path: polygon(50% 0%, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
+  }
+  33% {
+    clip-path: polygon(50% 0%, 100% 50%, 100% 50%, 50% 100%, 0% 50%, 0% 50%);
+  }
+  66% {
+    clip-path: polygon(50% 0%, 100% 100%, 100% 100%, 50% 100%, 0% 100%, 0% 100%);
+  }
+}
+@keyframes poly-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes poly-breathe {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}
+
+/* Static polygon for the nav bar — no animation */
+.poly-mini-static {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  background: linear-gradient(
+    135deg,
+    var(--color-brand-soft) 0%,
+    var(--color-brand) 55%,
+    var(--color-brand-deep) 100%
+  );
+  clip-path: polygon(50% 0%, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
+}
+
+/* The same polygon, scaled down: the status mark on the research row */
+.poly-mini {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  background: linear-gradient(
+    135deg,
+    var(--color-brand-soft) 0%,
+    var(--color-brand) 55%,
+    var(--color-brand-deep) 100%
+  );
+  clip-path: polygon(50% 0%, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
+  animation:
+    poly-morph 3.6s ease-in-out infinite,
+    poly-spin 8s linear infinite,
+    poly-breathe 3.6s ease-in-out infinite;
+}
+
+/* Research card */
+.research-card {
+  animation: fade-in 0.3s ease;
+}
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Header label while researching — a light band sweeps across the text */
+.shimmer-text {
+  color: transparent;
+  background: linear-gradient(
+      90deg,
+      var(--color-ink-mid) 0%,
+      var(--color-ink-mid) 38%,
+      var(--color-ink-faint) 50%,
+      var(--color-ink-mid) 62%,
+      var(--color-ink-mid) 100%
+    )
+    0 0 / 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: shimmer 2.2s linear infinite;
+}
+@keyframes shimmer {
+  from { background-position: 200% 0; }
+  to   { background-position: -200% 0; }
+}
+
+/* Status verbs flip vertically as they rotate. Old and new words overlap
+   in one grid cell, so the row never shows a blank gap mid-flip. */
+.word-box {
+  display: inline-grid;
+}
+.word-box > * {
+  grid-area: 1 / 1;
+}
+.word-enter-from {
+  opacity: 0;
+  transform: translateY(8px);
+}
+.word-leave-to {
+  opacity: 0;
+  transform: translateY(-8px);
+}
+.word-enter-active,
+.word-leave-active {
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* Narration notes inside the timeline */
+.note {
+  max-width: 60ch;
+}
+.note :deep(p) {
+  margin: 0 0 0.375rem;
+}
+.note :deep(p:last-child) {
+  margin-bottom: 0;
+}
+.note :deep(strong) {
+  font-weight: 600;
+  color: var(--color-ink-muted);
+}
+
+/* Timeline nodes — the running one pings like a radar blip */
+.node {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+}
+.node-done {
+  background: var(--color-brand);
+  opacity: 0.5;
+}
+.node-error {
+  background: #dc2626;
+}
+.node-live {
+  background: var(--color-brand);
+  animation: node-ping 1.5s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+@keyframes node-ping {
+  0% {
+    box-shadow: 0 0 0 0
+      color-mix(in srgb, var(--color-brand) 30%, transparent);
+  }
+  70%,
+  100% {
+    box-shadow: 0 0 0 6px transparent;
+  }
+}
+
+/* Tool panel expand/collapse — smooth slide using CSS grid */
+.tool-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.tool-panel.expanded {
+  grid-template-rows: 1fr;
+}
+
+/* Steps and notes fade in slowly as they appear */
+.tool-step {
+  animation: step-in 0.5s ease both;
+}
+@keyframes step-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Code blocks — blend with message, just monospace + indent */
+.msg-content :deep(pre) {
+  background: var(--color-surface-soft);
+  color: var(--color-ink);
+  padding: 0.75rem 1rem;
+  border-radius: 0.375rem;
+  border: 1px solid var(--color-border-soft);
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+.msg-content :deep(pre code) {
+  background: transparent;
+  padding: 0;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: inherit;
+}
+.msg-content :deep(code) {
+  font-size: 0.85rem;
+}
+
+/* Inline links */
+.msg-content :deep(a),
+.note :deep(a) {
+  color: var(--color-brand);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color 120ms;
+}
+.msg-content :deep(a:hover),
+.note :deep(a:hover) {
+  color: var(--color-brand-dim);
+}
+
+/* Narration folding into the card — fade up instead of blinking out */
+.fold-enter-from {
+  opacity: 0;
+}
+.fold-enter-active {
+  transition: opacity 0.45s ease;
+}
+.fold-leave-active {
+  transition:
+    opacity 0.5s ease,
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.fold-leave-to {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+.msg-enter-from {
+  opacity: 0;
+  transform: translateY(6px);
+}
+.msg-enter-active {
+  transition:
+    opacity 0.18s ease,
+    transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+</style>
