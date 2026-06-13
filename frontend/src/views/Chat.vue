@@ -577,6 +577,24 @@ const toolsSummaryLabel = (msg) => {
   return hasLaw ? "Searched legal texts" : "Checked database";
 };
 
+const sessionCost = ref(0);
+const sessionSaved = ref(0);
+watch(messages, () => {
+  let cost = 0;
+  let noCacheCost = 0;
+  for (const m of messages.value) {
+    if (!m.usage) continue;
+    const cr = m.usage.cache_read || 0;
+    const cw = m.usage.cache_write || 0;
+    const uncached = m.usage.input_tokens;
+    const out = m.usage.output_tokens;
+    cost += (uncached * 1.00 + cw * 2.00 + cr * 0.10 + out * 5.00) / 1_000_000;
+    noCacheCost += ((uncached + cw + cr) * 1.00 + out * 5.00) / 1_000_000;
+  }
+  sessionCost.value = cost;
+  sessionSaved.value = Math.max(0, noCacheCost - cost);
+}, { deep: true });
+
 const handleLogout = async () => {
   await doLogout();
   router.push({ name: "login" });
@@ -639,6 +657,13 @@ const suggestions = [
             Kram
           </span>
         </div>
+        <span
+          v-if="sessionCost > 0"
+          class="text-[0.6875rem] text-[var(--color-ink-faint)] tabular-nums"
+        >
+          Session: ${{ sessionCost.toFixed(4) }}
+          <span v-if="sessionSaved > 0" class="text-emerald-400">(-${{ sessionSaved.toFixed(4) }})</span>
+        </span>
       </nav>
 
       <!-- Content area -->
@@ -942,6 +967,17 @@ const suggestions = [
                       </li>
                     </ul>
                   </details>
+
+                  <div
+                    v-if="msg.usage"
+                    class="mt-2 flex items-center gap-3 text-[0.6875rem] text-[var(--color-ink-faint)] tabular-nums"
+                  >
+                    <span>{{ msg.usage.input_tokens.toLocaleString() }} in</span>
+                    <span>{{ msg.usage.output_tokens.toLocaleString() }} out</span>
+                    <span v-if="msg.usage.cache_read" class="text-emerald-400">{{ msg.usage.cache_read.toLocaleString() }} cached</span>
+                    <span v-if="msg.usage.cache_write" class="text-amber-400">{{ msg.usage.cache_write.toLocaleString() }} written</span>
+                    <span>${{ ((msg.usage.input_tokens * 1.00 + (msg.usage.cache_write || 0) * 2.00 + (msg.usage.cache_read || 0) * 0.10 + msg.usage.output_tokens * 5.00) / 1_000_000).toFixed(4) }}</span>
+                  </div>
 
                   <div
                     v-if="
