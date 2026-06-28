@@ -658,7 +658,7 @@ const suggestions = [
     <div class="flex-1 min-w-0 flex flex-col">
       <!-- Nav bar — always visible -->
       <nav
-        class="shrink-0 h-12 flex items-center justify-between px-3 sm:px-6 border-b border-[var(--color-border)]"
+        class="shrink-0 h-11 sm:h-12 flex items-center justify-between px-2 sm:px-6 border-b border-[var(--color-border)]"
       >
         <div class="flex items-center gap-2 text-brand">
           <button
@@ -671,14 +671,14 @@ const suggestions = [
           </button>
           <span class="poly-mini-static shrink-0"></span>
           <span
-            class="text-[0.8125rem] font-bold tracking-[0.12em] uppercase text-[var(--color-ink)]"
+            class="text-[0.8125rem] font-bold tracking-[0.12em] uppercase text-[var(--color-ink)] hidden sm:inline"
           >
             Kram
           </span>
         </div>
         <span
           v-if="sessionCost > 0"
-          class="text-[0.75rem] sm:text-[0.6875rem] text-[var(--color-ink-faint)] tabular-nums"
+          class="text-[0.6875rem] text-[var(--color-ink-faint)] tabular-nums"
         >
           ${{ sessionCost.toFixed(4) }}
           <span v-if="sessionSaved > 0" class="text-emerald-400 hidden sm:inline">(-${{ sessionSaved.toFixed(4) }})</span>
@@ -781,7 +781,7 @@ const suggestions = [
           <TransitionGroup
             name="msg"
             tag="div"
-            class="max-w-[44rem] mx-auto flex flex-col gap-7"
+            class="max-w-[44rem] mx-auto flex flex-col gap-5 sm:gap-7"
           >
             <div
               v-for="msg in messages"
@@ -989,7 +989,7 @@ const suggestions = [
 
                   <div
                     v-if="msg.usage"
-                    class="mt-2 flex items-center gap-2 sm:gap-3 flex-wrap text-[0.6875rem] text-[var(--color-ink-faint)] tabular-nums"
+                    class="mt-1.5 flex items-center gap-2 sm:gap-3 flex-wrap text-[0.625rem] sm:text-[0.6875rem] text-[var(--color-ink-faint)] tabular-nums"
                   >
                     <span>{{ msg.usage.input_tokens.toLocaleString() }} in</span>
                     <span>{{ msg.usage.output_tokens.toLocaleString() }} out</span>
@@ -1018,9 +1018,9 @@ const suggestions = [
           </TransitionGroup>
         </div>
 
-        <div class="shrink-0 px-3 sm:px-6 py-2.5 sm:py-3.5 pb-3 sm:pb-5 bg-[var(--color-bg)]">
+        <div class="shrink-0 px-3 sm:px-6 py-2 sm:py-3.5 pb-3 sm:pb-5 bg-[var(--color-bg)]">
           <div
-            class="w-full max-w-[44rem] mx-auto bg-[var(--color-surface)] border border-[var(--color-border)] rounded-2xl px-3.5 py-3 pb-2 transition-colors duration-150 focus-within:border-brand"
+            class="w-full max-w-[44rem] mx-auto bg-[var(--color-surface)] border border-[var(--color-border-soft)] max-sm:border-[var(--color-border)] rounded-2xl px-3.5 py-2.5 sm:py-3 transition-colors duration-150 focus-within:border-brand"
           >
             <PasteChips :items="pastedItems" @remove="removePasted" />
             <p
@@ -1029,28 +1029,21 @@ const suggestions = [
             >
               {{ inputError }}
             </p>
-            <textarea
-              ref="ci"
-              v-model="userInput"
-              @input="onInput"
-              @paste="onPaste"
-              @keydown.enter.exact.prevent="sendMessage"
-              placeholder="How can I help you today?"
-              rows="1"
-              class="block w-full bg-transparent resize-none outline-none border-0 font-sans text-base leading-[1.65] text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] max-h-[15rem] overflow-y-hidden"
-            ></textarea>
-            <div
-              class="flex items-center justify-between mt-2 pt-2 border-t border-[var(--color-border)]"
-            >
-              <span
-                class="text-[0.6875rem] tracking-[0.02em] select-none text-[var(--color-ink-faint)] hidden sm:inline"
-              >
-                Kram · Cambodian Legal Intelligence
-              </span>
+            <div class="flex items-end gap-2">
+              <textarea
+                ref="ci"
+                v-model="userInput"
+                @input="onInput"
+                @paste="onPaste"
+                @keydown.enter.exact.prevent="sendMessage"
+                placeholder="Ask about Cambodian law..."
+                rows="1"
+                class="block flex-1 min-h-[1.75rem] bg-transparent resize-none outline-none border-0 font-sans text-base leading-[1.65] text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] max-h-[15rem] overflow-y-hidden"
+              ></textarea>
               <button
                 @click="sendMessage"
                 :disabled="isLoading"
-                class="w-[1.875rem] h-[1.875rem] rounded-full flex items-center justify-center shrink-0 ml-auto bg-brand text-white border-0 cursor-pointer transition-colors duration-[120ms] hover:bg-brand-dim disabled:opacity-35 disabled:cursor-not-allowed"
+                class="w-8 h-8 rounded-full flex items-center justify-center shrink-0 bg-brand text-white border-0 cursor-pointer transition-colors duration-[120ms] hover:bg-brand-dim disabled:opacity-35 disabled:cursor-not-allowed"
               >
                 <svg
                   width="14"
