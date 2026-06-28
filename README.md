@@ -260,20 +260,20 @@ Kram aims to make Cambodian law accessible to every citizen. The current focus i
 
 ## Current Corpus
 
-10 laws, ~3,000 sections, ~1,037 pages of legal text.
+10 laws, ~3,200 chunks, ~930 indexed pages of legal text.
 
-| Law | Code | Articles | Chapters | Pages |
-|-----|------|----------|----------|-------|
-| Civil Code of Cambodia | CC | 165 sections | 7 | 294 |
-| Code of Civil Procedure | CCP | 76 sections | 6 | 151 |
-| Code of Criminal Procedure | CCRP | 946 | 154 | 169 |
-| Constitution of the Kingdom of Cambodia | CONST | 73 | 9 | 29 |
-| Criminal Code | CRIM | 264 | 145 | 156 |
-| Labour Law | LAB | 399 | 18 | 105 |
-| Land Law | LAND | 270 | 89 | 57 |
-| Law on Investment | INV | 42 | 12 | 12 |
-| Law on Marriage and Family | MAR | 120 | 5 | 27 |
-| Law on Taxation | TAX | 151 | 9 | 37 |
+| Law | Code | Pages | Sections | Coverage |
+|-----|------|-------|----------|----------|
+| Civil Code | CC | 300 | 547 | Persons, real rights, obligations, contracts, torts, security, family, succession |
+| Code of Civil Procedure | CCP | 151 | 278 | Filing lawsuits, jurisdiction, evidence, enforcement of judgments |
+| Code of Criminal Procedure | CCRP | 169 | 509 | Investigation, arrest, detention, trial, appeals, execution |
+| Constitution | CONST | 29 | 81 | Citizen rights, government structure, monarchy, economy |
+| Criminal Code | CRIM | 156 | 436 | Offenses and penalties: property crimes, violent crimes, sexual offenses, public order |
+| Labour Law | LAB | 105 | 429 | Wages, working hours, leave, termination, severance, unions, strikes, workplace safety |
+| Land Law | LAND | 57 | 320 | Ownership, title, registration, land concessions, co-ownership, mortgages |
+| Law on Investment | INV | 12 | 55 | Investment incentives, registration, guarantees |
+| Law on Marriage and Family | MAR | 27 | 140 | Marriage conditions, divorce, custody, matrimonial property |
+| Law on Taxation | TAX | 37 | 188 | Tax on profit, salary, VAT |
 
 ## License
 

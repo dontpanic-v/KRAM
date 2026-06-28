@@ -25,16 +25,33 @@ OUTPUT_JSON = BUILD_DIR / "chunks.json"
 
 
 # Detect section/chapter/article headings in legal documents.
-# Matches patterns like:
-#   "Chapter 1: General Provisions"
-#   "Article 42. Definitions"
-#   "Section 3 - Rights and Obligations"
-#   "CHAPTER I  GENERAL PROVISIONS"
 HEADING_RE = re.compile(
-    r"^(Chapter|Article|Section|Part|Title|Book|CHAPTER|ARTICLE|SECTION|PART|TITLE|BOOK)"
+    r"^(Chapter|Article|Section|Sub-section|Part|Title|Book|CHAPTER|ARTICLE|SECTION|PART|TITLE|BOOK)"
     r"\s+(\d+|[IVXLC]+)"
     r"[\s.:–\-]*\s*(.*)",
     re.IGNORECASE,
+)
+
+_WORD_NUM_PATTERN = "ONE|TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT|NINE|TEN|ELEVEN|TWELVE|THIRTEEN|FOURTEEN|FIFTEEN|SIXTEEN|SEVENTEEN|EIGHTEEN|NINETEEN|TWENTY"
+WORD_NUMS = {
+    "ONE": "1", "TWO": "2", "THREE": "3", "FOUR": "4", "FIVE": "5",
+    "SIX": "6", "SEVEN": "7", "EIGHT": "8", "NINE": "9", "TEN": "10",
+    "ELEVEN": "11", "TWELVE": "12", "THIRTEEN": "13", "FOURTEEN": "14",
+    "FIFTEEN": "15", "SIXTEEN": "16", "SEVENTEEN": "17", "EIGHTEEN": "18",
+    "NINETEEN": "19", "TWENTY": "20",
+}
+SECTION_WORD_RE = re.compile(
+    r"^(Book|Chapter|BOOK|CHAPTER)\s+(" + _WORD_NUM_PATTERN + r")"
+    r"[\s.:–\-\"\"]*\s*(.*)",
+    re.IGNORECASE,
+)
+
+BARE_ARTICLE_PAREN_RE = re.compile(
+    r"^(\d+)\.\s*\((.+?)\)"
+)
+
+BARE_ARTICLE_NEWLINE_RE = re.compile(
+    r"^(\d+)\.\s*\n\s*(.+)"
 )
 
 # Khmer heading patterns (ជំពូក = Chapter, មាត្រា = Article, ផ្នែក = Section)
@@ -48,7 +65,7 @@ PAGE_MARKER_RE = re.compile(r"^-\s*\d+\s*-$")
 
 
 def match_heading(text):
-    """Try to match a legal document heading. Returns (heading_type, number, title) or None."""
+    """Try to match a legal document heading. Returns (heading_type, title) or None."""
     text = text.strip()
     if not text or len(text) > 200:
         return None
@@ -56,6 +73,22 @@ def match_heading(text):
     m = HEADING_RE.match(text)
     if m:
         return f"{m.group(1).title()} {m.group(2)}", m.group(3).strip()
+
+    m = SECTION_WORD_RE.match(text)
+    if m:
+        kind = m.group(1).title()
+        num = WORD_NUMS.get(m.group(2).upper(), m.group(2))
+        title = m.group(3).strip().strip('""\'"')
+        return f"{kind} {num}", title
+
+    m = BARE_ARTICLE_PAREN_RE.match(text)
+    if m:
+        return f"Article {m.group(1)}", m.group(2).strip()
+
+    m = BARE_ARTICLE_NEWLINE_RE.match(text)
+    if m:
+        title = m.group(2).split("\n")[0].strip()
+        return f"Article {m.group(1)}", title
 
     m = HEADING_KH_RE.match(text)
     if m:
@@ -71,10 +104,15 @@ def normalize_text(text):
 
 SPLIT_RE = re.compile(
     r"\n(?="
-    r"(?:Chapter|Article|Section|Part|Title|Book|CHAPTER|ARTICLE|SECTION|PART|TITLE|BOOK)"
+    r"(?:"
+    r"(?:Chapter|Article|Section|Sub-section|Part|Title|Book|CHAPTER|ARTICLE|SECTION|PART|TITLE|BOOK)"
     r"\s+(?:\d+|[IVXLC]+)[\s.:–\-]"
+    r"|(?:Book|Chapter|BOOK|CHAPTER)\s+(?:" + _WORD_NUM_PATTERN + r")\b"
+    r"|\d+\.\s*\("
+    r"|\d+\.\s*$"
+    r")"
     r")",
-    re.IGNORECASE,
+    re.IGNORECASE | re.MULTILINE,
 )
 
 

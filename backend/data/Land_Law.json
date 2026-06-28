@@ -1,6 +1,6 @@
 [
   {
-    "chunk_index": 2363,
+    "chunk_index": 3308,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "General",
@@ -25,425 +25,10 @@
     ]
   },
   {
-    "chunk_index": 2364,
+    "chunk_index": 3340,
     "law_name": "Land Law",
     "law_code": "LAND",
-    "section_title": "Title I: PRIVATE AND PUBLIC OWNERSHIP ........................................................................................2",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "TITLE I – PRIVATE AND PUBLIC OWNERSHIP ........................................................................................2"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2365,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Chapter 1: PRINCIPLES OF OWNERSHIP...........................................................................................................3",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "CHAPTER 1 – PRINCIPLES OF OWNERSHIP...........................................................................................................3"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2366,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Chapter 2: PUBLIC OWNERSHIP ......................................................................................................................5",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "CHAPTER 2 – PUBLIC OWNERSHIP ......................................................................................................................5"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2367,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Chapter 3: COLLECTIVE OWNERSHIP..............................................................................................................8",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "CHAPTER 3 – COLLECTIVE OWNERSHIP..............................................................................................................8"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2368,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Part 1: Monastery Immovable Property .......................................................................................................8",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "Part 1: Monastery Immovable Property .......................................................................................................8"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2369,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Part 2: Immovable Property of Indigenous Communities.............................................................................8",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "Part 2: Immovable Property of Indigenous Communities.............................................................................8"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2370,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Title II: ACQUISITION OF OWNERSHIP ..............................................................................................10",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "TITLE II – ACQUISITION OF OWNERSHIP ..............................................................................................10"
-      },
-      {
-        "type": "text",
-        "content": "CHAPTER 4 – RECONSTITUTION OF OWNERSHIP OVER IMMOVABLE PROPERTY OWNERSHIP BY EXTRAORDINARY \nACQUISITIVE POSSESSION..................................................................................................................................10"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2371,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Chapter 5: LAND CONCESSIONS ....................................................................................................................14",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "CHAPTER 5 –LAND CONCESSIONS ....................................................................................................................14"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2372,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Chapter 6: MEANS OF ACQUISITION OF OWNERSHIP.....................................................................................17",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "CHAPTER 6 – MEANS OF ACQUISITION OF OWNERSHIP.....................................................................................17"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2373,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Part 1: Acquisition through Sale of Immovable Property .........................................................................17",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "Part 1 – Acquisition through Sale of Immovable Property .........................................................................17"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2374,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Part 2: Acquisition by Exchange of Immovable Properties.......................................................................18",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "Part 2 – Acquisition by Exchange of Immovable Properties.......................................................................18"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2375,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Part 3: Acquisition by Succession .............................................................................................................19",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "Part 3 – Acquisition by Succession .............................................................................................................19"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2376,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Part 4: Acquisition by Gift ........................................................................................................................20",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "Part 4 – Acquisition by Gift ........................................................................................................................20"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2377,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Title III: THE REGIME OF PRIVATE OWNERSHIP ...........................................................................21",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "TITLE III – THE REGIME OF PRIVATE OWNERSHIP ...........................................................................21"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2378,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Chapter 7: RIGHTS AND OBLIGATIONS OF OWNERS......................................................................................21",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "CHAPTER 7 – RIGHTS AND OBLIGATIONS OF OWNERS......................................................................................21"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2379,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Part 1: Enjoyment of the Benefits of Ownership .......................................................................................21",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "Part 1 – Enjoyment of the Benefits of Ownership .......................................................................................21"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2380,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Part 2: Accession to Fruits and Products of Ownership...........................................................................22",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "Part 2 – Accession to Fruits and Products of Ownership...........................................................................22"
-      },
-      {
-        "type": "text",
-        "content": "Part 3 – Accretion of Ownership.................................................................................................................23 \nSub-part 1 – Accretion by Human Acts ...................................................................................................................23 \nSub-part 2 – Accretion by Nature ............................................................................................................................23"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2381,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Part 4: Leases on Immovable Property......................................................................................................25",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "Part 4 –Leases on Immovable Property......................................................................................................25"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2382,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Part 5: Land Rules ....................................................................................................................................27",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "Part 5 – Land Rules ....................................................................................................................................27"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2383,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Chapter 8: LIMITED PROPRIETARY RIGHTS...................................................................................................27",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "CHAPTER 8 – LIMITED PROPRIETARY RIGHTS...................................................................................................27"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2384,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Part 1: Usufruct.........................................................................................................................................27",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "Part 1 – Usufruct.........................................................................................................................................27"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2385,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Part 2: The Rights to Use and Habitation.................................................................................................30",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "Part 2 – The Rights to Use and Habitation.................................................................................................30"
-      },
-      {
-        "type": "text",
-        "content": "Part 3 – Easements .....................................................................................................................................31 \nSub-part 1 – Easements by Nature...........................................................................................................................31 \nSub-part 2 – Easements by Law...............................................................................................................................32 \nSub-part 3 – Easements by Contract ........................................................................................................................34 \nSub-part 4 – Cessation of Easements .......................................................................................................................35"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2386,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Title IV: THE FORMS OF OWNERSHIP.................................................................................................35",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "TITLE IV – THE FORMS OF OWNERSHIP.................................................................................................35"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2387,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Chapter 9: UNDIVIDED OWNERSHIP ..............................................................................................................35",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "CHAPTER 9 –UNDIVIDED OWNERSHIP ..............................................................................................................35"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2388,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Chapter 10: CO-OWNERSHIP ........................................................................................................................37",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "CHAPTER 10 – CO-OWNERSHIP ........................................................................................................................37"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2389,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Chapter 11: JOINT-OWNERSHIP ....................................................................................................................39",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "CHAPTER 11 – JOINT-OWNERSHIP ....................................................................................................................39"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2390,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Part 1: Jointly-owned walls.......................................................................................................................40",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "Part 1 – Jointly-owned walls.......................................................................................................................40"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2391,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Part 2: Jointly-owned ditches, fences and dikes........................................................................................41",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "Part 2 – Jointly-owned ditches, fences and dikes........................................................................................41"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2392,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Title V: IMMOVABLE PROPERTY USED AS SURETY.......................................................................41",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "TITLE V – IMMOVABLE PROPERTY USED AS SURETY.......................................................................41"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2393,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Chapter 12: MORTGAGE ...............................................................................................................................41",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "CHAPTER 12 – MORTGAGE ...............................................................................................................................41"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2394,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Chapter 13: ANTICHRÈSE..............................................................................................................................43",
-    "page_number": 1,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "CHAPTER 13 – ANTICHRÈSE..............................................................................................................................43"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2395,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Chapter 14: GAGE ........................................................................................................................................45",
+    "section_title": "Chapter 14: GAGE",
     "page_number": 1,
     "blocks": [
       {
@@ -465,118 +50,10 @@
     ]
   },
   {
-    "chunk_index": 2396,
+    "chunk_index": 3349,
     "law_name": "Land Law",
     "law_code": "LAND",
-    "section_title": "Title VI: CADASTRE...................................................................................................................................46",
-    "page_number": 2,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "TITLE VI – CADASTRE...................................................................................................................................46"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2397,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Chapter 15: CADASTRAL ADMINISTRATION .................................................................................................46",
-    "page_number": 2,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "CHAPTER 15 – CADASTRAL ADMINISTRATION .................................................................................................46"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2398,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Chapter 16: CADASTRAL SURVEYS...............................................................................................................48",
-    "page_number": 2,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "CHAPTER 16 – CADASTRAL SURVEYS...............................................................................................................48"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2399,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Chapter 17: CADASTRAL REGISTER AND DOCUMENTS..................................................................................49",
-    "page_number": 2,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "CHAPTER 17 –CADASTRAL REGISTER AND DOCUMENTS..................................................................................49"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2400,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Chapter 18: CADASTRAL TITLES AND INFORMATION ...................................................................................50",
-    "page_number": 2,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "CHAPTER 18 – CADASTRAL TITLES AND INFORMATION ...................................................................................50"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2401,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Title VII: PENALTY PROVISIONS ..........................................................................................................51",
-    "page_number": 2,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "TITLE VII – PENALTY PROVISIONS ..........................................................................................................51"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2402,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Chapter 19: INFRINGEMENTS ON OWNERSHIP...............................................................................................51",
-    "page_number": 2,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "CHAPTER 19 – INFRINGEMENTS ON OWNERSHIP...............................................................................................51"
-      },
-      {
-        "type": "text",
-        "content": "Part 1 – Infringements against Public or Private Property Committed by individuals ..............................52 \nSub-part 1 – Infringements against private ownership.............................................................................................52 \nSub-part 2 – Infringements against the Public Property...........................................................................................53"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2403,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Part 2: Infringements against public or private property by administrative authorities...........................53",
-    "page_number": 2,
-    "blocks": [
-      {
-        "type": "text",
-        "content": "Part 2 – Infringements against public or private property by administrative authorities...........................53"
-      }
-    ]
-  },
-  {
-    "chunk_index": 2404,
-    "law_name": "Land Law",
-    "law_code": "LAND",
-    "section_title": "Title VIII: FINAL PROVISIONS ...............................................................................................................55",
+    "section_title": "Title VIII: FINAL PROVISIONS",
     "page_number": 2,
     "blocks": [
       {
@@ -610,7 +87,7 @@
     ]
   },
   {
-    "chunk_index": 2405,
+    "chunk_index": 3350,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 1",
@@ -639,7 +116,7 @@
     ]
   },
   {
-    "chunk_index": 2406,
+    "chunk_index": 3351,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 2",
@@ -660,7 +137,7 @@
     ]
   },
   {
-    "chunk_index": 2407,
+    "chunk_index": 3352,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 3",
@@ -681,7 +158,7 @@
     ]
   },
   {
-    "chunk_index": 2408,
+    "chunk_index": 3353,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Title I: PRIVATE AND PUBLIC OWNERSHIP",
@@ -714,7 +191,7 @@
     ]
   },
   {
-    "chunk_index": 2409,
+    "chunk_index": 3354,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 1: Principles of Ownership",
@@ -727,7 +204,7 @@
     ]
   },
   {
-    "chunk_index": 2410,
+    "chunk_index": 3355,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 4",
@@ -744,7 +221,7 @@
     ]
   },
   {
-    "chunk_index": 2411,
+    "chunk_index": 3356,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 5",
@@ -765,7 +242,7 @@
     ]
   },
   {
-    "chunk_index": 2412,
+    "chunk_index": 3357,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 44: ¶3 of the Constitution.",
@@ -778,7 +255,7 @@
     ]
   },
   {
-    "chunk_index": 2413,
+    "chunk_index": 3358,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 6",
@@ -795,7 +272,7 @@
     ]
   },
   {
-    "chunk_index": 2414,
+    "chunk_index": 3359,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 7",
@@ -812,7 +289,7 @@
     ]
   },
   {
-    "chunk_index": 2415,
+    "chunk_index": 3360,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 8",
@@ -841,7 +318,7 @@
     ]
   },
   {
-    "chunk_index": 2416,
+    "chunk_index": 3361,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 9",
@@ -862,7 +339,7 @@
     ]
   },
   {
-    "chunk_index": 2417,
+    "chunk_index": 3362,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 10",
@@ -879,7 +356,7 @@
     ]
   },
   {
-    "chunk_index": 2418,
+    "chunk_index": 3363,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 11",
@@ -908,7 +385,7 @@
     ]
   },
   {
-    "chunk_index": 2419,
+    "chunk_index": 3364,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 2: Public Ownership",
@@ -921,7 +398,7 @@
     ]
   },
   {
-    "chunk_index": 2420,
+    "chunk_index": 3365,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 12",
@@ -938,7 +415,7 @@
     ]
   },
   {
-    "chunk_index": 2421,
+    "chunk_index": 3366,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 13",
@@ -955,7 +432,7 @@
     ]
   },
   {
-    "chunk_index": 2422,
+    "chunk_index": 3367,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 14",
@@ -972,7 +449,7 @@
     ]
   },
   {
-    "chunk_index": 2423,
+    "chunk_index": 3368,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 15",
@@ -1005,7 +482,7 @@
     ]
   },
   {
-    "chunk_index": 2424,
+    "chunk_index": 3369,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 16",
@@ -1022,7 +499,7 @@
     ]
   },
   {
-    "chunk_index": 2425,
+    "chunk_index": 3370,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 17",
@@ -1051,7 +528,7 @@
     ]
   },
   {
-    "chunk_index": 2426,
+    "chunk_index": 3371,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 18",
@@ -1072,7 +549,7 @@
     ]
   },
   {
-    "chunk_index": 2427,
+    "chunk_index": 3372,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 19",
@@ -1101,7 +578,7 @@
     ]
   },
   {
-    "chunk_index": 2428,
+    "chunk_index": 3373,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 3: Collective Ownership",
@@ -1114,7 +591,7 @@
     ]
   },
   {
-    "chunk_index": 2429,
+    "chunk_index": 3374,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Part 1: Monastery Immovable Property",
@@ -1127,7 +604,7 @@
     ]
   },
   {
-    "chunk_index": 2430,
+    "chunk_index": 3375,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 20",
@@ -1144,7 +621,7 @@
     ]
   },
   {
-    "chunk_index": 2431,
+    "chunk_index": 3376,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 21",
@@ -1161,7 +638,7 @@
     ]
   },
   {
-    "chunk_index": 2432,
+    "chunk_index": 3377,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 22",
@@ -1178,7 +655,7 @@
     ]
   },
   {
-    "chunk_index": 2433,
+    "chunk_index": 3378,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Part 2: Immovable Property of Indigenous Communities",
@@ -1195,7 +672,7 @@
     ]
   },
   {
-    "chunk_index": 2434,
+    "chunk_index": 3379,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 23",
@@ -1212,7 +689,7 @@
     ]
   },
   {
-    "chunk_index": 2435,
+    "chunk_index": 3380,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 24",
@@ -1241,7 +718,7 @@
     ]
   },
   {
-    "chunk_index": 2436,
+    "chunk_index": 3381,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 25",
@@ -1258,7 +735,7 @@
     ]
   },
   {
-    "chunk_index": 2437,
+    "chunk_index": 3382,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 26",
@@ -1275,7 +752,7 @@
     ]
   },
   {
-    "chunk_index": 2438,
+    "chunk_index": 3383,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 27",
@@ -1292,7 +769,7 @@
     ]
   },
   {
-    "chunk_index": 2439,
+    "chunk_index": 3384,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 28",
@@ -1317,7 +794,7 @@
     ]
   },
   {
-    "chunk_index": 2440,
+    "chunk_index": 3385,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Title II: ACQUISITION OF OWNERSHIP",
@@ -1330,7 +807,7 @@
     ]
   },
   {
-    "chunk_index": 2441,
+    "chunk_index": 3386,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 4: Reconstitution of ownership over immovable property ownership by",
@@ -1343,7 +820,7 @@
     ]
   },
   {
-    "chunk_index": 2442,
+    "chunk_index": 3387,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 29",
@@ -1360,7 +837,7 @@
     ]
   },
   {
-    "chunk_index": 2443,
+    "chunk_index": 3388,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 30",
@@ -1377,7 +854,7 @@
     ]
   },
   {
-    "chunk_index": 2444,
+    "chunk_index": 3389,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 31",
@@ -1406,7 +883,7 @@
     ]
   },
   {
-    "chunk_index": 2445,
+    "chunk_index": 3390,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 32",
@@ -1423,7 +900,7 @@
     ]
   },
   {
-    "chunk_index": 2446,
+    "chunk_index": 3391,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 33",
@@ -1444,7 +921,7 @@
     ]
   },
   {
-    "chunk_index": 2447,
+    "chunk_index": 3392,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 34",
@@ -1461,7 +938,7 @@
     ]
   },
   {
-    "chunk_index": 2448,
+    "chunk_index": 3393,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 35",
@@ -1478,7 +955,7 @@
     ]
   },
   {
-    "chunk_index": 2449,
+    "chunk_index": 3394,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 36",
@@ -1503,7 +980,7 @@
     ]
   },
   {
-    "chunk_index": 2450,
+    "chunk_index": 3395,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 37",
@@ -1520,7 +997,7 @@
     ]
   },
   {
-    "chunk_index": 2451,
+    "chunk_index": 3396,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 38",
@@ -1537,7 +1014,7 @@
     ]
   },
   {
-    "chunk_index": 2452,
+    "chunk_index": 3397,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 39",
@@ -1554,7 +1031,7 @@
     ]
   },
   {
-    "chunk_index": 2453,
+    "chunk_index": 3398,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 40",
@@ -1587,7 +1064,7 @@
     ]
   },
   {
-    "chunk_index": 2454,
+    "chunk_index": 3399,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 41",
@@ -1604,7 +1081,7 @@
     ]
   },
   {
-    "chunk_index": 2455,
+    "chunk_index": 3400,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 42",
@@ -1621,7 +1098,7 @@
     ]
   },
   {
-    "chunk_index": 2456,
+    "chunk_index": 3401,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 43",
@@ -1638,7 +1115,7 @@
     ]
   },
   {
-    "chunk_index": 2457,
+    "chunk_index": 3402,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 44",
@@ -1667,7 +1144,7 @@
     ]
   },
   {
-    "chunk_index": 2458,
+    "chunk_index": 3403,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 45",
@@ -1684,7 +1161,7 @@
     ]
   },
   {
-    "chunk_index": 2459,
+    "chunk_index": 3404,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 46",
@@ -1701,7 +1178,7 @@
     ]
   },
   {
-    "chunk_index": 2460,
+    "chunk_index": 3405,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 47",
@@ -1722,7 +1199,7 @@
     ]
   },
   {
-    "chunk_index": 2461,
+    "chunk_index": 3406,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 5: Land Concessions",
@@ -1735,7 +1212,7 @@
     ]
   },
   {
-    "chunk_index": 2462,
+    "chunk_index": 3407,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 48",
@@ -1752,7 +1229,7 @@
     ]
   },
   {
-    "chunk_index": 2463,
+    "chunk_index": 3408,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 49",
@@ -1777,7 +1254,7 @@
     ]
   },
   {
-    "chunk_index": 2464,
+    "chunk_index": 3409,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 50",
@@ -1794,7 +1271,7 @@
     ]
   },
   {
-    "chunk_index": 2465,
+    "chunk_index": 3410,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 51",
@@ -1811,7 +1288,7 @@
     ]
   },
   {
-    "chunk_index": 2466,
+    "chunk_index": 3411,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 52",
@@ -1828,7 +1305,7 @@
     ]
   },
   {
-    "chunk_index": 2467,
+    "chunk_index": 3412,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 53",
@@ -1845,7 +1322,7 @@
     ]
   },
   {
-    "chunk_index": 2468,
+    "chunk_index": 3413,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 54",
@@ -1874,7 +1351,7 @@
     ]
   },
   {
-    "chunk_index": 2469,
+    "chunk_index": 3414,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 55",
@@ -1891,7 +1368,7 @@
     ]
   },
   {
-    "chunk_index": 2470,
+    "chunk_index": 3415,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 56",
@@ -1908,7 +1385,7 @@
     ]
   },
   {
-    "chunk_index": 2471,
+    "chunk_index": 3416,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 57",
@@ -1925,7 +1402,7 @@
     ]
   },
   {
-    "chunk_index": 2472,
+    "chunk_index": 3417,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 58",
@@ -1942,7 +1419,7 @@
     ]
   },
   {
-    "chunk_index": 2473,
+    "chunk_index": 3418,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 59",
@@ -1971,7 +1448,7 @@
     ]
   },
   {
-    "chunk_index": 2474,
+    "chunk_index": 3419,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 60",
@@ -1988,7 +1465,7 @@
     ]
   },
   {
-    "chunk_index": 2475,
+    "chunk_index": 3420,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 61",
@@ -2005,7 +1482,7 @@
     ]
   },
   {
-    "chunk_index": 2476,
+    "chunk_index": 3421,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 62",
@@ -2022,7 +1499,7 @@
     ]
   },
   {
-    "chunk_index": 2477,
+    "chunk_index": 3422,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 6: Means of Acquisition of Ownership",
@@ -2035,7 +1512,7 @@
     ]
   },
   {
-    "chunk_index": 2478,
+    "chunk_index": 3423,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 63",
@@ -2052,7 +1529,7 @@
     ]
   },
   {
-    "chunk_index": 2479,
+    "chunk_index": 3424,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Part 1: Acquisition through Sale of Immovable Property",
@@ -2065,7 +1542,7 @@
     ]
   },
   {
-    "chunk_index": 2480,
+    "chunk_index": 3425,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 64",
@@ -2090,7 +1567,7 @@
     ]
   },
   {
-    "chunk_index": 2481,
+    "chunk_index": 3426,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 65",
@@ -2107,7 +1584,7 @@
     ]
   },
   {
-    "chunk_index": 2482,
+    "chunk_index": 3427,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 66",
@@ -2124,7 +1601,7 @@
     ]
   },
   {
-    "chunk_index": 2483,
+    "chunk_index": 3428,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 67",
@@ -2141,7 +1618,7 @@
     ]
   },
   {
-    "chunk_index": 2484,
+    "chunk_index": 3429,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 68",
@@ -2158,7 +1635,7 @@
     ]
   },
   {
-    "chunk_index": 2485,
+    "chunk_index": 3430,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 69",
@@ -2175,7 +1652,7 @@
     ]
   },
   {
-    "chunk_index": 2486,
+    "chunk_index": 3431,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Part 2: Acquisition by Exchange of Immovable Properties",
@@ -2188,7 +1665,7 @@
     ]
   },
   {
-    "chunk_index": 2487,
+    "chunk_index": 3432,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 70",
@@ -2217,7 +1694,7 @@
     ]
   },
   {
-    "chunk_index": 2488,
+    "chunk_index": 3433,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Part 3: Acquisition by Succession",
@@ -2230,7 +1707,7 @@
     ]
   },
   {
-    "chunk_index": 2489,
+    "chunk_index": 3434,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 71",
@@ -2247,7 +1724,7 @@
     ]
   },
   {
-    "chunk_index": 2490,
+    "chunk_index": 3435,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 72",
@@ -2264,7 +1741,7 @@
     ]
   },
   {
-    "chunk_index": 2491,
+    "chunk_index": 3436,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 73",
@@ -2281,7 +1758,7 @@
     ]
   },
   {
-    "chunk_index": 2492,
+    "chunk_index": 3437,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 74",
@@ -2298,7 +1775,7 @@
     ]
   },
   {
-    "chunk_index": 2493,
+    "chunk_index": 3438,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 75",
@@ -2323,7 +1800,7 @@
     ]
   },
   {
-    "chunk_index": 2494,
+    "chunk_index": 3439,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 76",
@@ -2340,7 +1817,7 @@
     ]
   },
   {
-    "chunk_index": 2495,
+    "chunk_index": 3440,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 77",
@@ -2357,7 +1834,7 @@
     ]
   },
   {
-    "chunk_index": 2496,
+    "chunk_index": 3441,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 78",
@@ -2374,7 +1851,7 @@
     ]
   },
   {
-    "chunk_index": 2497,
+    "chunk_index": 3442,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 79",
@@ -2391,7 +1868,7 @@
     ]
   },
   {
-    "chunk_index": 2498,
+    "chunk_index": 3443,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Part 4: Acquisition by Gift",
@@ -2404,7 +1881,7 @@
     ]
   },
   {
-    "chunk_index": 2499,
+    "chunk_index": 3444,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 80",
@@ -2421,7 +1898,7 @@
     ]
   },
   {
-    "chunk_index": 2500,
+    "chunk_index": 3445,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 81",
@@ -2438,7 +1915,7 @@
     ]
   },
   {
-    "chunk_index": 2501,
+    "chunk_index": 3446,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 82",
@@ -2455,7 +1932,7 @@
     ]
   },
   {
-    "chunk_index": 2502,
+    "chunk_index": 3447,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 83",
@@ -2484,7 +1961,7 @@
     ]
   },
   {
-    "chunk_index": 2503,
+    "chunk_index": 3448,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 84",
@@ -2501,7 +1978,7 @@
     ]
   },
   {
-    "chunk_index": 2504,
+    "chunk_index": 3449,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Title III: THE REGIME OF PRIVATE OWNERSHIP",
@@ -2514,7 +1991,7 @@
     ]
   },
   {
-    "chunk_index": 2505,
+    "chunk_index": 3450,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 7: Rights and Obligations of Owners",
@@ -2527,7 +2004,7 @@
     ]
   },
   {
-    "chunk_index": 2506,
+    "chunk_index": 3451,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Part 1: Enjoyment of the Benefits of Ownership",
@@ -2540,7 +2017,7 @@
     ]
   },
   {
-    "chunk_index": 2507,
+    "chunk_index": 3452,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 85",
@@ -2557,7 +2034,7 @@
     ]
   },
   {
-    "chunk_index": 2508,
+    "chunk_index": 3453,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 86",
@@ -2574,7 +2051,7 @@
     ]
   },
   {
-    "chunk_index": 2509,
+    "chunk_index": 3454,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 87",
@@ -2591,7 +2068,7 @@
     ]
   },
   {
-    "chunk_index": 2510,
+    "chunk_index": 3455,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 88",
@@ -2608,7 +2085,7 @@
     ]
   },
   {
-    "chunk_index": 2511,
+    "chunk_index": 3456,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 89",
@@ -2633,7 +2110,7 @@
     ]
   },
   {
-    "chunk_index": 2512,
+    "chunk_index": 3457,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 90",
@@ -2654,7 +2131,7 @@
     ]
   },
   {
-    "chunk_index": 2513,
+    "chunk_index": 3458,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 91",
@@ -2671,7 +2148,7 @@
     ]
   },
   {
-    "chunk_index": 2514,
+    "chunk_index": 3459,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 92",
@@ -2688,7 +2165,7 @@
     ]
   },
   {
-    "chunk_index": 2515,
+    "chunk_index": 3460,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 93",
@@ -2705,7 +2182,7 @@
     ]
   },
   {
-    "chunk_index": 2516,
+    "chunk_index": 3461,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Part 2: Accession to Fruits and Products of Ownership",
@@ -2718,7 +2195,7 @@
     ]
   },
   {
-    "chunk_index": 2517,
+    "chunk_index": 3462,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 94",
@@ -2735,7 +2212,7 @@
     ]
   },
   {
-    "chunk_index": 2518,
+    "chunk_index": 3463,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 95",
@@ -2760,7 +2237,7 @@
     ]
   },
   {
-    "chunk_index": 2519,
+    "chunk_index": 3464,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Part 3: Accretion of Ownership",
@@ -2777,7 +2254,7 @@
     ]
   },
   {
-    "chunk_index": 2520,
+    "chunk_index": 3465,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 96",
@@ -2794,7 +2271,7 @@
     ]
   },
   {
-    "chunk_index": 2521,
+    "chunk_index": 3466,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 97",
@@ -2811,7 +2288,7 @@
     ]
   },
   {
-    "chunk_index": 2522,
+    "chunk_index": 3467,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 98",
@@ -2832,7 +2309,7 @@
     ]
   },
   {
-    "chunk_index": 2523,
+    "chunk_index": 3468,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 99",
@@ -2857,7 +2334,7 @@
     ]
   },
   {
-    "chunk_index": 2524,
+    "chunk_index": 3469,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 100",
@@ -2874,7 +2351,7 @@
     ]
   },
   {
-    "chunk_index": 2525,
+    "chunk_index": 3470,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 101",
@@ -2895,7 +2372,7 @@
     ]
   },
   {
-    "chunk_index": 2526,
+    "chunk_index": 3471,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 102",
@@ -2912,7 +2389,7 @@
     ]
   },
   {
-    "chunk_index": 2527,
+    "chunk_index": 3472,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 103",
@@ -2933,7 +2410,7 @@
     ]
   },
   {
-    "chunk_index": 2528,
+    "chunk_index": 3473,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 104",
@@ -2962,7 +2439,7 @@
     ]
   },
   {
-    "chunk_index": 2529,
+    "chunk_index": 3474,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 105",
@@ -2979,7 +2456,7 @@
     ]
   },
   {
-    "chunk_index": 2530,
+    "chunk_index": 3475,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Part 4: Leases on Immovable Property",
@@ -2992,7 +2469,7 @@
     ]
   },
   {
-    "chunk_index": 2531,
+    "chunk_index": 3476,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 106",
@@ -3009,7 +2486,7 @@
     ]
   },
   {
-    "chunk_index": 2532,
+    "chunk_index": 3477,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 107",
@@ -3034,7 +2511,7 @@
     ]
   },
   {
-    "chunk_index": 2533,
+    "chunk_index": 3478,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 108",
@@ -3051,7 +2528,7 @@
     ]
   },
   {
-    "chunk_index": 2534,
+    "chunk_index": 3479,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 109",
@@ -3068,7 +2545,7 @@
     ]
   },
   {
-    "chunk_index": 2535,
+    "chunk_index": 3480,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 110",
@@ -3085,7 +2562,7 @@
     ]
   },
   {
-    "chunk_index": 2536,
+    "chunk_index": 3481,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 111",
@@ -3102,7 +2579,7 @@
     ]
   },
   {
-    "chunk_index": 2537,
+    "chunk_index": 3482,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 112",
@@ -3127,7 +2604,7 @@
     ]
   },
   {
-    "chunk_index": 2538,
+    "chunk_index": 3483,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 113",
@@ -3144,7 +2621,7 @@
     ]
   },
   {
-    "chunk_index": 2539,
+    "chunk_index": 3484,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Part 5: Land Rules",
@@ -3157,7 +2634,7 @@
     ]
   },
   {
-    "chunk_index": 2540,
+    "chunk_index": 3485,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 114",
@@ -3174,7 +2651,7 @@
     ]
   },
   {
-    "chunk_index": 2541,
+    "chunk_index": 3486,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 115",
@@ -3191,7 +2668,7 @@
     ]
   },
   {
-    "chunk_index": 2542,
+    "chunk_index": 3487,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 116",
@@ -3208,7 +2685,7 @@
     ]
   },
   {
-    "chunk_index": 2543,
+    "chunk_index": 3488,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 8: Limited Proprietary Rights",
@@ -3221,7 +2698,7 @@
     ]
   },
   {
-    "chunk_index": 2544,
+    "chunk_index": 3489,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 117",
@@ -3238,7 +2715,7 @@
     ]
   },
   {
-    "chunk_index": 2545,
+    "chunk_index": 3490,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 118",
@@ -3255,7 +2732,7 @@
     ]
   },
   {
-    "chunk_index": 2546,
+    "chunk_index": 3491,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Part 1: Usufruct",
@@ -3268,7 +2745,7 @@
     ]
   },
   {
-    "chunk_index": 2547,
+    "chunk_index": 3492,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 119",
@@ -3285,7 +2762,7 @@
     ]
   },
   {
-    "chunk_index": 2548,
+    "chunk_index": 3493,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 120",
@@ -3314,7 +2791,7 @@
     ]
   },
   {
-    "chunk_index": 2549,
+    "chunk_index": 3494,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 121",
@@ -3331,7 +2808,7 @@
     ]
   },
   {
-    "chunk_index": 2550,
+    "chunk_index": 3495,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 122",
@@ -3348,7 +2825,7 @@
     ]
   },
   {
-    "chunk_index": 2551,
+    "chunk_index": 3496,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 123",
@@ -3365,7 +2842,7 @@
     ]
   },
   {
-    "chunk_index": 2552,
+    "chunk_index": 3497,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 124",
@@ -3382,7 +2859,7 @@
     ]
   },
   {
-    "chunk_index": 2553,
+    "chunk_index": 3498,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 125",
@@ -3399,7 +2876,7 @@
     ]
   },
   {
-    "chunk_index": 2554,
+    "chunk_index": 3499,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 126",
@@ -3416,7 +2893,7 @@
     ]
   },
   {
-    "chunk_index": 2555,
+    "chunk_index": 3500,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 127",
@@ -3433,7 +2910,7 @@
     ]
   },
   {
-    "chunk_index": 2556,
+    "chunk_index": 3501,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 128",
@@ -3450,7 +2927,7 @@
     ]
   },
   {
-    "chunk_index": 2557,
+    "chunk_index": 3502,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 129",
@@ -3479,7 +2956,7 @@
     ]
   },
   {
-    "chunk_index": 2558,
+    "chunk_index": 3503,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 130",
@@ -3496,7 +2973,7 @@
     ]
   },
   {
-    "chunk_index": 2559,
+    "chunk_index": 3504,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 131",
@@ -3513,7 +2990,7 @@
     ]
   },
   {
-    "chunk_index": 2560,
+    "chunk_index": 3505,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 132",
@@ -3530,7 +3007,7 @@
     ]
   },
   {
-    "chunk_index": 2561,
+    "chunk_index": 3506,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 133",
@@ -3547,7 +3024,7 @@
     ]
   },
   {
-    "chunk_index": 2562,
+    "chunk_index": 3507,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 134",
@@ -3576,7 +3053,7 @@
     ]
   },
   {
-    "chunk_index": 2563,
+    "chunk_index": 3508,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 135",
@@ -3593,7 +3070,7 @@
     ]
   },
   {
-    "chunk_index": 2564,
+    "chunk_index": 3509,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 136",
@@ -3610,7 +3087,7 @@
     ]
   },
   {
-    "chunk_index": 2565,
+    "chunk_index": 3510,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 137",
@@ -3627,7 +3104,7 @@
     ]
   },
   {
-    "chunk_index": 2566,
+    "chunk_index": 3511,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Part 2: The Rights to Use and Habitation",
@@ -3640,7 +3117,7 @@
     ]
   },
   {
-    "chunk_index": 2567,
+    "chunk_index": 3512,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 138",
@@ -3657,7 +3134,7 @@
     ]
   },
   {
-    "chunk_index": 2568,
+    "chunk_index": 3513,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 139",
@@ -3686,7 +3163,7 @@
     ]
   },
   {
-    "chunk_index": 2569,
+    "chunk_index": 3514,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 140",
@@ -3703,7 +3180,7 @@
     ]
   },
   {
-    "chunk_index": 2570,
+    "chunk_index": 3515,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 141",
@@ -3720,7 +3197,7 @@
     ]
   },
   {
-    "chunk_index": 2571,
+    "chunk_index": 3516,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Part 3: Easements",
@@ -3733,7 +3210,7 @@
     ]
   },
   {
-    "chunk_index": 2572,
+    "chunk_index": 3517,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 142",
@@ -3754,7 +3231,7 @@
     ]
   },
   {
-    "chunk_index": 2573,
+    "chunk_index": 3518,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 143",
@@ -3775,7 +3252,7 @@
     ]
   },
   {
-    "chunk_index": 2574,
+    "chunk_index": 3519,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 144",
@@ -3804,7 +3281,7 @@
     ]
   },
   {
-    "chunk_index": 2575,
+    "chunk_index": 3520,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 145",
@@ -3821,7 +3298,7 @@
     ]
   },
   {
-    "chunk_index": 2576,
+    "chunk_index": 3521,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 146",
@@ -3842,7 +3319,7 @@
     ]
   },
   {
-    "chunk_index": 2577,
+    "chunk_index": 3522,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 147",
@@ -3859,7 +3336,7 @@
     ]
   },
   {
-    "chunk_index": 2578,
+    "chunk_index": 3523,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 148",
@@ -3892,7 +3369,7 @@
     ]
   },
   {
-    "chunk_index": 2579,
+    "chunk_index": 3524,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 149",
@@ -3909,7 +3386,7 @@
     ]
   },
   {
-    "chunk_index": 2580,
+    "chunk_index": 3525,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 150",
@@ -3926,7 +3403,7 @@
     ]
   },
   {
-    "chunk_index": 2581,
+    "chunk_index": 3526,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 151",
@@ -3943,7 +3420,7 @@
     ]
   },
   {
-    "chunk_index": 2582,
+    "chunk_index": 3527,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 152",
@@ -3960,7 +3437,7 @@
     ]
   },
   {
-    "chunk_index": 2583,
+    "chunk_index": 3528,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 153",
@@ -3977,7 +3454,7 @@
     ]
   },
   {
-    "chunk_index": 2584,
+    "chunk_index": 3529,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 154",
@@ -3994,7 +3471,7 @@
     ]
   },
   {
-    "chunk_index": 2585,
+    "chunk_index": 3530,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 155",
@@ -4019,7 +3496,7 @@
     ]
   },
   {
-    "chunk_index": 2586,
+    "chunk_index": 3531,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 156",
@@ -4036,7 +3513,7 @@
     ]
   },
   {
-    "chunk_index": 2587,
+    "chunk_index": 3532,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 157",
@@ -4053,7 +3530,7 @@
     ]
   },
   {
-    "chunk_index": 2588,
+    "chunk_index": 3533,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 158",
@@ -4070,7 +3547,7 @@
     ]
   },
   {
-    "chunk_index": 2589,
+    "chunk_index": 3534,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 159",
@@ -4091,7 +3568,7 @@
     ]
   },
   {
-    "chunk_index": 2590,
+    "chunk_index": 3535,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 160",
@@ -4108,7 +3585,7 @@
     ]
   },
   {
-    "chunk_index": 2591,
+    "chunk_index": 3536,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 161",
@@ -4125,7 +3602,7 @@
     ]
   },
   {
-    "chunk_index": 2592,
+    "chunk_index": 3537,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 162",
@@ -4150,7 +3627,7 @@
     ]
   },
   {
-    "chunk_index": 2593,
+    "chunk_index": 3538,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 163",
@@ -4167,7 +3644,7 @@
     ]
   },
   {
-    "chunk_index": 2594,
+    "chunk_index": 3539,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 164",
@@ -4184,7 +3661,7 @@
     ]
   },
   {
-    "chunk_index": 2595,
+    "chunk_index": 3540,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 165",
@@ -4201,7 +3678,7 @@
     ]
   },
   {
-    "chunk_index": 2596,
+    "chunk_index": 3541,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 166",
@@ -4222,7 +3699,7 @@
     ]
   },
   {
-    "chunk_index": 2597,
+    "chunk_index": 3542,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 167",
@@ -4239,7 +3716,7 @@
     ]
   },
   {
-    "chunk_index": 2598,
+    "chunk_index": 3543,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Title IV: THE FORMS OF OWNERSHIP",
@@ -4252,7 +3729,7 @@
     ]
   },
   {
-    "chunk_index": 2599,
+    "chunk_index": 3544,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 9: Undivided Ownership",
@@ -4265,7 +3742,7 @@
     ]
   },
   {
-    "chunk_index": 2600,
+    "chunk_index": 3545,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 168",
@@ -4294,7 +3771,7 @@
     ]
   },
   {
-    "chunk_index": 2601,
+    "chunk_index": 3546,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 169",
@@ -4311,7 +3788,7 @@
     ]
   },
   {
-    "chunk_index": 2602,
+    "chunk_index": 3547,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 170",
@@ -4328,7 +3805,7 @@
     ]
   },
   {
-    "chunk_index": 2603,
+    "chunk_index": 3548,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 171",
@@ -4345,7 +3822,7 @@
     ]
   },
   {
-    "chunk_index": 2604,
+    "chunk_index": 3549,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 172",
@@ -4362,7 +3839,7 @@
     ]
   },
   {
-    "chunk_index": 2605,
+    "chunk_index": 3550,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 173",
@@ -4379,7 +3856,7 @@
     ]
   },
   {
-    "chunk_index": 2606,
+    "chunk_index": 3551,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 174",
@@ -4404,7 +3881,7 @@
     ]
   },
   {
-    "chunk_index": 2607,
+    "chunk_index": 3552,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 10: Co-Ownership",
@@ -4417,7 +3894,7 @@
     ]
   },
   {
-    "chunk_index": 2608,
+    "chunk_index": 3553,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 175",
@@ -4438,7 +3915,7 @@
     ]
   },
   {
-    "chunk_index": 2609,
+    "chunk_index": 3554,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 176",
@@ -4455,7 +3932,7 @@
     ]
   },
   {
-    "chunk_index": 2610,
+    "chunk_index": 3555,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 177",
@@ -4472,7 +3949,7 @@
     ]
   },
   {
-    "chunk_index": 2611,
+    "chunk_index": 3556,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 178",
@@ -4489,7 +3966,7 @@
     ]
   },
   {
-    "chunk_index": 2612,
+    "chunk_index": 3557,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 179",
@@ -4518,7 +3995,7 @@
     ]
   },
   {
-    "chunk_index": 2613,
+    "chunk_index": 3558,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 180",
@@ -4535,7 +4012,7 @@
     ]
   },
   {
-    "chunk_index": 2614,
+    "chunk_index": 3559,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 181",
@@ -4552,7 +4029,7 @@
     ]
   },
   {
-    "chunk_index": 2615,
+    "chunk_index": 3560,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 182",
@@ -4569,7 +4046,7 @@
     ]
   },
   {
-    "chunk_index": 2616,
+    "chunk_index": 3561,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 183",
@@ -4594,7 +4071,7 @@
     ]
   },
   {
-    "chunk_index": 2617,
+    "chunk_index": 3562,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 184",
@@ -4611,7 +4088,7 @@
     ]
   },
   {
-    "chunk_index": 2618,
+    "chunk_index": 3563,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 185",
@@ -4628,7 +4105,7 @@
     ]
   },
   {
-    "chunk_index": 2619,
+    "chunk_index": 3564,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 11: Joint-Ownership",
@@ -4641,7 +4118,7 @@
     ]
   },
   {
-    "chunk_index": 2620,
+    "chunk_index": 3565,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 186",
@@ -4666,7 +4143,7 @@
     ]
   },
   {
-    "chunk_index": 2621,
+    "chunk_index": 3566,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Part 1: Jointly-owned walls",
@@ -4683,7 +4160,7 @@
     ]
   },
   {
-    "chunk_index": 2622,
+    "chunk_index": 3567,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 187",
@@ -4700,7 +4177,7 @@
     ]
   },
   {
-    "chunk_index": 2623,
+    "chunk_index": 3568,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 188",
@@ -4717,7 +4194,7 @@
     ]
   },
   {
-    "chunk_index": 2624,
+    "chunk_index": 3569,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 189",
@@ -4734,7 +4211,7 @@
     ]
   },
   {
-    "chunk_index": 2625,
+    "chunk_index": 3570,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 190",
@@ -4751,7 +4228,7 @@
     ]
   },
   {
-    "chunk_index": 2626,
+    "chunk_index": 3571,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 191",
@@ -4768,7 +4245,7 @@
     ]
   },
   {
-    "chunk_index": 2627,
+    "chunk_index": 3572,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 192",
@@ -4793,7 +4270,7 @@
     ]
   },
   {
-    "chunk_index": 2628,
+    "chunk_index": 3573,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 193",
@@ -4810,7 +4287,7 @@
     ]
   },
   {
-    "chunk_index": 2629,
+    "chunk_index": 3574,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Part 2: Jointly-owned ditches, fences and dikes",
@@ -4823,7 +4300,7 @@
     ]
   },
   {
-    "chunk_index": 2630,
+    "chunk_index": 3575,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 194",
@@ -4840,7 +4317,7 @@
     ]
   },
   {
-    "chunk_index": 2631,
+    "chunk_index": 3576,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 195",
@@ -4857,7 +4334,7 @@
     ]
   },
   {
-    "chunk_index": 2632,
+    "chunk_index": 3577,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 196",
@@ -4874,7 +4351,7 @@
     ]
   },
   {
-    "chunk_index": 2633,
+    "chunk_index": 3578,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Title V: IMMOVABLE PROPERTY USED AS SURETY",
@@ -4887,7 +4364,7 @@
     ]
   },
   {
-    "chunk_index": 2634,
+    "chunk_index": 3579,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 197",
@@ -4904,7 +4381,7 @@
     ]
   },
   {
-    "chunk_index": 2635,
+    "chunk_index": 3580,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 12: Mortgage",
@@ -4917,7 +4394,7 @@
     ]
   },
   {
-    "chunk_index": 2636,
+    "chunk_index": 3581,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 198",
@@ -4942,7 +4419,7 @@
     ]
   },
   {
-    "chunk_index": 2637,
+    "chunk_index": 3582,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 199",
@@ -4959,7 +4436,7 @@
     ]
   },
   {
-    "chunk_index": 2638,
+    "chunk_index": 3583,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 200",
@@ -4976,7 +4453,7 @@
     ]
   },
   {
-    "chunk_index": 2639,
+    "chunk_index": 3584,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 201",
@@ -4993,7 +4470,7 @@
     ]
   },
   {
-    "chunk_index": 2640,
+    "chunk_index": 3585,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 202",
@@ -5010,7 +4487,7 @@
     ]
   },
   {
-    "chunk_index": 2641,
+    "chunk_index": 3586,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 203",
@@ -5027,7 +4504,7 @@
     ]
   },
   {
-    "chunk_index": 2642,
+    "chunk_index": 3587,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 204",
@@ -5044,7 +4521,7 @@
     ]
   },
   {
-    "chunk_index": 2643,
+    "chunk_index": 3588,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 205",
@@ -5069,7 +4546,7 @@
     ]
   },
   {
-    "chunk_index": 2644,
+    "chunk_index": 3589,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 13: Antichrèse",
@@ -5086,7 +4563,7 @@
     ]
   },
   {
-    "chunk_index": 2645,
+    "chunk_index": 3590,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 13: concerns “antichrèse,” or pledge of",
@@ -5107,7 +4584,7 @@
     ]
   },
   {
-    "chunk_index": 2646,
+    "chunk_index": 3591,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 206",
@@ -5124,7 +4601,7 @@
     ]
   },
   {
-    "chunk_index": 2647,
+    "chunk_index": 3592,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 207",
@@ -5141,7 +4618,7 @@
     ]
   },
   {
-    "chunk_index": 2648,
+    "chunk_index": 3593,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 208",
@@ -5158,7 +4635,7 @@
     ]
   },
   {
-    "chunk_index": 2649,
+    "chunk_index": 3594,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 209",
@@ -5187,7 +4664,7 @@
     ]
   },
   {
-    "chunk_index": 2650,
+    "chunk_index": 3595,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 210",
@@ -5204,7 +4681,7 @@
     ]
   },
   {
-    "chunk_index": 2651,
+    "chunk_index": 3596,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 211",
@@ -5221,7 +4698,7 @@
     ]
   },
   {
-    "chunk_index": 2652,
+    "chunk_index": 3597,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 212",
@@ -5238,7 +4715,7 @@
     ]
   },
   {
-    "chunk_index": 2653,
+    "chunk_index": 3598,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 213",
@@ -5255,7 +4732,7 @@
     ]
   },
   {
-    "chunk_index": 2654,
+    "chunk_index": 3599,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 214",
@@ -5272,7 +4749,7 @@
     ]
   },
   {
-    "chunk_index": 2655,
+    "chunk_index": 3600,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 215",
@@ -5301,7 +4778,7 @@
     ]
   },
   {
-    "chunk_index": 2656,
+    "chunk_index": 3601,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 216",
@@ -5318,7 +4795,7 @@
     ]
   },
   {
-    "chunk_index": 2657,
+    "chunk_index": 3602,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 217",
@@ -5335,7 +4812,7 @@
     ]
   },
   {
-    "chunk_index": 2658,
+    "chunk_index": 3603,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 218",
@@ -5352,7 +4829,7 @@
     ]
   },
   {
-    "chunk_index": 2659,
+    "chunk_index": 3604,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 14: Gage",
@@ -5369,7 +4846,7 @@
     ]
   },
   {
-    "chunk_index": 2660,
+    "chunk_index": 3605,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 13",
@@ -5382,7 +4859,7 @@
     ]
   },
   {
-    "chunk_index": 2661,
+    "chunk_index": 3606,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 219",
@@ -5399,7 +4876,7 @@
     ]
   },
   {
-    "chunk_index": 2662,
+    "chunk_index": 3607,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 220",
@@ -5424,7 +4901,7 @@
     ]
   },
   {
-    "chunk_index": 2663,
+    "chunk_index": 3608,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 221",
@@ -5441,7 +4918,7 @@
     ]
   },
   {
-    "chunk_index": 2664,
+    "chunk_index": 3609,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 222",
@@ -5458,7 +4935,7 @@
     ]
   },
   {
-    "chunk_index": 2665,
+    "chunk_index": 3610,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 223",
@@ -5475,7 +4952,7 @@
     ]
   },
   {
-    "chunk_index": 2666,
+    "chunk_index": 3611,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 224",
@@ -5492,7 +4969,7 @@
     ]
   },
   {
-    "chunk_index": 2667,
+    "chunk_index": 3612,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 225",
@@ -5509,7 +4986,7 @@
     ]
   },
   {
-    "chunk_index": 2668,
+    "chunk_index": 3613,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Title VI: CADASTRE",
@@ -5522,7 +4999,7 @@
     ]
   },
   {
-    "chunk_index": 2669,
+    "chunk_index": 3614,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 15: Cadastral Administration",
@@ -5535,7 +5012,7 @@
     ]
   },
   {
-    "chunk_index": 2670,
+    "chunk_index": 3615,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 226",
@@ -5552,7 +5029,7 @@
     ]
   },
   {
-    "chunk_index": 2671,
+    "chunk_index": 3616,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 227",
@@ -5581,7 +5058,7 @@
     ]
   },
   {
-    "chunk_index": 2672,
+    "chunk_index": 3617,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 228",
@@ -5598,7 +5075,7 @@
     ]
   },
   {
-    "chunk_index": 2673,
+    "chunk_index": 3618,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 229",
@@ -5619,7 +5096,7 @@
     ]
   },
   {
-    "chunk_index": 2674,
+    "chunk_index": 3619,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 230",
@@ -5644,7 +5121,7 @@
     ]
   },
   {
-    "chunk_index": 2675,
+    "chunk_index": 3620,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 231",
@@ -5661,7 +5138,7 @@
     ]
   },
   {
-    "chunk_index": 2676,
+    "chunk_index": 3621,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 232",
@@ -5678,7 +5155,7 @@
     ]
   },
   {
-    "chunk_index": 2677,
+    "chunk_index": 3622,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 233",
@@ -5695,7 +5172,7 @@
     ]
   },
   {
-    "chunk_index": 2678,
+    "chunk_index": 3623,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 16: Cadastral Surveys",
@@ -5708,7 +5185,7 @@
     ]
   },
   {
-    "chunk_index": 2679,
+    "chunk_index": 3624,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 234",
@@ -5725,7 +5202,7 @@
     ]
   },
   {
-    "chunk_index": 2680,
+    "chunk_index": 3625,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 235",
@@ -5742,7 +5219,7 @@
     ]
   },
   {
-    "chunk_index": 2681,
+    "chunk_index": 3626,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 236",
@@ -5767,7 +5244,7 @@
     ]
   },
   {
-    "chunk_index": 2682,
+    "chunk_index": 3627,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 237",
@@ -5804,7 +5281,7 @@
     ]
   },
   {
-    "chunk_index": 2683,
+    "chunk_index": 3628,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 17: Cadastral Register and Documents",
@@ -5817,7 +5294,7 @@
     ]
   },
   {
-    "chunk_index": 2684,
+    "chunk_index": 3629,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 238",
@@ -5846,7 +5323,7 @@
     ]
   },
   {
-    "chunk_index": 2685,
+    "chunk_index": 3630,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 239",
@@ -5863,7 +5340,7 @@
     ]
   },
   {
-    "chunk_index": 2686,
+    "chunk_index": 3631,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 240",
@@ -5880,7 +5357,7 @@
     ]
   },
   {
-    "chunk_index": 2687,
+    "chunk_index": 3632,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 18: Cadastral Titles and Information",
@@ -5893,7 +5370,7 @@
     ]
   },
   {
-    "chunk_index": 2688,
+    "chunk_index": 3633,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 241",
@@ -5910,7 +5387,7 @@
     ]
   },
   {
-    "chunk_index": 2689,
+    "chunk_index": 3634,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 242",
@@ -5927,7 +5404,7 @@
     ]
   },
   {
-    "chunk_index": 2690,
+    "chunk_index": 3635,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 243",
@@ -5944,7 +5421,7 @@
     ]
   },
   {
-    "chunk_index": 2691,
+    "chunk_index": 3636,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 244",
@@ -5969,7 +5446,7 @@
     ]
   },
   {
-    "chunk_index": 2692,
+    "chunk_index": 3637,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 245",
@@ -5986,7 +5463,7 @@
     ]
   },
   {
-    "chunk_index": 2693,
+    "chunk_index": 3638,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 246",
@@ -6003,7 +5480,7 @@
     ]
   },
   {
-    "chunk_index": 2694,
+    "chunk_index": 3639,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Title VII: PENALTY PROVISIONS",
@@ -6016,7 +5493,7 @@
     ]
   },
   {
-    "chunk_index": 2695,
+    "chunk_index": 3640,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 19: Infringements on Ownership",
@@ -6029,7 +5506,7 @@
     ]
   },
   {
-    "chunk_index": 2696,
+    "chunk_index": 3641,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 247",
@@ -6046,7 +5523,7 @@
     ]
   },
   {
-    "chunk_index": 2697,
+    "chunk_index": 3642,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 248",
@@ -6063,7 +5540,7 @@
     ]
   },
   {
-    "chunk_index": 2698,
+    "chunk_index": 3643,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 249",
@@ -6080,7 +5557,7 @@
     ]
   },
   {
-    "chunk_index": 2699,
+    "chunk_index": 3644,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 250",
@@ -6105,7 +5582,7 @@
     ]
   },
   {
-    "chunk_index": 2700,
+    "chunk_index": 3645,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Part 1: Infringements against Public or Private Property Committed by individuals",
@@ -6122,7 +5599,7 @@
     ]
   },
   {
-    "chunk_index": 2701,
+    "chunk_index": 3646,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 251",
@@ -6139,7 +5616,7 @@
     ]
   },
   {
-    "chunk_index": 2702,
+    "chunk_index": 3647,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 252",
@@ -6156,7 +5633,7 @@
     ]
   },
   {
-    "chunk_index": 2703,
+    "chunk_index": 3648,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 253",
@@ -6173,7 +5650,7 @@
     ]
   },
   {
-    "chunk_index": 2704,
+    "chunk_index": 3649,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 254",
@@ -6190,7 +5667,7 @@
     ]
   },
   {
-    "chunk_index": 2705,
+    "chunk_index": 3650,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 255",
@@ -6207,7 +5684,7 @@
     ]
   },
   {
-    "chunk_index": 2706,
+    "chunk_index": 3651,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Chapter 13: to refer to antichrèse, or pledge of",
@@ -6232,7 +5709,7 @@
     ]
   },
   {
-    "chunk_index": 2707,
+    "chunk_index": 3652,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 256",
@@ -6249,7 +5726,7 @@
     ]
   },
   {
-    "chunk_index": 2708,
+    "chunk_index": 3653,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 257",
@@ -6266,7 +5743,7 @@
     ]
   },
   {
-    "chunk_index": 2709,
+    "chunk_index": 3654,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 258",
@@ -6283,7 +5760,7 @@
     ]
   },
   {
-    "chunk_index": 2710,
+    "chunk_index": 3655,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 185: of this law shall be fined from five hundred thousand (500,000) Riel to three",
@@ -6300,7 +5777,7 @@
     ]
   },
   {
-    "chunk_index": 2711,
+    "chunk_index": 3656,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 259",
@@ -6317,7 +5794,7 @@
     ]
   },
   {
-    "chunk_index": 2712,
+    "chunk_index": 3657,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 260",
@@ -6334,7 +5811,7 @@
     ]
   },
   {
-    "chunk_index": 2713,
+    "chunk_index": 3658,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Part 2: Infringements against public or private property by administrative authorities",
@@ -6347,7 +5824,7 @@
     ]
   },
   {
-    "chunk_index": 2714,
+    "chunk_index": 3659,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 261",
@@ -6376,7 +5853,7 @@
     ]
   },
   {
-    "chunk_index": 2715,
+    "chunk_index": 3660,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 262",
@@ -6393,7 +5870,7 @@
     ]
   },
   {
-    "chunk_index": 2716,
+    "chunk_index": 3661,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 263",
@@ -6410,7 +5887,7 @@
     ]
   },
   {
-    "chunk_index": 2717,
+    "chunk_index": 3662,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 264",
@@ -6427,7 +5904,7 @@
     ]
   },
   {
-    "chunk_index": 2718,
+    "chunk_index": 3663,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 265",
@@ -6452,7 +5929,7 @@
     ]
   },
   {
-    "chunk_index": 2719,
+    "chunk_index": 3664,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 266",
@@ -6469,7 +5946,7 @@
     ]
   },
   {
-    "chunk_index": 2720,
+    "chunk_index": 3665,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Title VIII: FINAL PROVISIONS",
@@ -6482,7 +5959,7 @@
     ]
   },
   {
-    "chunk_index": 2721,
+    "chunk_index": 3666,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 267",
@@ -6499,7 +5976,7 @@
     ]
   },
   {
-    "chunk_index": 2722,
+    "chunk_index": 3667,
     "law_name": "Land Law",
     "law_code": "LAND",
     "section_title": "Article 268",

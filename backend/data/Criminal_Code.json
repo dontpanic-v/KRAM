@@ -1,6 +1,6 @@
 [
   {
-    "chunk_index": 1422,
+    "chunk_index": 2366,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "General",
@@ -13,7 +13,7 @@
     ]
   },
   {
-    "chunk_index": 1423,
+    "chunk_index": 2367,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Part 1: FUNDAMENTAL PRINCIPLES",
@@ -21,12 +21,25 @@
     "blocks": [
       {
         "type": "text",
-        "content": "PART 1 \nFUNDAMENTAL PRINCIPLES \n \nBOOK ONE \nGENERAL PROVISIONS FOR THE IMPLEMENTATION OF CRIMINAL LAW"
+        "content": "PART 1 \nFUNDAMENTAL PRINCIPLES"
       }
     ]
   },
   {
-    "chunk_index": 1424,
+    "chunk_index": 2368,
+    "law_name": "Criminal Code",
+    "law_code": "CRIM",
+    "section_title": "Book 1: GENERAL PROVISIONS FOR THE IMPLEMENTATION OF CRIMINAL LAW",
+    "page_number": 1,
+    "blocks": [
+      {
+        "type": "text",
+        "content": "BOOK ONE \nGENERAL PROVISIONS FOR THE IMPLEMENTATION OF CRIMINAL LAW"
+      }
+    ]
+  },
+  {
+    "chunk_index": 2369,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 1: CONDITIONS FOR THE IMPLEMENTATION OF CRIMINAL LAW",
@@ -39,7 +52,7 @@
     ]
   },
   {
-    "chunk_index": 1425,
+    "chunk_index": 2370,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: GENERAL PROVISIONS",
@@ -64,7 +77,7 @@
     ]
   },
   {
-    "chunk_index": 1426,
+    "chunk_index": 2371,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 4: Principles of Individual Criminal Responsibility",
@@ -89,7 +102,7 @@
     ]
   },
   {
-    "chunk_index": 1427,
+    "chunk_index": 2372,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 7: Pronouncement of Sentence",
@@ -110,7 +123,7 @@
     ]
   },
   {
-    "chunk_index": 1428,
+    "chunk_index": 2373,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: APPLICATION OF PENAL LAW AT A TIME",
@@ -131,7 +144,7 @@
     ]
   },
   {
-    "chunk_index": 1429,
+    "chunk_index": 2374,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 12: Validity of Proceedings",
@@ -148,7 +161,7 @@
     ]
   },
   {
-    "chunk_index": 1430,
+    "chunk_index": 2375,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 3: APPLICATION OF CRIMINAL LAW IN SPACE",
@@ -161,7 +174,7 @@
     ]
   },
   {
-    "chunk_index": 1431,
+    "chunk_index": 2376,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 1: Offences Committed or Deemed to be Committed within the Territory of the",
@@ -206,7 +219,7 @@
     ]
   },
   {
-    "chunk_index": 1432,
+    "chunk_index": 2377,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 2: Offences Committed Outside the Cambodian Territory",
@@ -243,7 +256,7 @@
     ]
   },
   {
-    "chunk_index": 1433,
+    "chunk_index": 2378,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 2: CRIMINAL RESPONSIBILITY",
@@ -256,7 +269,7 @@
     ]
   },
   {
-    "chunk_index": 1434,
+    "chunk_index": 2379,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: PERPETRATOR, INSTIGATOR AND ACCOMPLICE",
@@ -301,7 +314,7 @@
     ]
   },
   {
-    "chunk_index": 1435,
+    "chunk_index": 2380,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: CAUSES OF CRIMINAL IRRESPONSIBILITY OR LESSENING RESPONSIBILITY",
@@ -318,7 +331,7 @@
     ]
   },
   {
-    "chunk_index": 1436,
+    "chunk_index": 2381,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 32: Authorization by laws or Authorities",
@@ -351,7 +364,7 @@
     ]
   },
   {
-    "chunk_index": 1437,
+    "chunk_index": 2382,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 36: Impact of Force or Constraint",
@@ -372,7 +385,7 @@
     ]
   },
   {
-    "chunk_index": 1438,
+    "chunk_index": 2383,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 37: Criminal Irresponsibility",
@@ -385,7 +398,7 @@
     ]
   },
   {
-    "chunk_index": 1439,
+    "chunk_index": 2384,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 3: CRIMINAL RESPONSIBILITIES OF THE MINORS",
@@ -398,7 +411,7 @@
     ]
   },
   {
-    "chunk_index": 1440,
+    "chunk_index": 2385,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 38: Legal Age of Criminal Responsibility",
@@ -423,7 +436,7 @@
     ]
   },
   {
-    "chunk_index": 1441,
+    "chunk_index": 2386,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 4: CRIMINAL RESPONSIBILITIES OF A LEGAL ENTITY",
@@ -448,7 +461,7 @@
     ]
   },
   {
-    "chunk_index": 1442,
+    "chunk_index": 2387,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 3: DEFINITIONS OF CERTAIN AGGRAVATING CIRCUMSTANCES",
@@ -461,7 +474,7 @@
     ]
   },
   {
-    "chunk_index": 1443,
+    "chunk_index": 2388,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 43: Organized Band",
@@ -474,7 +487,7 @@
     ]
   },
   {
-    "chunk_index": 1444,
+    "chunk_index": 2389,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 44: Premeditation",
@@ -491,7 +504,7 @@
     ]
   },
   {
-    "chunk_index": 1445,
+    "chunk_index": 2390,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 46: Jumping Over",
@@ -508,7 +521,7 @@
     ]
   },
   {
-    "chunk_index": 1446,
+    "chunk_index": 2391,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 48: Ambush",
@@ -525,7 +538,7 @@
     ]
   },
   {
-    "chunk_index": 1447,
+    "chunk_index": 2392,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Book 2: PENALTIES",
@@ -538,7 +551,7 @@
     ]
   },
   {
-    "chunk_index": 1448,
+    "chunk_index": 2393,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 1: CATEGORIES OF PENALTIES",
@@ -551,7 +564,7 @@
     ]
   },
   {
-    "chunk_index": 1449,
+    "chunk_index": 2394,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: PRINCIPAL PENALTIES",
@@ -564,7 +577,7 @@
     ]
   },
   {
-    "chunk_index": 1450,
+    "chunk_index": 2395,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 49: Principal Penalties",
@@ -581,7 +594,7 @@
     ]
   },
   {
-    "chunk_index": 1451,
+    "chunk_index": 2396,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 51: Increase and Decrease of Penalties",
@@ -614,7 +627,7 @@
     ]
   },
   {
-    "chunk_index": 1452,
+    "chunk_index": 2397,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 56: Separate Conditions for Terminating Punishment",
@@ -627,7 +640,7 @@
     ]
   },
   {
-    "chunk_index": 1453,
+    "chunk_index": 2398,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 57: Inclusion of Duration of Pre-trial Detention",
@@ -640,7 +653,7 @@
     ]
   },
   {
-    "chunk_index": 1454,
+    "chunk_index": 2399,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 58: Incomes from Fine",
@@ -653,7 +666,7 @@
     ]
   },
   {
-    "chunk_index": 1455,
+    "chunk_index": 2400,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: ADDITIONAL PUNISHMENTS",
@@ -690,7 +703,7 @@
     ]
   },
   {
-    "chunk_index": 1456,
+    "chunk_index": 2401,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 63: Prohibition from Driving all kinds of Motor Vehicle",
@@ -759,7 +772,7 @@
     ]
   },
   {
-    "chunk_index": 1457,
+    "chunk_index": 2402,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 74: Posting of Decision",
@@ -792,7 +805,7 @@
     ]
   },
   {
-    "chunk_index": 1458,
+    "chunk_index": 2403,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 3: SUBSTITUTE PENALTY",
@@ -805,7 +818,7 @@
     ]
   },
   {
-    "chunk_index": 1459,
+    "chunk_index": 2404,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 1: Community Work",
@@ -826,7 +839,7 @@
     ]
   },
   {
-    "chunk_index": 1460,
+    "chunk_index": 2405,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 79: Person who does not Benefits from Community Work",
@@ -847,7 +860,7 @@
     ]
   },
   {
-    "chunk_index": 1461,
+    "chunk_index": 2406,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 2: Reprimand",
@@ -864,7 +877,7 @@
     ]
   },
   {
-    "chunk_index": 1462,
+    "chunk_index": 2407,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 2: CIRCUMSTANCES FOR AGGRAVATION AND MITIGATION OF PENALTIES",
@@ -877,7 +890,7 @@
     ]
   },
   {
-    "chunk_index": 1463,
+    "chunk_index": 2408,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: RECIDIVISM",
@@ -946,7 +959,7 @@
     ]
   },
   {
-    "chunk_index": 1464,
+    "chunk_index": 2409,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: MITIGATING CIRCUMSTANCES",
@@ -979,7 +992,7 @@
     ]
   },
   {
-    "chunk_index": 1465,
+    "chunk_index": 2410,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 3",
@@ -996,7 +1009,7 @@
     ]
   },
   {
-    "chunk_index": 1466,
+    "chunk_index": 2411,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1",
@@ -1013,7 +1026,7 @@
     ]
   },
   {
-    "chunk_index": 1467,
+    "chunk_index": 2412,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 96: Individual Principles of Penalty",
@@ -1030,7 +1043,7 @@
     ]
   },
   {
-    "chunk_index": 1468,
+    "chunk_index": 2413,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 97: Pronouncement of Principal Penalty",
@@ -1051,7 +1064,7 @@
     ]
   },
   {
-    "chunk_index": 1469,
+    "chunk_index": 2414,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 98: Pronouncement of Sentence Substitution",
@@ -1072,7 +1085,7 @@
     ]
   },
   {
-    "chunk_index": 1470,
+    "chunk_index": 2415,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 99: Pronouncement of Supplementary Penalty in addition to Principal",
@@ -1097,7 +1110,7 @@
     ]
   },
   {
-    "chunk_index": 1471,
+    "chunk_index": 2416,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 100: Substitution of Principal Penalty by Supplementary Penalty",
@@ -1122,7 +1135,7 @@
     ]
   },
   {
-    "chunk_index": 1472,
+    "chunk_index": 2417,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 101: Exclusive Rules for the Pronouncement of Community Service",
@@ -1139,7 +1152,7 @@
     ]
   },
   {
-    "chunk_index": 1473,
+    "chunk_index": 2418,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 102: Duration and Timeline of Community Service",
@@ -1156,7 +1169,7 @@
     ]
   },
   {
-    "chunk_index": 1474,
+    "chunk_index": 2419,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 103: Procedures for the Execution of Penalty for Community Service",
@@ -1185,7 +1198,7 @@
     ]
   },
   {
-    "chunk_index": 1475,
+    "chunk_index": 2420,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: SIMPLE SUSPENDED SENTENCES",
@@ -1198,7 +1211,7 @@
     ]
   },
   {
-    "chunk_index": 1476,
+    "chunk_index": 2421,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 1: Common Provisions",
@@ -1211,7 +1224,7 @@
     ]
   },
   {
-    "chunk_index": 1477,
+    "chunk_index": 2422,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 104: Announcement of Suspended Sentence",
@@ -1224,7 +1237,7 @@
     ]
   },
   {
-    "chunk_index": 1478,
+    "chunk_index": 2423,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 105: Regime of Suspended Sentence",
@@ -1237,7 +1250,7 @@
     ]
   },
   {
-    "chunk_index": 1479,
+    "chunk_index": 2424,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 2: Prosecution for Felony or Misdemeanour",
@@ -1282,7 +1295,7 @@
     ]
   },
   {
-    "chunk_index": 1480,
+    "chunk_index": 2425,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 3: Prosecution for Petty Crimes",
@@ -1319,7 +1332,7 @@
     ]
   },
   {
-    "chunk_index": 1481,
+    "chunk_index": 2426,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 3: PROBATIONARY SUSPENDED SENTENCE",
@@ -1336,7 +1349,7 @@
     ]
   },
   {
-    "chunk_index": 1482,
+    "chunk_index": 2427,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 118: Probationary Period",
@@ -1377,7 +1390,7 @@
     ]
   },
   {
-    "chunk_index": 1483,
+    "chunk_index": 2428,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 4: SUSPENSION OF THE PRONOUNCEMENT OF PENALTY",
@@ -1402,7 +1415,7 @@
     ]
   },
   {
-    "chunk_index": 1484,
+    "chunk_index": 2429,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 126: Hearing to Review the Stay of the Case",
@@ -1415,7 +1428,7 @@
     ]
   },
   {
-    "chunk_index": 1485,
+    "chunk_index": 2430,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 5: SEMI-LIBERTY",
@@ -1436,7 +1449,7 @@
     ]
   },
   {
-    "chunk_index": 1486,
+    "chunk_index": 2431,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 129: Inclusion of the Duration of Semi-Liberty Regime of Penalty",
@@ -1461,7 +1474,7 @@
     ]
   },
   {
-    "chunk_index": 1487,
+    "chunk_index": 2432,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 6: SPLIT OF PENALTY",
@@ -1490,7 +1503,7 @@
     ]
   },
   {
-    "chunk_index": 1488,
+    "chunk_index": 2433,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 4: RULES APPLICABLE IN CASE OF CONCURRENT OFFENCES",
@@ -1503,7 +1516,7 @@
     ]
   },
   {
-    "chunk_index": 1489,
+    "chunk_index": 2434,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: GENERAL RULES",
@@ -1516,7 +1529,7 @@
     ]
   },
   {
-    "chunk_index": 1490,
+    "chunk_index": 2435,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 136: Concurrent Offences",
@@ -1541,7 +1554,7 @@
     ]
   },
   {
-    "chunk_index": 1491,
+    "chunk_index": 2436,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: SEPARATE RULE",
@@ -1566,7 +1579,7 @@
     ]
   },
   {
-    "chunk_index": 1492,
+    "chunk_index": 2437,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 5: GENERAL REASONS WHICH AFFECT THE ENFORCEMENT OF PENALTIES",
@@ -1579,7 +1592,7 @@
     ]
   },
   {
-    "chunk_index": 1493,
+    "chunk_index": 2438,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: PRESCRIPTION OF THE PENALTIES",
@@ -1592,7 +1605,7 @@
     ]
   },
   {
-    "chunk_index": 1494,
+    "chunk_index": 2439,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 142: Power of Prescription",
@@ -1625,7 +1638,7 @@
     ]
   },
   {
-    "chunk_index": 1495,
+    "chunk_index": 2440,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: GRACE",
@@ -1638,7 +1651,7 @@
     ]
   },
   {
-    "chunk_index": 1496,
+    "chunk_index": 2441,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 147: Definition and Power of Grace",
@@ -1655,7 +1668,7 @@
     ]
   },
   {
-    "chunk_index": 1497,
+    "chunk_index": 2442,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 3: GENERAL AMNESTY",
@@ -1668,7 +1681,7 @@
     ]
   },
   {
-    "chunk_index": 1498,
+    "chunk_index": 2443,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 149: Definition and Power of Amnesty",
@@ -1697,7 +1710,7 @@
     ]
   },
   {
-    "chunk_index": 1499,
+    "chunk_index": 2444,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 4: Arrangement and Revocation of Certain Additional Convictions",
@@ -1722,7 +1735,7 @@
     ]
   },
   {
-    "chunk_index": 1500,
+    "chunk_index": 2445,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 155: Restitution of Driver's Licence",
@@ -1755,7 +1768,7 @@
     ]
   },
   {
-    "chunk_index": 1501,
+    "chunk_index": 2446,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 6: PENALTIES APPLICABLE TO MINORS",
@@ -1768,7 +1781,7 @@
     ]
   },
   {
-    "chunk_index": 1502,
+    "chunk_index": 2447,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: GENERAL PROVISIONS",
@@ -1801,7 +1814,7 @@
     ]
   },
   {
-    "chunk_index": 1503,
+    "chunk_index": 2448,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 163: Non Applicability of Recidivism with Minors",
@@ -1830,7 +1843,7 @@
     ]
   },
   {
-    "chunk_index": 1504,
+    "chunk_index": 2449,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: SEPARATE PROVISIONS",
@@ -1847,7 +1860,7 @@
     ]
   },
   {
-    "chunk_index": 1505,
+    "chunk_index": 2450,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 7: PENALTIES APPLICABLE TO LEGAL ENTITIES",
@@ -1860,7 +1873,7 @@
     ]
   },
   {
-    "chunk_index": 1506,
+    "chunk_index": 2451,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: GENERAL PROVISIONS",
@@ -1881,7 +1894,7 @@
     ]
   },
   {
-    "chunk_index": 1507,
+    "chunk_index": 2452,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: ADDITIONAL PENALTIES",
@@ -1898,7 +1911,7 @@
     ]
   },
   {
-    "chunk_index": 1508,
+    "chunk_index": 2453,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 169: Conditions for Making Decisions on Additional Penalties",
@@ -1911,7 +1924,7 @@
     ]
   },
   {
-    "chunk_index": 1509,
+    "chunk_index": 2454,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 170: Dissolution and Liquidation of Legal Entities",
@@ -1988,7 +2001,7 @@
     ]
   },
   {
-    "chunk_index": 1510,
+    "chunk_index": 2455,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Part 2: CRIME AGAINST PERSONS",
@@ -2001,7 +2014,7 @@
     ]
   },
   {
-    "chunk_index": 1511,
+    "chunk_index": 2456,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Book 1: CRIMES OF GENOCIDE, CRIMES AGAINST HUMANITY, WAR CRIMES",
@@ -2014,7 +2027,7 @@
     ]
   },
   {
-    "chunk_index": 1512,
+    "chunk_index": 2457,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 1: CRIMES OF GENOCIDE",
@@ -2031,7 +2044,7 @@
     ]
   },
   {
-    "chunk_index": 1513,
+    "chunk_index": 2458,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 184: Applicable Penalties",
@@ -2048,7 +2061,7 @@
     ]
   },
   {
-    "chunk_index": 1514,
+    "chunk_index": 2459,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 186: Additional Penalties: Categories and Duration",
@@ -2069,7 +2082,7 @@
     ]
   },
   {
-    "chunk_index": 1515,
+    "chunk_index": 2460,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 187: Criminal Responsibilities of the Legal Entities",
@@ -2098,7 +2111,7 @@
     ]
   },
   {
-    "chunk_index": 1516,
+    "chunk_index": 2461,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 2: CRIME AGAINST HUMANITY",
@@ -2115,7 +2128,7 @@
     ]
   },
   {
-    "chunk_index": 1517,
+    "chunk_index": 2462,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 189: Punishment",
@@ -2144,7 +2157,7 @@
     ]
   },
   {
-    "chunk_index": 1518,
+    "chunk_index": 2463,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 192: Criminal Responsibilities of the Legal Entities",
@@ -2169,7 +2182,7 @@
     ]
   },
   {
-    "chunk_index": 1519,
+    "chunk_index": 2464,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 182: (Broadcasting of Decisions by all Means of Audi-Visual",
@@ -2186,7 +2199,7 @@
     ]
   },
   {
-    "chunk_index": 1520,
+    "chunk_index": 2465,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 3: WAR CRIMES",
@@ -2207,7 +2220,7 @@
     ]
   },
   {
-    "chunk_index": 1521,
+    "chunk_index": 2466,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 195: Applicable Penalties",
@@ -2232,7 +2245,7 @@
     ]
   },
   {
-    "chunk_index": 1522,
+    "chunk_index": 2467,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 198: Criminal Responsibilities of the Legal Entities",
@@ -2249,7 +2262,7 @@
     ]
   },
   {
-    "chunk_index": 1523,
+    "chunk_index": 2468,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 171: (Placement under the Court Surveillance);",
@@ -2274,7 +2287,7 @@
     ]
   },
   {
-    "chunk_index": 1524,
+    "chunk_index": 2469,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 181: (Broadcasting",
@@ -2287,7 +2300,7 @@
     ]
   },
   {
-    "chunk_index": 1525,
+    "chunk_index": 2470,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Book 2: INFRINGEMENTS ON THE LIFE OF HUMAN BEING",
@@ -2300,7 +2313,7 @@
     ]
   },
   {
-    "chunk_index": 1526,
+    "chunk_index": 2471,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 1: INFRINGEMENTS ON THE LIFE OF HUMAN BEING",
@@ -2313,7 +2326,7 @@
     ]
   },
   {
-    "chunk_index": 1527,
+    "chunk_index": 2472,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: INTENTIONAL INFRINGEMENTS ON THE LIFE OF HUMAN BEING",
@@ -2334,7 +2347,7 @@
     ]
   },
   {
-    "chunk_index": 1528,
+    "chunk_index": 2473,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 201: Murder Committed with Utilization of Poison",
@@ -2367,7 +2380,7 @@
     ]
   },
   {
-    "chunk_index": 1529,
+    "chunk_index": 2474,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 205: Murder with Torture, Cruel Act or Rape",
@@ -2392,7 +2405,7 @@
     ]
   },
   {
-    "chunk_index": 1530,
+    "chunk_index": 2475,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: UNINTENTIONAL INFRINGEMENT ON A LIFE",
@@ -2413,7 +2426,7 @@
     ]
   },
   {
-    "chunk_index": 1531,
+    "chunk_index": 2476,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 209: Criminal Responsibilities of Legal Entities",
@@ -2442,7 +2455,7 @@
     ]
   },
   {
-    "chunk_index": 1532,
+    "chunk_index": 2477,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 182: (Broadcasting",
@@ -2455,7 +2468,7 @@
     ]
   },
   {
-    "chunk_index": 1533,
+    "chunk_index": 2478,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 2: INFRINGEMENT ON INTEGRITY OF INDIVIDUAL",
@@ -2468,7 +2481,7 @@
     ]
   },
   {
-    "chunk_index": 1534,
+    "chunk_index": 2479,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: TORTURES AND BARBAROUS ACTS",
@@ -2481,7 +2494,7 @@
     ]
   },
   {
-    "chunk_index": 1535,
+    "chunk_index": 2480,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 210: Tortures and Barbarous Acts",
@@ -2526,7 +2539,7 @@
     ]
   },
   {
-    "chunk_index": 1536,
+    "chunk_index": 2481,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: VIOLENCE",
@@ -2603,7 +2616,7 @@
     ]
   },
   {
-    "chunk_index": 1537,
+    "chunk_index": 2482,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 230: Criminal Responsibilities of Legal Entities",
@@ -2632,7 +2645,7 @@
     ]
   },
   {
-    "chunk_index": 1538,
+    "chunk_index": 2483,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 182: (Broadcasting",
@@ -2645,7 +2658,7 @@
     ]
   },
   {
-    "chunk_index": 1539,
+    "chunk_index": 2484,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 3: THREATS",
@@ -2682,7 +2695,7 @@
     ]
   },
   {
-    "chunk_index": 1540,
+    "chunk_index": 2485,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 4: UNINTENTIONAL INJURIES",
@@ -2695,7 +2708,7 @@
     ]
   },
   {
-    "chunk_index": 1541,
+    "chunk_index": 2486,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 236: Acts of Unintentional Injuries",
@@ -2720,7 +2733,7 @@
     ]
   },
   {
-    "chunk_index": 1542,
+    "chunk_index": 2487,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 238: Criminal Responsibilities of Legal Entities",
@@ -2741,7 +2754,7 @@
     ]
   },
   {
-    "chunk_index": 1543,
+    "chunk_index": 2488,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 182: (Broadcasting",
@@ -2762,7 +2775,7 @@
     ]
   },
   {
-    "chunk_index": 1544,
+    "chunk_index": 2489,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 3: SEXUAL ASSAULTS",
@@ -2775,7 +2788,7 @@
     ]
   },
   {
-    "chunk_index": 1545,
+    "chunk_index": 2490,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: RAPE",
@@ -2820,7 +2833,7 @@
     ]
   },
   {
-    "chunk_index": 1546,
+    "chunk_index": 2491,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: OTHER SEXUAL ASSAULTS",
@@ -2861,7 +2874,7 @@
     ]
   },
   {
-    "chunk_index": 1547,
+    "chunk_index": 2492,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 251: Attempt",
@@ -2886,7 +2899,7 @@
     ]
   },
   {
-    "chunk_index": 1548,
+    "chunk_index": 2493,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 4: INFRINGEMENT OF LIBERTIES",
@@ -2899,7 +2912,7 @@
     ]
   },
   {
-    "chunk_index": 1549,
+    "chunk_index": 2494,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: ILLEGAL ARREST, DETENTION AND CONFINEMENT",
@@ -2932,7 +2945,7 @@
     ]
   },
   {
-    "chunk_index": 1550,
+    "chunk_index": 2495,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: INFRINGEMENT ON OTHER LIBERTIES",
@@ -2973,7 +2986,7 @@
     ]
   },
   {
-    "chunk_index": 1551,
+    "chunk_index": 2496,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 5: INFRINGEMENTS ON DIGNITY",
@@ -2986,7 +2999,7 @@
     ]
   },
   {
-    "chunk_index": 1552,
+    "chunk_index": 2497,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: INFRINGEMENT ON THE RESPECT REQUIRED FOR THE DEATH",
@@ -3007,7 +3020,7 @@
     ]
   },
   {
-    "chunk_index": 1553,
+    "chunk_index": 2498,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 263: Attempt",
@@ -3028,7 +3041,7 @@
     ]
   },
   {
-    "chunk_index": 1554,
+    "chunk_index": 2499,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: Discrimination",
@@ -3077,7 +3090,7 @@
     ]
   },
   {
-    "chunk_index": 1555,
+    "chunk_index": 2500,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 273: Criminal Responsibilities of Legal Entities",
@@ -3090,7 +3103,7 @@
     ]
   },
   {
-    "chunk_index": 1556,
+    "chunk_index": 2501,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 42: (Criminal Responsibilities of Legal Entities) for offences provided in Article",
@@ -3115,7 +3128,7 @@
     ]
   },
   {
-    "chunk_index": 1557,
+    "chunk_index": 2502,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 182: (Broadcasting",
@@ -3128,7 +3141,7 @@
     ]
   },
   {
-    "chunk_index": 1558,
+    "chunk_index": 2503,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 3: WORKING CONDITIONS VERSUS HUMAN DIGNITY",
@@ -3153,7 +3166,7 @@
     ]
   },
   {
-    "chunk_index": 1559,
+    "chunk_index": 2504,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 277: Criminal Responsibilities of Legal Entities",
@@ -3166,7 +3179,7 @@
     ]
   },
   {
-    "chunk_index": 1560,
+    "chunk_index": 2505,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 42: (Criminal Responsibilities of Legal Entities) for offences provided in Article",
@@ -3195,7 +3208,7 @@
     ]
   },
   {
-    "chunk_index": 1561,
+    "chunk_index": 2506,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 182: (Broadcasting",
@@ -3208,7 +3221,7 @@
     ]
   },
   {
-    "chunk_index": 1562,
+    "chunk_index": 2507,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 4: CORRUPTION OF EMPLOYEE",
@@ -3249,7 +3262,7 @@
     ]
   },
   {
-    "chunk_index": 1563,
+    "chunk_index": 2508,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 283: Criminal Responsibilities of Legal Entities",
@@ -3282,7 +3295,7 @@
     ]
   },
   {
-    "chunk_index": 1564,
+    "chunk_index": 2509,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 182: (Broadcasting",
@@ -3295,7 +3308,7 @@
     ]
   },
   {
-    "chunk_index": 1565,
+    "chunk_index": 2510,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 5: PROCURING",
@@ -3364,7 +3377,7 @@
     ]
   },
   {
-    "chunk_index": 1566,
+    "chunk_index": 2511,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 294: Attempt",
@@ -3385,7 +3398,7 @@
     ]
   },
   {
-    "chunk_index": 1567,
+    "chunk_index": 2512,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 296: Criminal Responsibilities of Legal Entities",
@@ -3406,7 +3419,7 @@
     ]
   },
   {
-    "chunk_index": 1568,
+    "chunk_index": 2513,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 182: (Broadcasting",
@@ -3419,7 +3432,7 @@
     ]
   },
   {
-    "chunk_index": 1569,
+    "chunk_index": 2514,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 6: OTHER TYPES OF INFRINGEMENT ON DIGNITY",
@@ -3444,7 +3457,7 @@
     ]
   },
   {
-    "chunk_index": 1570,
+    "chunk_index": 2515,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 6: INFRINGEMENT ON A PERSON",
@@ -3457,7 +3470,7 @@
     ]
   },
   {
-    "chunk_index": 1571,
+    "chunk_index": 2516,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: INFRINGEMENT ON PRIVACY",
@@ -3486,7 +3499,7 @@
     ]
   },
   {
-    "chunk_index": 1572,
+    "chunk_index": 2517,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 303: Attempt",
@@ -3507,7 +3520,7 @@
     ]
   },
   {
-    "chunk_index": 1573,
+    "chunk_index": 2518,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: DEFAMATION AND INSULT",
@@ -3524,7 +3537,7 @@
     ]
   },
   {
-    "chunk_index": 1574,
+    "chunk_index": 2519,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 306: Defamation through Media",
@@ -3541,7 +3554,7 @@
     ]
   },
   {
-    "chunk_index": 1575,
+    "chunk_index": 2520,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 308: Insulting through Media",
@@ -3566,7 +3579,7 @@
     ]
   },
   {
-    "chunk_index": 1576,
+    "chunk_index": 2521,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 3: SLANDEROUS DENUNCIATION",
@@ -3599,7 +3612,7 @@
     ]
   },
   {
-    "chunk_index": 1577,
+    "chunk_index": 2522,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 4: INFRINGEMENT ON PROFESSIONAL CONFIDENTIAL",
@@ -3628,7 +3641,7 @@
     ]
   },
   {
-    "chunk_index": 1578,
+    "chunk_index": 2523,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 5: INFRINGEMENT ON THE SECRECY OF THE CORRESPONDENCE AND TELECOMMUNICATIONS",
@@ -3649,7 +3662,7 @@
     ]
   },
   {
-    "chunk_index": 1579,
+    "chunk_index": 2524,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 319: Attempt",
@@ -3670,7 +3683,7 @@
     ]
   },
   {
-    "chunk_index": 1580,
+    "chunk_index": 2525,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Book 3: INFRINGEMENT ON MINORS AND FAMILY",
@@ -3683,7 +3696,7 @@
     ]
   },
   {
-    "chunk_index": 1581,
+    "chunk_index": 2526,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: ABANDONMENT OF MINORS",
@@ -3700,7 +3713,7 @@
     ]
   },
   {
-    "chunk_index": 1582,
+    "chunk_index": 2527,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 322: Attempt",
@@ -3717,7 +3730,7 @@
     ]
   },
   {
-    "chunk_index": 1583,
+    "chunk_index": 2528,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: ABANDONMENT OF FAMILY",
@@ -3742,7 +3755,7 @@
     ]
   },
   {
-    "chunk_index": 1584,
+    "chunk_index": 2529,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 3: INFRINGEMENT ON THE CARE OF MINORS",
@@ -3763,7 +3776,7 @@
     ]
   },
   {
-    "chunk_index": 1585,
+    "chunk_index": 2530,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 328: Attempt",
@@ -3780,7 +3793,7 @@
     ]
   },
   {
-    "chunk_index": 1586,
+    "chunk_index": 2531,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 4: INFRINGEMENT ON CHILDHOOD",
@@ -3813,7 +3826,7 @@
     ]
   },
   {
-    "chunk_index": 1587,
+    "chunk_index": 2532,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 334: Attempt",
@@ -3830,7 +3843,7 @@
     ]
   },
   {
-    "chunk_index": 1588,
+    "chunk_index": 2533,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 336: Criminal Responsibilities of Legal Entities",
@@ -3859,7 +3872,7 @@
     ]
   },
   {
-    "chunk_index": 1589,
+    "chunk_index": 2534,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 182: (Broadcasting",
@@ -3872,7 +3885,7 @@
     ]
   },
   {
-    "chunk_index": 1590,
+    "chunk_index": 2535,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 5: ENDANGERING MINORS",
@@ -3885,7 +3898,7 @@
     ]
   },
   {
-    "chunk_index": 1591,
+    "chunk_index": 2536,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 1: Infringement on Health, Mentality and Education",
@@ -3930,7 +3943,7 @@
     ]
   },
   {
-    "chunk_index": 1592,
+    "chunk_index": 2537,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 2: Inciting Minors to Commit Illegal or Dangerous Acts",
@@ -3971,7 +3984,7 @@
     ]
   },
   {
-    "chunk_index": 1593,
+    "chunk_index": 2538,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 3: Abuse of Parental Authorities",
@@ -3988,7 +4001,7 @@
     ]
   },
   {
-    "chunk_index": 1594,
+    "chunk_index": 2539,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 4: Attempt and Penalties",
@@ -4001,7 +4014,7 @@
     ]
   },
   {
-    "chunk_index": 1595,
+    "chunk_index": 2540,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 351: Attempt",
@@ -4018,7 +4031,7 @@
     ]
   },
   {
-    "chunk_index": 1596,
+    "chunk_index": 2541,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 6: OTHER INFRINGEMENTS ON FAMILY",
@@ -4051,7 +4064,7 @@
     ]
   },
   {
-    "chunk_index": 1597,
+    "chunk_index": 2542,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Part 3: OFFENCE AGAINST PROPERTIES",
@@ -4064,7 +4077,7 @@
     ]
   },
   {
-    "chunk_index": 1598,
+    "chunk_index": 2543,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Book 1: FRAUDULENT OWNERSHIP OVER PROPERTIES OF OTHER PERSONS",
@@ -4077,7 +4090,7 @@
     ]
   },
   {
-    "chunk_index": 1599,
+    "chunk_index": 2544,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 1: THEFT AND SIMILAR OFFENCES",
@@ -4090,7 +4103,7 @@
     ]
   },
   {
-    "chunk_index": 1600,
+    "chunk_index": 2545,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: THEFT",
@@ -4103,7 +4116,7 @@
     ]
   },
   {
-    "chunk_index": 1601,
+    "chunk_index": 2546,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 356: Definition of Theft",
@@ -4116,7 +4129,7 @@
     ]
   },
   {
-    "chunk_index": 1602,
+    "chunk_index": 2547,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 357: Theft of Energy",
@@ -4129,7 +4142,7 @@
     ]
   },
   {
-    "chunk_index": 1603,
+    "chunk_index": 2548,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 358: Family Immunities",
@@ -4142,7 +4155,7 @@
     ]
   },
   {
-    "chunk_index": 1604,
+    "chunk_index": 2549,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 359: Penalties to be Imposed",
@@ -4155,7 +4168,7 @@
     ]
   },
   {
-    "chunk_index": 1605,
+    "chunk_index": 2550,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 360: Aggravating Circumstances Resulting from Violence",
@@ -4188,7 +4201,7 @@
     ]
   },
   {
-    "chunk_index": 1606,
+    "chunk_index": 2551,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 364: Attempt",
@@ -4213,7 +4226,7 @@
     ]
   },
   {
-    "chunk_index": 1607,
+    "chunk_index": 2552,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: EXTORTION",
@@ -4230,7 +4243,7 @@
     ]
   },
   {
-    "chunk_index": 1608,
+    "chunk_index": 2553,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 367: Penalties to be Imposed",
@@ -4267,7 +4280,7 @@
     ]
   },
   {
-    "chunk_index": 1609,
+    "chunk_index": 2554,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 373: Attempt",
@@ -4284,7 +4297,7 @@
     ]
   },
   {
-    "chunk_index": 1610,
+    "chunk_index": 2555,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 3: BLACKMAIL",
@@ -4305,7 +4318,7 @@
     ]
   },
   {
-    "chunk_index": 1611,
+    "chunk_index": 2556,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 376: Penalties to be Imposed",
@@ -4322,7 +4335,7 @@
     ]
   },
   {
-    "chunk_index": 1612,
+    "chunk_index": 2557,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 378: Attempt",
@@ -4343,7 +4356,7 @@
     ]
   },
   {
-    "chunk_index": 1613,
+    "chunk_index": 2558,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 2: FRAUD AND SIMILAR ACTS",
@@ -4356,7 +4369,7 @@
     ]
   },
   {
-    "chunk_index": 1614,
+    "chunk_index": 2559,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: FRAUD",
@@ -4373,7 +4386,7 @@
     ]
   },
   {
-    "chunk_index": 1615,
+    "chunk_index": 2560,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 381: Penalties to be Imposed",
@@ -4394,7 +4407,7 @@
     ]
   },
   {
-    "chunk_index": 1616,
+    "chunk_index": 2561,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 384: Attempt",
@@ -4419,7 +4432,7 @@
     ]
   },
   {
-    "chunk_index": 1617,
+    "chunk_index": 2562,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: SIMILAR OFFENCES OF FRAUD",
@@ -4432,7 +4445,7 @@
     ]
   },
   {
-    "chunk_index": 1618,
+    "chunk_index": 2563,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 1: Taking Advantages from Weaknesses",
@@ -4449,7 +4462,7 @@
     ]
   },
   {
-    "chunk_index": 1619,
+    "chunk_index": 2564,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 2: Cheating",
@@ -4474,7 +4487,7 @@
     ]
   },
   {
-    "chunk_index": 1620,
+    "chunk_index": 2565,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 388: Attempt",
@@ -4491,7 +4504,7 @@
     ]
   },
   {
-    "chunk_index": 1621,
+    "chunk_index": 2566,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 3: Infringement on the Freedom of Biddings",
@@ -4512,7 +4525,7 @@
     ]
   },
   {
-    "chunk_index": 1622,
+    "chunk_index": 2567,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 392: Attempt",
@@ -4525,7 +4538,7 @@
     ]
   },
   {
-    "chunk_index": 1623,
+    "chunk_index": 2568,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 393: Additional Penalties: Categories and Duration",
@@ -4546,7 +4559,7 @@
     ]
   },
   {
-    "chunk_index": 1624,
+    "chunk_index": 2569,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 3: BREACH OF TRUST AND SIMILAR ACTS",
@@ -4559,7 +4572,7 @@
     ]
   },
   {
-    "chunk_index": 1625,
+    "chunk_index": 2570,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: BREACH OF TRUST",
@@ -4592,7 +4605,7 @@
     ]
   },
   {
-    "chunk_index": 1626,
+    "chunk_index": 2571,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 398: Attempt",
@@ -4609,7 +4622,7 @@
     ]
   },
   {
-    "chunk_index": 1627,
+    "chunk_index": 2572,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: EMBEZZLEMENT OF THE SEIZED OR SECURED OBJECTS",
@@ -4630,7 +4643,7 @@
     ]
   },
   {
-    "chunk_index": 1628,
+    "chunk_index": 2573,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 401: Attempt",
@@ -4643,7 +4656,7 @@
     ]
   },
   {
-    "chunk_index": 1629,
+    "chunk_index": 2574,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 4: COMPLEMENTARY OFFENCES",
@@ -4656,7 +4669,7 @@
     ]
   },
   {
-    "chunk_index": 1630,
+    "chunk_index": 2575,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: RECEIVING STOLEN GOODS",
@@ -4681,7 +4694,7 @@
     ]
   },
   {
-    "chunk_index": 1631,
+    "chunk_index": 2576,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 405: Maximum Fine",
@@ -4706,7 +4719,7 @@
     ]
   },
   {
-    "chunk_index": 1632,
+    "chunk_index": 2577,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: MONEY LAUNDERING",
@@ -4735,7 +4748,7 @@
     ]
   },
   {
-    "chunk_index": 1633,
+    "chunk_index": 2578,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 410: Attempt",
@@ -4752,7 +4765,7 @@
     ]
   },
   {
-    "chunk_index": 1634,
+    "chunk_index": 2579,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 412: Criminal Responsibilities of Legal Entities",
@@ -4781,7 +4794,7 @@
     ]
   },
   {
-    "chunk_index": 1635,
+    "chunk_index": 2580,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 182: (Broadcasting",
@@ -4794,7 +4807,7 @@
     ]
   },
   {
-    "chunk_index": 1636,
+    "chunk_index": 2581,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Book 2: INFRINGEMENTS ON PROPERTIES",
@@ -4807,7 +4820,7 @@
     ]
   },
   {
-    "chunk_index": 1637,
+    "chunk_index": 2582,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 1: DESTRUCTION, DEGRADATION AND DAMAGE",
@@ -4820,7 +4833,7 @@
     ]
   },
   {
-    "chunk_index": 1638,
+    "chunk_index": 2583,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: DESTRUCTION, DEGRADATION AND DAMAGE",
@@ -4901,7 +4914,7 @@
     ]
   },
   {
-    "chunk_index": 1639,
+    "chunk_index": 2584,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: Threats to Destroy, Damage or Deteriorate",
@@ -4938,7 +4951,7 @@
     ]
   },
   {
-    "chunk_index": 1640,
+    "chunk_index": 2585,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 2: INFRINGEMENTS ON OTHER PROPERTIES",
@@ -4951,7 +4964,7 @@
     ]
   },
   {
-    "chunk_index": 1641,
+    "chunk_index": 2586,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: OFFENCES IN INFORMATION TECHNOLOGY SECTOR",
@@ -4984,7 +4997,7 @@
     ]
   },
   {
-    "chunk_index": 1642,
+    "chunk_index": 2587,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 434: Attempt",
@@ -5005,7 +5018,7 @@
     ]
   },
   {
-    "chunk_index": 1643,
+    "chunk_index": 2588,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: OFFENCES AGAINST ANIMALS",
@@ -5038,7 +5051,7 @@
     ]
   },
   {
-    "chunk_index": 1644,
+    "chunk_index": 2589,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Part 4: OFFENCES AGAINST THE NATION",
@@ -5051,7 +5064,7 @@
     ]
   },
   {
-    "chunk_index": 1645,
+    "chunk_index": 2590,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Book 1: INFRINGEMENTS AGAINST THE MAJOR INSTITUTIONS OF THE",
@@ -5064,7 +5077,7 @@
     ]
   },
   {
-    "chunk_index": 1646,
+    "chunk_index": 2591,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 1: INFRINGEMENT AGAINST THE KING",
@@ -5077,7 +5090,7 @@
     ]
   },
   {
-    "chunk_index": 1647,
+    "chunk_index": 2592,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: REGICIDE AND INFRINGEMENT AGAINST THE KING",
@@ -5090,7 +5103,7 @@
     ]
   },
   {
-    "chunk_index": 1648,
+    "chunk_index": 2593,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 440: Regicide",
@@ -5103,7 +5116,7 @@
     ]
   },
   {
-    "chunk_index": 1649,
+    "chunk_index": 2594,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 441: Tortures or Barbarous Acts Against the King",
@@ -5116,7 +5129,7 @@
     ]
   },
   {
-    "chunk_index": 1650,
+    "chunk_index": 2595,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 442: Violence Against the King",
@@ -5137,7 +5150,7 @@
     ]
   },
   {
-    "chunk_index": 1651,
+    "chunk_index": 2596,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: INSULTING THE KING",
@@ -5162,7 +5175,7 @@
     ]
   },
   {
-    "chunk_index": 1652,
+    "chunk_index": 2597,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 446: Insulting Committed through Media",
@@ -5179,7 +5192,7 @@
     ]
   },
   {
-    "chunk_index": 1653,
+    "chunk_index": 2598,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 2: INFRINGEMENTS ON SECURITY OF THE STATE",
@@ -5192,7 +5205,7 @@
     ]
   },
   {
-    "chunk_index": 1654,
+    "chunk_index": 2599,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: TREASON AND ESPIONAGE",
@@ -5217,7 +5230,7 @@
     ]
   },
   {
-    "chunk_index": 1655,
+    "chunk_index": 2600,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 450: Delivering to a Foreign State the National Armed Forces",
@@ -5266,7 +5279,7 @@
     ]
   },
   {
-    "chunk_index": 1656,
+    "chunk_index": 2601,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 458: Attempt",
@@ -5283,7 +5296,7 @@
     ]
   },
   {
-    "chunk_index": 1657,
+    "chunk_index": 2602,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: CRIMINAL ATTEMPT AND CONSPIRACY",
@@ -5300,7 +5313,7 @@
     ]
   },
   {
-    "chunk_index": 1658,
+    "chunk_index": 2603,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 461: Aggravating Circumstances With Regard to Offenders",
@@ -5333,7 +5346,7 @@
     ]
   },
   {
-    "chunk_index": 1659,
+    "chunk_index": 2604,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 3: INSURRECTION",
@@ -5346,7 +5359,7 @@
     ]
   },
   {
-    "chunk_index": 1660,
+    "chunk_index": 2605,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 465: Insurrection",
@@ -5367,7 +5380,7 @@
     ]
   },
   {
-    "chunk_index": 1661,
+    "chunk_index": 2606,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 468: Leading of Insurrection",
@@ -5392,7 +5405,7 @@
     ]
   },
   {
-    "chunk_index": 1662,
+    "chunk_index": 2607,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 4: USURPATION OF A COMMAND AND CONSTITUTING ARMED FORCES",
@@ -5425,7 +5438,7 @@
     ]
   },
   {
-    "chunk_index": 1663,
+    "chunk_index": 2608,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 475: Attempt",
@@ -5450,7 +5463,7 @@
     ]
   },
   {
-    "chunk_index": 1664,
+    "chunk_index": 2609,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 5: Infringement against the Security of the Armed Forces",
@@ -5499,7 +5512,7 @@
     ]
   },
   {
-    "chunk_index": 1665,
+    "chunk_index": 2610,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 484: Attempt",
@@ -5524,7 +5537,7 @@
     ]
   },
   {
-    "chunk_index": 1666,
+    "chunk_index": 2611,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 6: INFRINGEMENT ON THE SECRET OF THE NATIONAL DEFENCE",
@@ -5561,7 +5574,7 @@
     ]
   },
   {
-    "chunk_index": 1667,
+    "chunk_index": 2612,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 491: Attempt",
@@ -5578,7 +5591,7 @@
     ]
   },
   {
-    "chunk_index": 1668,
+    "chunk_index": 2613,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 3: INFRINGEMENT ON PUBLIC SECURITY",
@@ -5591,7 +5604,7 @@
     ]
   },
   {
-    "chunk_index": 1669,
+    "chunk_index": 2614,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: GROUP FOR COMBATING",
@@ -5616,7 +5629,7 @@
     ]
   },
   {
-    "chunk_index": 1670,
+    "chunk_index": 2615,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 496: Additional Penalties: Categories and Duration",
@@ -5637,7 +5650,7 @@
     ]
   },
   {
-    "chunk_index": 1671,
+    "chunk_index": 2616,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: OFFENCES RELATING TO WEAPONS, AMMUNITIONS AND EXPLOSIVES",
@@ -5686,7 +5699,7 @@
     ]
   },
   {
-    "chunk_index": 1672,
+    "chunk_index": 2617,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 3: PROVOCATION TO COMMIT OFFENCES",
@@ -5711,7 +5724,7 @@
     ]
   },
   {
-    "chunk_index": 1673,
+    "chunk_index": 2618,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 506: Provocation through Media",
@@ -5732,7 +5745,7 @@
     ]
   },
   {
-    "chunk_index": 1674,
+    "chunk_index": 2619,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 4: MALEFACTOR COMMUNITY",
@@ -5749,7 +5762,7 @@
     ]
   },
   {
-    "chunk_index": 1675,
+    "chunk_index": 2620,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Book 2: on Infringement on Human Life of Part 2 on Crime Against Privacy of",
@@ -5774,7 +5787,7 @@
     ]
   },
   {
-    "chunk_index": 1676,
+    "chunk_index": 2621,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 4: INFRINGEMENT ON STATE AUTHORITIES",
@@ -5807,7 +5820,7 @@
     ]
   },
   {
-    "chunk_index": 1677,
+    "chunk_index": 2622,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 516: Additional Penalties: Categories and Duration",
@@ -5828,7 +5841,7 @@
     ]
   },
   {
-    "chunk_index": 1678,
+    "chunk_index": 2623,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 5: INFRINGEMENT ON STATE RELIGION",
@@ -5841,7 +5854,7 @@
     ]
   },
   {
-    "chunk_index": 1679,
+    "chunk_index": 2624,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: OFFENCE AGAINST BUDDHISM",
@@ -5866,7 +5879,7 @@
     ]
   },
   {
-    "chunk_index": 1680,
+    "chunk_index": 2625,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 520: Attempt",
@@ -5879,7 +5892,7 @@
     ]
   },
   {
-    "chunk_index": 1681,
+    "chunk_index": 2626,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 521: Additional Penalties: Categories and Duration",
@@ -5900,7 +5913,7 @@
     ]
   },
   {
-    "chunk_index": 1682,
+    "chunk_index": 2627,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: OFFENCES AGAINST BUDDHIST MONKS AND NUNS OR LAYMEN",
@@ -5913,7 +5926,7 @@
     ]
   },
   {
-    "chunk_index": 1683,
+    "chunk_index": 2628,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 1: Violence",
@@ -5938,7 +5951,7 @@
     ]
   },
   {
-    "chunk_index": 1684,
+    "chunk_index": 2629,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 2: Insulting",
@@ -5959,7 +5972,7 @@
     ]
   },
   {
-    "chunk_index": 1685,
+    "chunk_index": 2630,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Book 2: Infringement on Justice",
@@ -5972,7 +5985,7 @@
     ]
   },
   {
-    "chunk_index": 1686,
+    "chunk_index": 2631,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 1: INFRINGEMENT ON AUTHORITIES OF THE COURTS",
@@ -5985,7 +5998,7 @@
     ]
   },
   {
-    "chunk_index": 1687,
+    "chunk_index": 2632,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: INFRINGEMENT ON JUDGES AND COURT ASSISTANTS",
@@ -5998,7 +6011,7 @@
     ]
   },
   {
-    "chunk_index": 1688,
+    "chunk_index": 2633,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 526: Briberies Committed by a Judge",
@@ -6023,7 +6036,7 @@
     ]
   },
   {
-    "chunk_index": 1689,
+    "chunk_index": 2634,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 527: Briberies Given to a Judge",
@@ -6048,7 +6061,7 @@
     ]
   },
   {
-    "chunk_index": 1690,
+    "chunk_index": 2635,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 528: Intimidation against a Judge or a Lawyer",
@@ -6069,7 +6082,7 @@
     ]
   },
   {
-    "chunk_index": 1691,
+    "chunk_index": 2636,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 529: Insulting a Judge",
@@ -6094,7 +6107,7 @@
     ]
   },
   {
-    "chunk_index": 1692,
+    "chunk_index": 2637,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2",
@@ -6111,7 +6124,7 @@
     ]
   },
   {
-    "chunk_index": 1693,
+    "chunk_index": 2638,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 530: Interference in the Performance of Functions of the Court",
@@ -6128,7 +6141,7 @@
     ]
   },
   {
-    "chunk_index": 1694,
+    "chunk_index": 2639,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 531: Refusal to Enforce the Court Decision",
@@ -6145,7 +6158,7 @@
     ]
   },
   {
-    "chunk_index": 1695,
+    "chunk_index": 2640,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 532: Issuing Unlawful Order to Detain or Release",
@@ -6162,7 +6175,7 @@
     ]
   },
   {
-    "chunk_index": 1696,
+    "chunk_index": 2641,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 533: Publication of any Commentaries to Put Pressure on Jurisdiction",
@@ -6179,7 +6192,7 @@
     ]
   },
   {
-    "chunk_index": 1697,
+    "chunk_index": 2642,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 534: Discrediting the Court Decision",
@@ -6200,7 +6213,7 @@
     ]
   },
   {
-    "chunk_index": 1698,
+    "chunk_index": 2643,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 535: Denunciation with Lies to the Court Authority",
@@ -6225,7 +6238,7 @@
     ]
   },
   {
-    "chunk_index": 1699,
+    "chunk_index": 2644,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 536: Attempt",
@@ -6246,7 +6259,7 @@
     ]
   },
   {
-    "chunk_index": 1700,
+    "chunk_index": 2645,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 538: Criminal Responsibilities of the Legal Entities",
@@ -6279,7 +6292,7 @@
     ]
   },
   {
-    "chunk_index": 1701,
+    "chunk_index": 2646,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 182: (Broadcasting",
@@ -6292,7 +6305,7 @@
     ]
   },
   {
-    "chunk_index": 1702,
+    "chunk_index": 2647,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 2",
@@ -6309,7 +6322,7 @@
     ]
   },
   {
-    "chunk_index": 1703,
+    "chunk_index": 2648,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1",
@@ -6326,7 +6339,7 @@
     ]
   },
   {
-    "chunk_index": 1704,
+    "chunk_index": 2649,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 539: Intimidation to not File a Complaint",
@@ -6347,7 +6360,7 @@
     ]
   },
   {
-    "chunk_index": 1705,
+    "chunk_index": 2650,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 540: Failure to File Complaint of a Felony or Misdemeanour by a Public",
@@ -6364,7 +6377,7 @@
     ]
   },
   {
-    "chunk_index": 1706,
+    "chunk_index": 2651,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 541: Suppression and Exemption of Penalties for Failure to Complaint",
@@ -6405,7 +6418,7 @@
     ]
   },
   {
-    "chunk_index": 1707,
+    "chunk_index": 2652,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 542: Failure to Complaint about Mistreatment of a Minor",
@@ -6422,7 +6435,7 @@
     ]
   },
   {
-    "chunk_index": 1708,
+    "chunk_index": 2653,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2",
@@ -6439,7 +6452,7 @@
     ]
   },
   {
-    "chunk_index": 1709,
+    "chunk_index": 2654,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 543: Hiding a Dead Body",
@@ -6456,7 +6469,7 @@
     ]
   },
   {
-    "chunk_index": 1710,
+    "chunk_index": 2655,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 544: Hiding Leads",
@@ -6473,7 +6486,7 @@
     ]
   },
   {
-    "chunk_index": 1711,
+    "chunk_index": 2656,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 545: Disappearing Evidence",
@@ -6490,7 +6503,7 @@
     ]
   },
   {
-    "chunk_index": 1712,
+    "chunk_index": 2657,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 546: Destruction of Documents",
@@ -6515,7 +6528,7 @@
     ]
   },
   {
-    "chunk_index": 1713,
+    "chunk_index": 2658,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 547: Breaking Seals",
@@ -6532,7 +6545,7 @@
     ]
   },
   {
-    "chunk_index": 1714,
+    "chunk_index": 2659,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 548: Destruction or Disappearance of Objects Affixed with Seals",
@@ -6549,7 +6562,7 @@
     ]
   },
   {
-    "chunk_index": 1715,
+    "chunk_index": 2660,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 549: Refusal to Give Answers",
@@ -6566,7 +6579,7 @@
     ]
   },
   {
-    "chunk_index": 1716,
+    "chunk_index": 2661,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 550: Refusal to Appear",
@@ -6583,7 +6596,7 @@
     ]
   },
   {
-    "chunk_index": 1717,
+    "chunk_index": 2662,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 551: Penalties and Exemption",
@@ -6624,7 +6637,7 @@
     ]
   },
   {
-    "chunk_index": 1718,
+    "chunk_index": 2663,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 552: Using Identity of Others",
@@ -6641,7 +6654,7 @@
     ]
   },
   {
-    "chunk_index": 1719,
+    "chunk_index": 2664,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 553: Refusal to Follow Order",
@@ -6658,7 +6671,7 @@
     ]
   },
   {
-    "chunk_index": 1720,
+    "chunk_index": 2665,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 554: Refusal by a Driver to be Examined",
@@ -6679,7 +6692,7 @@
     ]
   },
   {
-    "chunk_index": 1721,
+    "chunk_index": 2666,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 555: Definition of Evasion and Penalties",
@@ -6696,7 +6709,7 @@
     ]
   },
   {
-    "chunk_index": 1722,
+    "chunk_index": 2667,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 556: Penalties and Exemption for Assistance to Perpetrator, Co",
@@ -6749,7 +6762,7 @@
     ]
   },
   {
-    "chunk_index": 1723,
+    "chunk_index": 2668,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 557: Penalties and Exemption for False Testimonies",
@@ -6770,7 +6783,7 @@
     ]
   },
   {
-    "chunk_index": 1724,
+    "chunk_index": 2669,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 558: Intimidation Against a Witness",
@@ -6791,7 +6804,7 @@
     ]
   },
   {
-    "chunk_index": 1725,
+    "chunk_index": 2670,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 559: Bribery Taken by a Witness to Produce False Testimonies",
@@ -6816,7 +6829,7 @@
     ]
   },
   {
-    "chunk_index": 1726,
+    "chunk_index": 2671,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 560: Bribery Given to a Witness",
@@ -6845,7 +6858,7 @@
     ]
   },
   {
-    "chunk_index": 1727,
+    "chunk_index": 2672,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 561: Publication Aiming at Putting Pressure on a Witness",
@@ -6862,7 +6875,7 @@
     ]
   },
   {
-    "chunk_index": 1728,
+    "chunk_index": 2673,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 3",
@@ -6879,7 +6892,7 @@
     ]
   },
   {
-    "chunk_index": 1729,
+    "chunk_index": 2674,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 562: Perversion Committed by Interpreter/Translator",
@@ -6896,7 +6909,7 @@
     ]
   },
   {
-    "chunk_index": 1730,
+    "chunk_index": 2675,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 563: Perversion Committed by an Expert",
@@ -6913,7 +6926,7 @@
     ]
   },
   {
-    "chunk_index": 1731,
+    "chunk_index": 2676,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 564: Intimidation against Expert or Translator/Interpreter",
@@ -6934,7 +6947,7 @@
     ]
   },
   {
-    "chunk_index": 1732,
+    "chunk_index": 2677,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 565: Bribery Committed by an Interpreter/Translator",
@@ -6951,7 +6964,7 @@
     ]
   },
   {
-    "chunk_index": 1733,
+    "chunk_index": 2678,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 566: Bribery Given to an Interpreter/Translator",
@@ -6976,7 +6989,7 @@
     ]
   },
   {
-    "chunk_index": 1734,
+    "chunk_index": 2679,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 567: Bribery Committed by an Expert",
@@ -6993,7 +7006,7 @@
     ]
   },
   {
-    "chunk_index": 1735,
+    "chunk_index": 2680,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 568: Bribery Given to an Expert",
@@ -7010,7 +7023,7 @@
     ]
   },
   {
-    "chunk_index": 1736,
+    "chunk_index": 2681,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 4",
@@ -7027,7 +7040,7 @@
     ]
   },
   {
-    "chunk_index": 1737,
+    "chunk_index": 2682,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 569: Attempt",
@@ -7044,7 +7057,7 @@
     ]
   },
   {
-    "chunk_index": 1738,
+    "chunk_index": 2683,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 556: (Penalties and Exemption for Assistance to Perpetrator, Co Perpetrators,",
@@ -7069,7 +7082,7 @@
     ]
   },
   {
-    "chunk_index": 1739,
+    "chunk_index": 2684,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 571: Criminal Responsibilities of the Legal Entities",
@@ -7094,7 +7107,7 @@
     ]
   },
   {
-    "chunk_index": 1740,
+    "chunk_index": 2685,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 182: (Broadcasting",
@@ -7111,7 +7124,7 @@
     ]
   },
   {
-    "chunk_index": 1741,
+    "chunk_index": 2686,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 3",
@@ -7128,7 +7141,7 @@
     ]
   },
   {
-    "chunk_index": 1742,
+    "chunk_index": 2687,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1",
@@ -7145,7 +7158,7 @@
     ]
   },
   {
-    "chunk_index": 1743,
+    "chunk_index": 2688,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 572: Escape",
@@ -7194,7 +7207,7 @@
     ]
   },
   {
-    "chunk_index": 1744,
+    "chunk_index": 2689,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 573: Penalties to be Imposed",
@@ -7211,7 +7224,7 @@
     ]
   },
   {
-    "chunk_index": 1745,
+    "chunk_index": 2690,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 574: Acts Treated as Escape",
@@ -7240,7 +7253,7 @@
     ]
   },
   {
-    "chunk_index": 1746,
+    "chunk_index": 2691,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2",
@@ -7257,7 +7270,7 @@
     ]
   },
   {
-    "chunk_index": 1747,
+    "chunk_index": 2692,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 575: Intimidation by Weapon or by Concerted Activities",
@@ -7282,7 +7295,7 @@
     ]
   },
   {
-    "chunk_index": 1748,
+    "chunk_index": 2693,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 576: Use of Weapon",
@@ -7299,7 +7312,7 @@
     ]
   },
   {
-    "chunk_index": 1749,
+    "chunk_index": 2694,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 577: Provision of Means for Escape",
@@ -7316,7 +7329,7 @@
     ]
   },
   {
-    "chunk_index": 1750,
+    "chunk_index": 2695,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 578: Aggravating Circumstances Relating to the Provision of Means for",
@@ -7333,7 +7346,7 @@
     ]
   },
   {
-    "chunk_index": 1751,
+    "chunk_index": 2696,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 579: Facilitation of Escape by a Guardian",
@@ -7350,7 +7363,7 @@
     ]
   },
   {
-    "chunk_index": 1752,
+    "chunk_index": 2697,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 580: Aggravating Circumstances Relating to Facilitation of Escape by a",
@@ -7371,7 +7384,7 @@
     ]
   },
   {
-    "chunk_index": 1753,
+    "chunk_index": 2698,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 581: Facilitation of Escape by a Person Authorized to Enter the Prison",
@@ -7388,7 +7401,7 @@
     ]
   },
   {
-    "chunk_index": 1754,
+    "chunk_index": 2699,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 582: Aggravating Circumstances Relating to Facilitation of Escape by a",
@@ -7405,7 +7418,7 @@
     ]
   },
   {
-    "chunk_index": 1755,
+    "chunk_index": 2700,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 3",
@@ -7422,7 +7435,7 @@
     ]
   },
   {
-    "chunk_index": 1756,
+    "chunk_index": 2701,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 583: Unlawful Delivery and Aggravating Circumstances",
@@ -7451,7 +7464,7 @@
     ]
   },
   {
-    "chunk_index": 1757,
+    "chunk_index": 2702,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 584: Unlawful Receipt and Aggravating Circumstances",
@@ -7484,7 +7497,7 @@
     ]
   },
   {
-    "chunk_index": 1758,
+    "chunk_index": 2703,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 4",
@@ -7501,7 +7514,7 @@
     ]
   },
   {
-    "chunk_index": 1759,
+    "chunk_index": 2704,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 585: Attempt",
@@ -7518,7 +7531,7 @@
     ]
   },
   {
-    "chunk_index": 1760,
+    "chunk_index": 2705,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 586: Exemption from Penalties",
@@ -7543,7 +7556,7 @@
     ]
   },
   {
-    "chunk_index": 1761,
+    "chunk_index": 2706,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 4: VIOLATION ON CERTAIN DECISIONS OF THE COURT",
@@ -7556,7 +7569,7 @@
     ]
   },
   {
-    "chunk_index": 1762,
+    "chunk_index": 2707,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 588: Violation on Prohibition against Taking Residency",
@@ -7573,7 +7586,7 @@
     ]
   },
   {
-    "chunk_index": 1763,
+    "chunk_index": 2708,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 589: Failure to Respect Surveillance Measures",
@@ -7590,7 +7603,7 @@
     ]
   },
   {
-    "chunk_index": 1764,
+    "chunk_index": 2709,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 590: Violation on Posting Penalty",
@@ -7607,7 +7620,7 @@
     ]
   },
   {
-    "chunk_index": 1765,
+    "chunk_index": 2710,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 591: Violation on Prohibition Against Pursuing Profession",
@@ -7624,7 +7637,7 @@
     ]
   },
   {
-    "chunk_index": 1766,
+    "chunk_index": 2711,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 592: Violation on Penalty which Limits Certain Rights",
@@ -7645,7 +7658,7 @@
     ]
   },
   {
-    "chunk_index": 1767,
+    "chunk_index": 2712,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 593: Failure to Respect Confiscation",
@@ -7662,7 +7675,7 @@
     ]
   },
   {
-    "chunk_index": 1768,
+    "chunk_index": 2713,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 594: Refusal to Hand-Over Driver-Licence",
@@ -7679,7 +7692,7 @@
     ]
   },
   {
-    "chunk_index": 1769,
+    "chunk_index": 2714,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 595: Violation of Community Work Obligation",
@@ -7696,7 +7709,7 @@
     ]
   },
   {
-    "chunk_index": 1770,
+    "chunk_index": 2715,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 596: Violation of Obligations Pronounced Against Legal Entities",
@@ -7721,7 +7734,7 @@
     ]
   },
   {
-    "chunk_index": 1771,
+    "chunk_index": 2716,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Book 3: INFRINGEMENT ON REGULARITY OF ELECTIONS",
@@ -7734,7 +7747,7 @@
     ]
   },
   {
-    "chunk_index": 1772,
+    "chunk_index": 2717,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 598: Infringement on the Free Exercise of Rights to Vote and Aggravating",
@@ -7755,7 +7768,7 @@
     ]
   },
   {
-    "chunk_index": 1773,
+    "chunk_index": 2718,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 599: Propagating False Information to Prevent Voting",
@@ -7772,7 +7785,7 @@
     ]
   },
   {
-    "chunk_index": 1774,
+    "chunk_index": 2719,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 600: Participating in a Voting Without Eligibility",
@@ -7789,7 +7802,7 @@
     ]
   },
   {
-    "chunk_index": 1775,
+    "chunk_index": 2720,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 601: Participating in a Voting by Using False Identity",
@@ -7806,7 +7819,7 @@
     ]
   },
   {
-    "chunk_index": 1776,
+    "chunk_index": 2721,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 602: Instigating a Voter by a Candidate",
@@ -7827,7 +7840,7 @@
     ]
   },
   {
-    "chunk_index": 1777,
+    "chunk_index": 2722,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 603: Manipulating the Result of an Election by a Person in Charge of Vote",
@@ -7844,7 +7857,7 @@
     ]
   },
   {
-    "chunk_index": 1778,
+    "chunk_index": 2723,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 604: Intimidation Against Members of a Polling Station",
@@ -7861,7 +7874,7 @@
     ]
   },
   {
-    "chunk_index": 1779,
+    "chunk_index": 2724,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 605: Manipulating the Result of an Election by a Person in Charge of Vote",
@@ -7878,7 +7891,7 @@
     ]
   },
   {
-    "chunk_index": 1780,
+    "chunk_index": 2725,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 606: Attempt",
@@ -7907,7 +7920,7 @@
     ]
   },
   {
-    "chunk_index": 1781,
+    "chunk_index": 2726,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 608: Stealing of a Ballot Box",
@@ -7924,7 +7937,7 @@
     ]
   },
   {
-    "chunk_index": 1782,
+    "chunk_index": 2727,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 609: Destroying or Damaging a Ballot Box",
@@ -7941,7 +7954,7 @@
     ]
   },
   {
-    "chunk_index": 1783,
+    "chunk_index": 2728,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Book 4",
@@ -7958,7 +7971,7 @@
     ]
   },
   {
-    "chunk_index": 1784,
+    "chunk_index": 2729,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 1",
@@ -7975,7 +7988,7 @@
     ]
   },
   {
-    "chunk_index": 1785,
+    "chunk_index": 2730,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1",
@@ -7992,7 +8005,7 @@
     ]
   },
   {
-    "chunk_index": 1786,
+    "chunk_index": 2731,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 1",
@@ -8009,7 +8022,7 @@
     ]
   },
   {
-    "chunk_index": 1787,
+    "chunk_index": 2732,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 610: Taking Measures to Prevent Law Enforcement and Aggravating",
@@ -8038,7 +8051,7 @@
     ]
   },
   {
-    "chunk_index": 1788,
+    "chunk_index": 2733,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 2: Abuse of Power Against Individuals",
@@ -8071,7 +8084,7 @@
     ]
   },
   {
-    "chunk_index": 1789,
+    "chunk_index": 2734,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: CORRUPTION AND SIMILAR OFFENCES",
@@ -8084,7 +8097,7 @@
     ]
   },
   {
-    "chunk_index": 1790,
+    "chunk_index": 2735,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 1: Misappropriation of Public Fund",
@@ -8105,7 +8118,7 @@
     ]
   },
   {
-    "chunk_index": 1791,
+    "chunk_index": 2736,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 2: Accepting of Bribery",
@@ -8122,7 +8135,7 @@
     ]
   },
   {
-    "chunk_index": 1792,
+    "chunk_index": 2737,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 3: Passive Influential Deal",
@@ -8139,7 +8152,7 @@
     ]
   },
   {
-    "chunk_index": 1793,
+    "chunk_index": 2738,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 620: Penalties to be Imposed",
@@ -8160,7 +8173,7 @@
     ]
   },
   {
-    "chunk_index": 1794,
+    "chunk_index": 2739,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 4: Unlawful Exploitation",
@@ -8181,7 +8194,7 @@
     ]
   },
   {
-    "chunk_index": 1795,
+    "chunk_index": 2740,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 5: Unlawful Control of Activities",
@@ -8198,7 +8211,7 @@
     ]
   },
   {
-    "chunk_index": 1796,
+    "chunk_index": 2741,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 6: Favouritism",
@@ -8215,7 +8228,7 @@
     ]
   },
   {
-    "chunk_index": 1797,
+    "chunk_index": 2742,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 625: Penalties to be Imposed",
@@ -8232,7 +8245,7 @@
     ]
   },
   {
-    "chunk_index": 1798,
+    "chunk_index": 2743,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 3: DESTRUCTION AND EMBEZZLEMENT",
@@ -8253,7 +8266,7 @@
     ]
   },
   {
-    "chunk_index": 1799,
+    "chunk_index": 2744,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 4",
@@ -8270,7 +8283,7 @@
     ]
   },
   {
-    "chunk_index": 1800,
+    "chunk_index": 2745,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 1",
@@ -8287,7 +8300,7 @@
     ]
   },
   {
-    "chunk_index": 1801,
+    "chunk_index": 2746,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 628: Attempt",
@@ -8304,7 +8317,7 @@
     ]
   },
   {
-    "chunk_index": 1802,
+    "chunk_index": 2747,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 2: Additional Penalties",
@@ -8329,7 +8342,7 @@
     ]
   },
   {
-    "chunk_index": 1803,
+    "chunk_index": 2748,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 2: INFRINGEMENT ON PUBLIC ADMINISTRATION COMMITTED BY PRIVATE INDIVIDUALS",
@@ -8342,7 +8355,7 @@
     ]
   },
   {
-    "chunk_index": 1804,
+    "chunk_index": 2749,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1: CORRUPTION AND SIMILAR OFFENCES",
@@ -8355,7 +8368,7 @@
     ]
   },
   {
-    "chunk_index": 1805,
+    "chunk_index": 2750,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 1: Delivering of Briberies",
@@ -8368,7 +8381,7 @@
     ]
   },
   {
-    "chunk_index": 1806,
+    "chunk_index": 2751,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 630: Delivering of Briberies",
@@ -8393,7 +8406,7 @@
     ]
   },
   {
-    "chunk_index": 1807,
+    "chunk_index": 2752,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 2",
@@ -8410,7 +8423,7 @@
     ]
   },
   {
-    "chunk_index": 1808,
+    "chunk_index": 2753,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 631: Active Influential Deal",
@@ -8431,7 +8444,7 @@
     ]
   },
   {
-    "chunk_index": 1809,
+    "chunk_index": 2754,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 3",
@@ -8448,7 +8461,7 @@
     ]
   },
   {
-    "chunk_index": 1810,
+    "chunk_index": 2755,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 632: Intimidation",
@@ -8477,7 +8490,7 @@
     ]
   },
   {
-    "chunk_index": 1811,
+    "chunk_index": 2756,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2: DESTRUCTION AND EMBEZZLEMENT",
@@ -8494,7 +8507,7 @@
     ]
   },
   {
-    "chunk_index": 1812,
+    "chunk_index": 2757,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 3: INTERFERENCE IN PUBLIC FUNCTIONS AND OFFICIAL POSITIONS",
@@ -8507,7 +8520,7 @@
     ]
   },
   {
-    "chunk_index": 1813,
+    "chunk_index": 2758,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 634: Unlawful interference in the Performance of Public Functions",
@@ -8524,7 +8537,7 @@
     ]
   },
   {
-    "chunk_index": 1814,
+    "chunk_index": 2759,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 635: Activities which Create Misleading with the Performance of Public",
@@ -8541,7 +8554,7 @@
     ]
   },
   {
-    "chunk_index": 1815,
+    "chunk_index": 2760,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 636: Use of Letters or Documentations which Create Confusion",
@@ -8566,7 +8579,7 @@
     ]
   },
   {
-    "chunk_index": 1816,
+    "chunk_index": 2761,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 637: Unlawful Use of Costume for Public Authorities",
@@ -8583,7 +8596,7 @@
     ]
   },
   {
-    "chunk_index": 1817,
+    "chunk_index": 2762,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 638: Unlawful Use of Profession’s Certified Documents",
@@ -8600,7 +8613,7 @@
     ]
   },
   {
-    "chunk_index": 1818,
+    "chunk_index": 2763,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 639: Unauthorized Use of Badge Determined by Public Authorities",
@@ -8617,7 +8630,7 @@
     ]
   },
   {
-    "chunk_index": 1819,
+    "chunk_index": 2764,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 640: Unauthorized Use of Vehicles with Signs Similar to those of Police or",
@@ -8634,7 +8647,7 @@
     ]
   },
   {
-    "chunk_index": 1820,
+    "chunk_index": 2765,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 641: Use of Uniforms Similar to those of Police or Military",
@@ -8651,7 +8664,7 @@
     ]
   },
   {
-    "chunk_index": 1821,
+    "chunk_index": 2766,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 642: Aggravating Circumstances Due to Preparation for Felonies or",
@@ -8672,7 +8685,7 @@
     ]
   },
   {
-    "chunk_index": 1822,
+    "chunk_index": 2767,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 643: Unauthorised Use of Position’s Certified Card in a Profession",
@@ -8689,7 +8702,7 @@
     ]
   },
   {
-    "chunk_index": 1823,
+    "chunk_index": 2768,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 644: Unauthorized Use of Diploma",
@@ -8706,7 +8719,7 @@
     ]
   },
   {
-    "chunk_index": 1824,
+    "chunk_index": 2769,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 645: Irregular Use of a Title",
@@ -8723,7 +8736,7 @@
     ]
   },
   {
-    "chunk_index": 1825,
+    "chunk_index": 2770,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 646: Use of Identity Different from the Official Identify in Public Affairs",
@@ -8740,7 +8753,7 @@
     ]
   },
   {
-    "chunk_index": 1826,
+    "chunk_index": 2771,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 4",
@@ -8757,7 +8770,7 @@
     ]
   },
   {
-    "chunk_index": 1827,
+    "chunk_index": 2772,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 1",
@@ -8774,7 +8787,7 @@
     ]
   },
   {
-    "chunk_index": 1828,
+    "chunk_index": 2773,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 647: Violation of Regulations",
@@ -8795,7 +8808,7 @@
     ]
   },
   {
-    "chunk_index": 1829,
+    "chunk_index": 2774,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 2",
@@ -8812,7 +8825,7 @@
     ]
   },
   {
-    "chunk_index": 1830,
+    "chunk_index": 2775,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 648: Shifting Boundary Demarcations",
@@ -8829,7 +8842,7 @@
     ]
   },
   {
-    "chunk_index": 1831,
+    "chunk_index": 2776,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 5",
@@ -8846,7 +8859,7 @@
     ]
   },
   {
-    "chunk_index": 1832,
+    "chunk_index": 2777,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 649: Attempt",
@@ -8863,7 +8876,7 @@
     ]
   },
   {
-    "chunk_index": 1833,
+    "chunk_index": 2778,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 651: Criminal Responsibilities of Legal Entities",
@@ -8896,7 +8909,7 @@
     ]
   },
   {
-    "chunk_index": 1834,
+    "chunk_index": 2779,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 182: (Broadcasting",
@@ -8909,7 +8922,7 @@
     ]
   },
   {
-    "chunk_index": 1835,
+    "chunk_index": 2780,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Book 5",
@@ -8926,7 +8939,7 @@
     ]
   },
   {
-    "chunk_index": 1836,
+    "chunk_index": 2781,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 1",
@@ -8943,7 +8956,7 @@
     ]
   },
   {
-    "chunk_index": 1837,
+    "chunk_index": 2782,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1",
@@ -8960,7 +8973,7 @@
     ]
   },
   {
-    "chunk_index": 1838,
+    "chunk_index": 2783,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 652: Elements of Forgery",
@@ -8989,7 +9002,7 @@
     ]
   },
   {
-    "chunk_index": 1839,
+    "chunk_index": 2784,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 653: Penalties to be Imposed",
@@ -9006,7 +9019,7 @@
     ]
   },
   {
-    "chunk_index": 1840,
+    "chunk_index": 2785,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 654: Use of Forged Documents",
@@ -9023,7 +9036,7 @@
     ]
   },
   {
-    "chunk_index": 1841,
+    "chunk_index": 2786,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 655: Forgery of Public Documents",
@@ -9040,7 +9053,7 @@
     ]
   },
   {
-    "chunk_index": 1842,
+    "chunk_index": 2787,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 656: Use of Forged Public Documents",
@@ -9057,7 +9070,7 @@
     ]
   },
   {
-    "chunk_index": 1843,
+    "chunk_index": 2788,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 657: Fraudulent Delivery of Documents",
@@ -9074,7 +9087,7 @@
     ]
   },
   {
-    "chunk_index": 1844,
+    "chunk_index": 2789,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 658: Fraudulent Request for Documents",
@@ -9091,7 +9104,7 @@
     ]
   },
   {
-    "chunk_index": 1845,
+    "chunk_index": 2790,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 659: False Declaration",
@@ -9112,7 +9125,7 @@
     ]
   },
   {
-    "chunk_index": 1846,
+    "chunk_index": 2791,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 660: Delivering Forged Documents",
@@ -9129,7 +9142,7 @@
     ]
   },
   {
-    "chunk_index": 1847,
+    "chunk_index": 2792,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 661: Forging Attestation",
@@ -9146,7 +9159,7 @@
     ]
   },
   {
-    "chunk_index": 1848,
+    "chunk_index": 2793,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 662: Use of a Falsified or Forged Certificate",
@@ -9163,7 +9176,7 @@
     ]
   },
   {
-    "chunk_index": 1849,
+    "chunk_index": 2794,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 663: Briberies Taken by an Authorized Person to Issue Forged",
@@ -9180,7 +9193,7 @@
     ]
   },
   {
-    "chunk_index": 1850,
+    "chunk_index": 2795,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 664: Briberies Given to an Authorized Person to Issue Forged Document",
@@ -9197,7 +9210,7 @@
     ]
   },
   {
-    "chunk_index": 1851,
+    "chunk_index": 2796,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 665: Briberies Taken by a Member of a Health Organization to Issue a",
@@ -9218,7 +9231,7 @@
     ]
   },
   {
-    "chunk_index": 1852,
+    "chunk_index": 2797,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 666: Briberies Given to a Member of a Health Organization to Issue a",
@@ -9235,7 +9248,7 @@
     ]
   },
   {
-    "chunk_index": 1853,
+    "chunk_index": 2798,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 667: Enforcement of Misdemeanours of Article 665 and Article 666 for all",
@@ -9260,7 +9273,7 @@
     ]
   },
   {
-    "chunk_index": 1854,
+    "chunk_index": 2799,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 670: Criminal Responsibilities of Legal Entities",
@@ -9273,7 +9286,7 @@
     ]
   },
   {
-    "chunk_index": 1855,
+    "chunk_index": 2800,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 42: (Criminal Responsibilities of Legal Entities) for offences prescribed in Article",
@@ -9302,7 +9315,7 @@
     ]
   },
   {
-    "chunk_index": 1856,
+    "chunk_index": 2801,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 182: (Broadcasting",
@@ -9315,7 +9328,7 @@
     ]
   },
   {
-    "chunk_index": 1857,
+    "chunk_index": 2802,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2",
@@ -9332,7 +9345,7 @@
     ]
   },
   {
-    "chunk_index": 1858,
+    "chunk_index": 2803,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 671: Counterfeiting Cambodian Currency which has Legal Tender Value",
@@ -9349,7 +9362,7 @@
     ]
   },
   {
-    "chunk_index": 1859,
+    "chunk_index": 2804,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 672: Counterfeiting Foreign Currencies which have Legal Tender Value",
@@ -9374,7 +9387,7 @@
     ]
   },
   {
-    "chunk_index": 1860,
+    "chunk_index": 2805,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 673: Circulating Counterfeited Currencies",
@@ -9395,7 +9408,7 @@
     ]
   },
   {
-    "chunk_index": 1861,
+    "chunk_index": 2806,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 674: Holding Counterfeited Currencies",
@@ -9412,7 +9425,7 @@
     ]
   },
   {
-    "chunk_index": 1862,
+    "chunk_index": 2807,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 675: Counterfeiting Currencies which no longer have Legal Tender Values",
@@ -9429,7 +9442,7 @@
     ]
   },
   {
-    "chunk_index": 1863,
+    "chunk_index": 2808,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 676: Unlawful Holding of Equipment for Producing Currencies",
@@ -9446,7 +9459,7 @@
     ]
   },
   {
-    "chunk_index": 1864,
+    "chunk_index": 2809,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 677: Recirculation of Counterfeited Currencies",
@@ -9475,7 +9488,7 @@
     ]
   },
   {
-    "chunk_index": 1865,
+    "chunk_index": 2810,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Title 2",
@@ -9492,7 +9505,7 @@
     ]
   },
   {
-    "chunk_index": 1866,
+    "chunk_index": 2811,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1",
@@ -9509,7 +9522,7 @@
     ]
   },
   {
-    "chunk_index": 1867,
+    "chunk_index": 2812,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 680: Forging Cambodian Bonds",
@@ -9526,7 +9539,7 @@
     ]
   },
   {
-    "chunk_index": 1868,
+    "chunk_index": 2813,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 681: Forging Foreign Bonds",
@@ -9547,7 +9560,7 @@
     ]
   },
   {
-    "chunk_index": 1869,
+    "chunk_index": 2814,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 682: Use of Counterfeited or Falsified Bonds",
@@ -9564,7 +9577,7 @@
     ]
   },
   {
-    "chunk_index": 1870,
+    "chunk_index": 2815,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 683: Counterfeiting Postal Stamp",
@@ -9581,7 +9594,7 @@
     ]
   },
   {
-    "chunk_index": 1871,
+    "chunk_index": 2816,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 684: Use of Counterfeited Postal Stamp",
@@ -9598,7 +9611,7 @@
     ]
   },
   {
-    "chunk_index": 1872,
+    "chunk_index": 2817,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 685: Attempts",
@@ -9619,7 +9632,7 @@
     ]
   },
   {
-    "chunk_index": 1873,
+    "chunk_index": 2818,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2",
@@ -9636,7 +9649,7 @@
     ]
   },
   {
-    "chunk_index": 1874,
+    "chunk_index": 2819,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 687: Counterfeiting Seal of the Kingdom of Cambodia",
@@ -9653,7 +9666,7 @@
     ]
   },
   {
-    "chunk_index": 1875,
+    "chunk_index": 2820,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 688: Use of Counterfeited Seal",
@@ -9670,7 +9683,7 @@
     ]
   },
   {
-    "chunk_index": 1876,
+    "chunk_index": 2821,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 689: Counterfeiting Official Letter-Head Papers",
@@ -9687,7 +9700,7 @@
     ]
   },
   {
-    "chunk_index": 1877,
+    "chunk_index": 2822,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 690: Use of Official Letter-Head Papers",
@@ -9704,7 +9717,7 @@
     ]
   },
   {
-    "chunk_index": 1878,
+    "chunk_index": 2823,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 691: Counterfeiting Printed Papers to make them Identical to the Official",
@@ -9721,7 +9734,7 @@
     ]
   },
   {
-    "chunk_index": 1879,
+    "chunk_index": 2824,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 692: Attempts",
@@ -9746,7 +9759,7 @@
     ]
   },
   {
-    "chunk_index": 1880,
+    "chunk_index": 2825,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Book 6",
@@ -9771,7 +9784,7 @@
     ]
   },
   {
-    "chunk_index": 1881,
+    "chunk_index": 2826,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 1",
@@ -9788,7 +9801,7 @@
     ]
   },
   {
-    "chunk_index": 1882,
+    "chunk_index": 2827,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 694: Letting Animals Ramble Around",
@@ -9805,7 +9818,7 @@
     ]
   },
   {
-    "chunk_index": 1883,
+    "chunk_index": 2828,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 695: Instigating Animals to Cause Danger",
@@ -9822,7 +9835,7 @@
     ]
   },
   {
-    "chunk_index": 1884,
+    "chunk_index": 2829,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 696: Temporary Custodian of Animals",
@@ -9843,7 +9856,7 @@
     ]
   },
   {
-    "chunk_index": 1885,
+    "chunk_index": 2830,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Chapter 2",
@@ -9860,7 +9873,7 @@
     ]
   },
   {
-    "chunk_index": 1886,
+    "chunk_index": 2831,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 1",
@@ -9877,7 +9890,7 @@
     ]
   },
   {
-    "chunk_index": 1887,
+    "chunk_index": 2832,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 697: Illegal Disposal of Rubbish in Public Places",
@@ -9894,7 +9907,7 @@
     ]
   },
   {
-    "chunk_index": 1888,
+    "chunk_index": 2833,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 698: Illegal Disposal of Vehicle Wreckage and Objects in Public Places",
@@ -9911,7 +9924,7 @@
     ]
   },
   {
-    "chunk_index": 1889,
+    "chunk_index": 2834,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 699: Illegal Disposal of Rubbish at a Private Place",
@@ -9928,7 +9941,7 @@
     ]
   },
   {
-    "chunk_index": 1890,
+    "chunk_index": 2835,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 700: Illegal Disposal of Vehicle Wreckage and Objects in a Private Place",
@@ -9945,7 +9958,7 @@
     ]
   },
   {
-    "chunk_index": 1891,
+    "chunk_index": 2836,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 701: Illegal Disposal of a Wreckage or an Object on Public Roads",
@@ -9962,7 +9975,7 @@
     ]
   },
   {
-    "chunk_index": 1892,
+    "chunk_index": 2837,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 702: Transportation order is the Burden of the Convicted Person",
@@ -9987,7 +10000,7 @@
     ]
   },
   {
-    "chunk_index": 1893,
+    "chunk_index": 2838,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Section 2",
@@ -10004,7 +10017,7 @@
     ]
   },
   {
-    "chunk_index": 1894,
+    "chunk_index": 2839,
     "law_name": "Criminal Code",
     "law_code": "CRIM",
     "section_title": "Article 703: Creating Sound or Noise",
