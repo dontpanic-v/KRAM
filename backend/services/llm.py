@@ -150,6 +150,21 @@ def generate_with_tools(messages, tools):
         "usage": usage,
     }
 
+def _detect_repetition(buf, min_pattern=8, threshold=4):
+    """Check if the tail of buf contains a short pattern repeated many times."""
+    n = len(buf)
+    for plen in range(min_pattern, n // threshold + 1):
+        pattern = buf[-plen:]
+        count = 0
+        pos = n - plen
+        while pos >= 0 and buf[pos:pos + plen] == pattern:
+            count += 1
+            pos -= plen
+        if count >= threshold:
+            return True
+    return False
+
+
 def generate_with_tools_stream(messages, tools):
     """Streaming generate_with_tools. Yields (type, payload) tuples."""
     system_msg = next(
@@ -196,6 +211,10 @@ def generate_with_tools_stream(messages, tools):
     tool_json_parts = []
     stop_reason = None
     usage = {}
+    _rep_buf = ""
+    _REP_WINDOW = 300
+    _REP_MIN_PATTERN = 8
+    _REP_THRESHOLD = 4
 
     try:
         for event in response["body"]:
@@ -223,6 +242,12 @@ def generate_with_tools_stream(messages, tools):
                     content_blocks[idx]["text"] = (
                         content_blocks[idx].get("text", "") + text
                     )
+                    _rep_buf = (_rep_buf + text)[-_REP_WINDOW:]
+                    if len(_rep_buf) >= _REP_MIN_PATTERN * _REP_THRESHOLD:
+                        if _detect_repetition(_rep_buf, _REP_MIN_PATTERN, _REP_THRESHOLD):
+                            print("[bedrock] repetition loop detected, truncating")
+                            stop_reason = "repetition"
+                            break
                     yield ("text", text)
                 elif delta["type"] == "input_json_delta":
                     tool_json_parts.append(delta["partial_json"])

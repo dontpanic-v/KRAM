@@ -180,6 +180,10 @@ def run_stream(message, history=None):
             yield {"type": "content", "text": "\n\n*(Response was truncated due to length. Please ask a more specific question for the remaining details.)*"}
             break
 
+        if result_info["stop_reason"] == "repetition":
+            yield {"type": "content", "text": "\n\n*(Response was cut short because the model entered a repetition loop. Please try rephrasing your question.)*"}
+            break
+
         if result_info["stop_reason"] == "end_turn":
             break
 
