@@ -260,18 +260,20 @@ Kram aims to make Cambodian law accessible to every citizen. The current focus i
 
 ## Current Corpus
 
-| Law | Code |
-|-----|------|
-| Civil Code of Cambodia | CC |
-| Code of Civil Procedure | CCP |
-| Code of Criminal Procedure | CCRP |
-| Constitution of the Kingdom of Cambodia | CONST |
-| Criminal Code | CRIM |
-| Labour Law | LAB |
-| Land Law | LAND |
-| Law on Investment | INV |
-| Law on Marriage and Family | MAR |
-| Law on Taxation | TAX |
+10 laws, ~3,000 sections, ~1,037 pages of legal text.
+
+| Law | Code | Articles | Chapters | Pages |
+|-----|------|----------|----------|-------|
+| Civil Code of Cambodia | CC | 165 sections | 7 | 294 |
+| Code of Civil Procedure | CCP | 76 sections | 6 | 151 |
+| Code of Criminal Procedure | CCRP | 946 | 154 | 169 |
+| Constitution of the Kingdom of Cambodia | CONST | 73 | 9 | 29 |
+| Criminal Code | CRIM | 264 | 145 | 156 |
+| Labour Law | LAB | 399 | 18 | 105 |
+| Land Law | LAND | 270 | 89 | 57 |
+| Law on Investment | INV | 42 | 12 | 12 |
+| Law on Marriage and Family | MAR | 120 | 5 | 27 |
+| Law on Taxation | TAX | 151 | 9 | 37 |
 
 ## License
 
