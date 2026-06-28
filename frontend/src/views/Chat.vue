@@ -635,7 +635,7 @@ const suggestions = [
 
 <template>
   <div
-    class="font-sans antialiased h-screen overflow-hidden bg-[var(--color-bg)] text-[var(--color-ink)] flex"
+    class="font-sans antialiased h-dvh overflow-hidden bg-[var(--color-bg)] text-[var(--color-ink)] flex"
   >
     <Sidebar
       :conversations="conversations"

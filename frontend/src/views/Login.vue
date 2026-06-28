@@ -45,9 +45,9 @@ async function login() {
 
 <template>
   <div
-    class="font-sans antialiased h-screen overflow-hidden bg-[var(--color-bg)] text-[var(--color-ink)]"
+    class="font-sans antialiased h-dvh overflow-hidden bg-[var(--color-bg)] text-[var(--color-ink)]"
   >
-    <div class="h-screen flex flex-col">
+    <div class="h-dvh flex flex-col">
       <div class="shrink-0 px-7 pt-6">
         <div class="flex items-center gap-2.5">
           <span class="poly-logo shrink-0"></span>
