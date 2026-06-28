@@ -1,6 +1,7 @@
 import boto3
 import json
 import os
+import time
 
 from botocore.exceptions import ClientError
 from botocore.config import Config
@@ -92,17 +93,26 @@ def generate_with_tools(messages, tools):
         "tools": cached_tools,
     }
 
-    try:
-        resp = client.invoke_model(modelId=MODEL_ID, body=json.dumps(body))
-        payload = json.loads(resp["body"].read())
-    except ClientError as e:
-        code = e.response["Error"]["Code"]
-        if code == "AccessDeniedException":
+    for attempt in range(4):
+        try:
+            resp = client.invoke_model(modelId=MODEL_ID, body=json.dumps(body))
+            payload = json.loads(resp["body"].read())
+            break
+        except ClientError as e:
+            code = e.response["Error"]["Code"]
+            if code == "AccessDeniedException":
+                return {"stop_reason": "error",
+                        "error": "Bedrock access denied. Check IAM or model access."}
+            if code == "ThrottlingException" and attempt < 3:
+                time.sleep(2 ** attempt)
+                continue
             return {"stop_reason": "error",
-                    "error": "Bedrock access denied. Check IAM or model access."}
-        return {"stop_reason": "error", "error": f"Bedrock error: {e}"}
-    except Exception as e:
-        return {"stop_reason": "error", "error": f"Unexpected: {e}"}
+                    "error": "I'm receiving too many requests right now. Please try again in a moment."}
+        except Exception as e:
+            return {"stop_reason": "error", "error": f"Unexpected: {e}"}
+    else:
+        return {"stop_reason": "error",
+                "error": "I'm receiving too many requests right now. Please try again in a moment."}
 
     stop_reason = payload.get("stop_reason")
     content_blocks = payload.get("content", [])
@@ -158,19 +168,28 @@ def generate_with_tools_stream(messages, tools):
         "tools": cached_tools,
     }
 
-    try:
-        response = client.invoke_model_with_response_stream(
-            modelId=MODEL_ID, body=json.dumps(body),
-        )
-    except ClientError as e:
-        code = e.response["Error"]["Code"]
-        if code == "AccessDeniedException":
-            yield ("error", "Bedrock access denied. Check IAM or model access.")
-        else:
-            yield ("error", f"Bedrock error: {e}")
-        return
-    except Exception as e:
-        yield ("error", f"Unexpected: {e}")
+    response = None
+    for attempt in range(4):
+        try:
+            response = client.invoke_model_with_response_stream(
+                modelId=MODEL_ID, body=json.dumps(body),
+            )
+            break
+        except ClientError as e:
+            code = e.response["Error"]["Code"]
+            if code == "AccessDeniedException":
+                yield ("error", "Bedrock access denied. Check IAM or model access.")
+                return
+            if code == "ThrottlingException" and attempt < 3:
+                time.sleep(2 ** attempt)
+                continue
+            yield ("error", "I'm receiving too many requests right now. Please try again in a moment.")
+            return
+        except Exception as e:
+            yield ("error", f"Unexpected: {e}")
+            return
+    if response is None:
+        yield ("error", "I'm receiving too many requests right now. Please try again in a moment.")
         return
 
     content_blocks = []

@@ -1,5 +1,5 @@
 <script setup>
-import { ref, nextTick, watch, onMounted, onUnmounted } from "vue";
+import { ref, computed, nextTick, watch, onMounted, onUnmounted } from "vue";
 import { useRouter, useRoute } from "vue-router";
 import { marked } from "marked";
 import DOMPurify from "dompurify";
@@ -13,7 +13,13 @@ const baseUrl = import.meta.env.VITE_API_URL;
 
 const conversations = ref([]);
 const currentConversationId = ref(null);
-const sidebarOpen = ref(true);
+const isMobile = ref(window.innerWidth < 768);
+const sidebarOpen = ref(!isMobile.value);
+const isAdmin = computed(() => auth.user?.role === "admin");
+
+function onResize() { isMobile.value = window.innerWidth < 768; }
+onMounted(() => window.addEventListener("resize", onResize));
+onUnmounted(() => window.removeEventListener("resize", onResize));
 const usage = ref(null);
 
 async function fetchConversations() {
@@ -71,6 +77,7 @@ async function selectConversation(id) {
   if (id === currentConversationId.value) return;
   if (await loadConversation(id)) {
     router.replace({ name: "chat", params: { id } });
+    if (isMobile.value) sidebarOpen.value = false;
   }
 }
 
@@ -643,13 +650,26 @@ const suggestions = [
       @delete="deleteConversation"
       @logout="handleLogout"
     />
+    <div
+      v-if="sidebarOpen && isMobile"
+      class="fixed inset-0 z-30 bg-black/30"
+      @click="sidebarOpen = false"
+    ></div>
 
     <div class="flex-1 min-w-0 flex flex-col">
       <!-- Nav bar — always visible -->
       <nav
-        class="shrink-0 h-12 flex items-center justify-between px-6 border-b border-[var(--color-border)]"
+        class="shrink-0 h-12 flex items-center justify-between px-3 sm:px-6 border-b border-[var(--color-border)]"
       >
         <div class="flex items-center gap-2 text-brand">
+          <button
+            @click="sidebarOpen = !sidebarOpen"
+            class="md:hidden w-8 h-8 flex items-center justify-center rounded-lg bg-transparent border-0 cursor-pointer text-[var(--color-ink-muted)]"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
           <span class="poly-mini-static shrink-0"></span>
           <span
             class="text-[0.8125rem] font-bold tracking-[0.12em] uppercase text-[var(--color-ink)]"
@@ -658,8 +678,8 @@ const suggestions = [
           </span>
         </div>
         <span
-          v-if="sessionCost > 0"
-          class="text-[0.6875rem] text-[var(--color-ink-faint)] tabular-nums"
+          v-if="isAdmin && sessionCost > 0"
+          class="text-[0.6875rem] text-[var(--color-ink-faint)] tabular-nums hidden sm:inline"
         >
           Session: ${{ sessionCost.toFixed(4) }}
           <span v-if="sessionSaved > 0" class="text-emerald-400">(-${{ sessionSaved.toFixed(4) }})</span>
@@ -673,7 +693,7 @@ const suggestions = [
           class="flex-1 flex flex-col bg-[var(--color-bg)]"
         >
           <div
-            class="flex-1 flex flex-col items-center justify-center px-6 pb-20 w-full max-w-[40rem] mx-auto"
+            class="flex-1 flex flex-col items-center justify-center px-4 sm:px-6 pb-10 sm:pb-20 w-full max-w-[40rem] mx-auto"
           >
           <h1
             class="flex items-center gap-2.5 font-normal tracking-[-0.015em] leading-[1.2] text-[clamp(1.75rem,3vw,2.4rem)] text-[var(--color-ink)] mb-6"
@@ -707,14 +727,14 @@ const suggestions = [
               class="flex items-center justify-between mt-2.5 pt-2 border-t border-[var(--color-border)]"
             >
               <span
-                class="text-[0.6875rem] tracking-[0.02em] select-none text-[var(--color-ink-faint)]"
+                class="text-[0.6875rem] tracking-[0.02em] select-none text-[var(--color-ink-faint)] hidden sm:inline"
               >
                 Kram · Cambodian Legal Intelligence
               </span>
               <button
                 @click="sendMessage"
                 :disabled="isLoading"
-                class="w-[1.875rem] h-[1.875rem] rounded-full flex items-center justify-center shrink-0 bg-brand text-white border-0 cursor-pointer transition-colors duration-[120ms] hover:bg-brand-dim disabled:opacity-35 disabled:cursor-not-allowed"
+                class="w-[1.875rem] h-[1.875rem] rounded-full flex items-center justify-center shrink-0 ml-auto bg-brand text-white border-0 cursor-pointer transition-colors duration-[120ms] hover:bg-brand-dim disabled:opacity-35 disabled:cursor-not-allowed"
               >
                 <svg
                   width="14"
@@ -732,12 +752,12 @@ const suggestions = [
             </div>
           </div>
 
-          <div class="flex gap-2 flex-wrap justify-center mt-4">
+          <div class="flex gap-2 flex-wrap justify-center mt-4 max-sm:flex-col max-sm:items-stretch">
             <button
               v-for="s in suggestions"
               :key="s.label"
               @click="userInput = s.label"
-              class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-[var(--color-border)] bg-transparent font-sans text-[0.8125rem] cursor-pointer text-[var(--color-ink-muted)] transition-colors duration-[120ms] hover:border-brand hover:text-[var(--color-ink)]"
+              class="flex items-center gap-1.5 px-3 sm:px-3.5 py-1.5 rounded-full border border-[var(--color-border)] bg-transparent font-sans text-[0.75rem] sm:text-[0.8125rem] cursor-pointer text-[var(--color-ink-muted)] transition-colors duration-[120ms] hover:border-brand hover:text-[var(--color-ink)] text-left"
             >
               <svg
                 width="13"
@@ -758,7 +778,7 @@ const suggestions = [
       </div>
 
       <div v-else key="chat" class="flex-1 min-h-0 flex flex-col bg-[var(--color-bg)]">
-        <div class="flex-1 overflow-y-auto px-6 py-8" ref="mc">
+        <div class="flex-1 overflow-y-auto px-3 sm:px-6 py-4 sm:py-8" ref="mc">
           <TransitionGroup
             name="msg"
             tag="div"
@@ -778,7 +798,7 @@ const suggestions = [
               "
             >
               <template v-if="msg.role === 'user'">
-                <div class="flex flex-col items-end gap-1.5 max-w-[68%]">
+                <div class="flex flex-col items-end gap-1.5 max-w-[85%] sm:max-w-[68%]">
                   <!-- Pasted text folds into chips; click one to unfold it -->
                   <div
                     v-if="msg.attachments && msg.attachments.length"
@@ -969,8 +989,8 @@ const suggestions = [
                   </details>
 
                   <div
-                    v-if="msg.usage"
-                    class="mt-2 flex items-center gap-3 text-[0.6875rem] text-[var(--color-ink-faint)] tabular-nums"
+                    v-if="isAdmin && msg.usage"
+                    class="mt-2 flex items-center gap-3 flex-wrap text-[0.6875rem] text-[var(--color-ink-faint)] tabular-nums"
                   >
                     <span>{{ msg.usage.input_tokens.toLocaleString() }} in</span>
                     <span>{{ msg.usage.output_tokens.toLocaleString() }} out</span>
@@ -999,7 +1019,7 @@ const suggestions = [
           </TransitionGroup>
         </div>
 
-        <div class="shrink-0 px-6 py-3.5 pb-5 bg-[var(--color-bg)]">
+        <div class="shrink-0 px-3 sm:px-6 py-2.5 sm:py-3.5 pb-3 sm:pb-5 bg-[var(--color-bg)]">
           <div
             class="w-full max-w-[44rem] mx-auto bg-[var(--color-surface)] border border-[var(--color-border)] rounded-2xl px-3.5 py-3 pb-2 transition-colors duration-150 focus-within:border-brand"
           >
@@ -1024,14 +1044,14 @@ const suggestions = [
               class="flex items-center justify-between mt-2 pt-2 border-t border-[var(--color-border)]"
             >
               <span
-                class="text-[0.6875rem] tracking-[0.02em] select-none text-[var(--color-ink-faint)]"
+                class="text-[0.6875rem] tracking-[0.02em] select-none text-[var(--color-ink-faint)] hidden sm:inline"
               >
                 Kram · Cambodian Legal Intelligence
               </span>
               <button
                 @click="sendMessage"
                 :disabled="isLoading"
-                class="w-[1.875rem] h-[1.875rem] rounded-full flex items-center justify-center shrink-0 bg-brand text-white border-0 cursor-pointer transition-colors duration-[120ms] hover:bg-brand-dim disabled:opacity-35 disabled:cursor-not-allowed"
+                class="w-[1.875rem] h-[1.875rem] rounded-full flex items-center justify-center shrink-0 ml-auto bg-brand text-white border-0 cursor-pointer transition-colors duration-[120ms] hover:bg-brand-dim disabled:opacity-35 disabled:cursor-not-allowed"
               >
                 <svg
                   width="14"

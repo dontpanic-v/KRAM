@@ -143,6 +143,8 @@ def run_stream(message, history=None):
                 pass
             elif event_type == "error":
                 yield {"type": "error", "message": payload}
+                yield {"type": "sources", "sources": _dedup_sources(all_sources)}
+                yield {"type": "done"}
                 return
             elif event_type == "result":
                 result_info = payload

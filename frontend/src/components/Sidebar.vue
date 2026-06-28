@@ -60,8 +60,8 @@ const grouped = computed(() => {
 
 <template>
   <aside
-    class="shrink-0 flex flex-col border-r border-[var(--color-border)] bg-[var(--color-bg)] transition-[width] duration-200 overflow-hidden"
-    :class="open ? 'w-64' : 'w-12'"
+    class="shrink-0 flex flex-col border-r border-[var(--color-border)] bg-[var(--color-bg)] transition-[width] duration-200 overflow-hidden max-md:fixed max-md:inset-y-0 max-md:left-0 max-md:z-40 max-md:shadow-xl"
+    :class="open ? 'w-64' : 'w-0 md:w-12'"
   >
     <!-- Header -->
     <div
