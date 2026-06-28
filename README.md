@@ -71,10 +71,11 @@ The retrieval follows an **agent-driven hierarchical** pattern -- the same way a
 | `law_search` | Full-text keyword search across all law content with synonym expansion and relevance ranking |
 | `law_index` | Lists available sections in a law document -- the table of contents |
 | `law_read` | Fetches the full text of selected law sections |
+| `legal_analysis` | Structured legal reasoning -- decomposes a provision into elements, tests each against the user's facts, checks exceptions and conflicts, and reaches a conclusion before the model writes its answer |
 
 **Search pipeline:** `law_search` uses PostgreSQL tsvector with a GIN index for stemmed full-text search. A built-in synonym dictionary (~50 entries) translates citizen language into legal terms (e.g. "fired" -> termination, dismissal; "landlord" -> lessor). Multi-word queries use OR semantics with `ts_rank_cd` relevance ranking so partial matches surface with best results first.
 
-**Reasoning framework:** The system prompt guides the model through 5 stages: extract facts, map to legal domains, generate search terms, search with law filters, and cross-check secondary legal angles. This ensures complex multi-law scenarios (e.g. domestic violence + divorce + custody) are covered comprehensively.
+**Reasoning framework:** The system prompt guides the model through 7 stages: extract facts, map to legal domains, generate search terms, search with law filters, cross-check secondary legal angles, analyze provisions using the subsumption method, and write the answer. The analysis stage (Stage 6) uses the `legal_analysis` tool to force structured reasoning -- the model must break each provision into its conditions/elements, verify each element against the user's facts (met/not met/unclear), check for exceptions and legal hierarchy conflicts, and reach an explicit conclusion before writing the response. This follows the civil law subsumption method used by courts in Cambodia's French-influenced legal system.
 
 The frontend streams responses via SSE (`/api/chat/stream`), showing a live research timeline while the agent works and rendering the final markdown answer with collapsible source citations and per-message token cost breakdown. Pastes longer than 1000 characters fold into removable chips instead of flooding the composer; the full text still reaches the model.
 

@@ -29,6 +29,16 @@ def _summarize_tool_result(tool_name, tool_input, tool_result):
             "mode": tool_input.get("mode", "sections"),
         }
 
+    if tool_name == "legal_analysis":
+        elements = tool_input.get("elements", [])
+        met = sum(1 for e in elements if e.get("status") == "met")
+        total = len(elements)
+        return {
+            "conclusion": tool_input.get("conclusion", ""),
+            "elements": f"{met}/{total} met",
+            "provision": tool_input.get("provision", "")[:80],
+        }
+
     return {}
 
 

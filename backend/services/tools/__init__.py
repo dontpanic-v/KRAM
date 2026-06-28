@@ -11,6 +11,8 @@ from services.tools.search import SEARCH_SCHEMA as LAW_SEARCH_SCHEMA
 from services.tools.search import law_index, law_read, law_search
 from services.tools.inventory import SCHEMA as LIST_LAWS_SCHEMA
 from services.tools.inventory import list_laws
+from services.tools.analysis import SCHEMA as LEGAL_ANALYSIS_SCHEMA
+from services.tools.analysis import legal_analysis
 
 TOOLS = {
         "law_index": {
@@ -28,6 +30,10 @@ TOOLS = {
         "list_laws": {
             "schema": LIST_LAWS_SCHEMA,
             "function": list_laws,
+            },
+        "legal_analysis": {
+            "schema": LEGAL_ANALYSIS_SCHEMA,
+            "function": legal_analysis,
             },
         }
 
