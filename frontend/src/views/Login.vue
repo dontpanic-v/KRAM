@@ -60,7 +60,7 @@ async function login() {
       </div>
 
       <div
-        class="flex-1 flex flex-col items-center justify-center px-6 pb-24"
+        class="flex-1 flex flex-col items-center justify-center px-5 sm:px-6 pb-16 sm:pb-24"
       >
         <div class="w-full max-w-[22rem]">
           <h1
@@ -79,7 +79,7 @@ async function login() {
               placeholder="Username"
               autocomplete="username"
               :disabled="loading"
-              class="w-full h-11 px-3.5 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] text-[0.9375rem] text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] outline-none transition-colors duration-150 focus:border-brand disabled:opacity-50"
+              class="w-full h-12 px-3.5 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] text-base text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] outline-none transition-colors duration-150 focus:border-brand disabled:opacity-50"
             />
             <input
               v-model="password"
@@ -88,7 +88,7 @@ async function login() {
               autocomplete="current-password"
               :disabled="loading"
               @keydown.enter.prevent="login"
-              class="w-full h-11 px-3.5 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] text-[0.9375rem] text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] outline-none transition-colors duration-150 focus:border-brand disabled:opacity-50"
+              class="w-full h-12 px-3.5 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] text-base text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] outline-none transition-colors duration-150 focus:border-brand disabled:opacity-50"
             />
 
             <p
@@ -101,7 +101,7 @@ async function login() {
             <button
               type="submit"
               :disabled="loading || !username.trim() || !password"
-              class="w-full h-11 rounded-lg bg-brand text-white font-medium text-[0.9375rem] border-0 cursor-pointer transition-colors duration-150 hover:bg-brand-dim disabled:opacity-40 disabled:cursor-not-allowed"
+              class="w-full h-12 rounded-lg bg-brand text-white font-medium text-base border-0 cursor-pointer transition-colors duration-150 hover:bg-brand-dim disabled:opacity-40 disabled:cursor-not-allowed"
             >
               {{ loading ? "Signing in..." : "Sign in" }}
             </button>

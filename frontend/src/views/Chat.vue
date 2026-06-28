@@ -1,5 +1,5 @@
 <script setup>
-import { ref, computed, nextTick, watch, onMounted, onUnmounted } from "vue";
+import { ref, nextTick, watch, onMounted, onUnmounted } from "vue";
 import { useRouter, useRoute } from "vue-router";
 import { marked } from "marked";
 import DOMPurify from "dompurify";
@@ -15,7 +15,6 @@ const conversations = ref([]);
 const currentConversationId = ref(null);
 const isMobile = ref(window.innerWidth < 768);
 const sidebarOpen = ref(!isMobile.value);
-const isAdmin = computed(() => auth.user?.role === "admin");
 
 function onResize() { isMobile.value = window.innerWidth < 768; }
 onMounted(() => window.addEventListener("resize", onResize));
@@ -678,11 +677,11 @@ const suggestions = [
           </span>
         </div>
         <span
-          v-if="isAdmin && sessionCost > 0"
-          class="text-[0.6875rem] text-[var(--color-ink-faint)] tabular-nums hidden sm:inline"
+          v-if="sessionCost > 0"
+          class="text-[0.75rem] sm:text-[0.6875rem] text-[var(--color-ink-faint)] tabular-nums"
         >
-          Session: ${{ sessionCost.toFixed(4) }}
-          <span v-if="sessionSaved > 0" class="text-emerald-400">(-${{ sessionSaved.toFixed(4) }})</span>
+          ${{ sessionCost.toFixed(4) }}
+          <span v-if="sessionSaved > 0" class="text-emerald-400 hidden sm:inline">(-${{ sessionSaved.toFixed(4) }})</span>
         </span>
       </nav>
 
@@ -721,7 +720,7 @@ const suggestions = [
               :disabled="isLoading"
               placeholder="How can I help you today?"
               rows="3"
-              class="block w-full bg-transparent resize-none outline-none border-0 font-sans text-[0.9375rem] leading-[1.65] text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] max-h-[15rem] overflow-y-hidden"
+              class="block w-full bg-transparent resize-none outline-none border-0 font-sans text-base leading-[1.65] text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] max-h-[15rem] overflow-y-hidden"
             ></textarea>
             <div
               class="flex items-center justify-between mt-2.5 pt-2 border-t border-[var(--color-border)]"
@@ -830,7 +829,7 @@ const suggestions = [
                   </template>
                   <div
                     v-if="msg.content"
-                    class="bg-brand text-white px-4 py-2.5 rounded-[1.125rem] rounded-br-[0.25rem] text-[0.9375rem] leading-[1.65]"
+                    class="bg-brand text-white px-4 py-2.5 rounded-[1.125rem] rounded-br-[0.25rem] text-[0.9375rem] sm:text-[0.9375rem] leading-[1.65]"
                   >
                     {{ msg.content }}
                   </div>
@@ -838,7 +837,7 @@ const suggestions = [
               </template>
 
               <template v-else>
-                <div class="max-w-[84%]">
+                <div class="max-w-full sm:max-w-[84%]">
                   <!-- Research activity — closed by default; the header
                        narrates live progress, click to see the step timeline -->
                   <div
@@ -933,7 +932,7 @@ const suggestions = [
                   <Transition name="fold">
                   <div
                     v-if="msg.content"
-                    class="msg-content m-0 text-[0.9375rem] leading-[1.75] text-[var(--color-ink)] [&_p]:mb-4 [&_p:last-child]:mb-0 [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:mb-4 [&_ol]:list-decimal [&_ol]:pl-5 [&_ol]:mb-4 [&_li]:mb-1 [&_strong]:font-semibold [&_h1]:text-xl [&_h1]:font-bold [&_h1]:mt-6 [&_h1]:mb-2 [&_h2]:text-lg [&_h2]:font-bold [&_h2]:mt-4 [&_h2]:mb-2 [&_h3]:text-base [&_h3]:font-bold [&_h3]:mt-3 [&_h3]:mb-1.5 [&_blockquote]:border-l-[3px] [&_blockquote]:border-brand/30 [&_blockquote]:pl-4 [&_blockquote]:text-[var(--color-ink-muted)] [&_blockquote]:my-4 [&_hr]:border-[var(--color-border-soft)] [&_hr]:my-4 [&_code]:bg-black/10 [&_code]:px-1 [&_code]:rounded [&_code]:font-mono [&_code]:text-[0.85em] [&_pre]:rounded-lg [&_pre]:p-4 [&_pre]:my-4 [&_pre]:overflow-x-auto [&_pre_code]:bg-transparent [&_pre_code]:p-0 [&_table]:w-full [&_table]:border-collapse [&_table]:my-4 [&_table]:text-[0.8125rem] [&_th]:bg-[var(--color-bg)] [&_th]:text-left [&_th]:font-semibold [&_th]:px-3 [&_th]:py-2 [&_th]:border [&_th]:border-[var(--color-border-soft)] [&_td]:px-3 [&_td]:py-2 [&_td]:border [&_td]:border-[var(--color-border-soft)]"
+                    class="msg-content m-0 text-base sm:text-[0.9375rem] leading-[1.75] text-[var(--color-ink)] [&_p]:mb-4 [&_p:last-child]:mb-0 [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:mb-4 [&_ol]:list-decimal [&_ol]:pl-5 [&_ol]:mb-4 [&_li]:mb-1 [&_strong]:font-semibold [&_h1]:text-xl [&_h1]:font-bold [&_h1]:mt-6 [&_h1]:mb-2 [&_h2]:text-lg [&_h2]:font-bold [&_h2]:mt-4 [&_h2]:mb-2 [&_h3]:text-base [&_h3]:font-bold [&_h3]:mt-3 [&_h3]:mb-1.5 [&_blockquote]:border-l-[3px] [&_blockquote]:border-brand/30 [&_blockquote]:pl-4 [&_blockquote]:text-[var(--color-ink-muted)] [&_blockquote]:my-4 [&_hr]:border-[var(--color-border-soft)] [&_hr]:my-4 [&_code]:bg-black/10 [&_code]:px-1 [&_code]:rounded [&_code]:font-mono [&_code]:text-[0.85em] [&_pre]:rounded-lg [&_pre]:p-3 sm:[&_pre]:p-4 [&_pre]:my-4 [&_pre]:overflow-x-auto [&_pre_code]:bg-transparent [&_pre_code]:p-0 [&_table]:w-full [&_table]:border-collapse [&_table]:my-4 [&_table]:text-[0.8125rem] [&_th]:bg-[var(--color-bg)] [&_th]:text-left [&_th]:font-semibold [&_th]:px-2 sm:[&_th]:px-3 [&_th]:py-2 [&_th]:border [&_th]:border-[var(--color-border-soft)] [&_td]:px-2 sm:[&_td]:px-3 [&_td]:py-2 [&_td]:border [&_td]:border-[var(--color-border-soft)]"
                     v-html="renderMarkdown(msg.content)"
                   ></div>
                   </Transition>
@@ -989,13 +988,13 @@ const suggestions = [
                   </details>
 
                   <div
-                    v-if="isAdmin && msg.usage"
-                    class="mt-2 flex items-center gap-3 flex-wrap text-[0.6875rem] text-[var(--color-ink-faint)] tabular-nums"
+                    v-if="msg.usage"
+                    class="mt-2 flex items-center gap-2 sm:gap-3 flex-wrap text-[0.6875rem] text-[var(--color-ink-faint)] tabular-nums"
                   >
                     <span>{{ msg.usage.input_tokens.toLocaleString() }} in</span>
                     <span>{{ msg.usage.output_tokens.toLocaleString() }} out</span>
-                    <span v-if="msg.usage.cache_read" class="text-emerald-400">{{ msg.usage.cache_read.toLocaleString() }} cached</span>
-                    <span v-if="msg.usage.cache_write" class="text-amber-400">{{ msg.usage.cache_write.toLocaleString() }} written</span>
+                    <span v-if="msg.usage.cache_read" class="text-emerald-400 hidden sm:inline">{{ msg.usage.cache_read.toLocaleString() }} cached</span>
+                    <span v-if="msg.usage.cache_write" class="text-amber-400 hidden sm:inline">{{ msg.usage.cache_write.toLocaleString() }} written</span>
                     <span>${{ ((msg.usage.input_tokens * 1.00 + (msg.usage.cache_write || 0) * 2.00 + (msg.usage.cache_read || 0) * 0.10 + msg.usage.output_tokens * 5.00) / 1_000_000).toFixed(4) }}</span>
                   </div>
 
@@ -1038,7 +1037,7 @@ const suggestions = [
               @keydown.enter.exact.prevent="sendMessage"
               placeholder="How can I help you today?"
               rows="1"
-              class="block w-full bg-transparent resize-none outline-none border-0 font-sans text-[0.9375rem] leading-[1.65] text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] max-h-[15rem] overflow-y-hidden"
+              class="block w-full bg-transparent resize-none outline-none border-0 font-sans text-base leading-[1.65] text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] max-h-[15rem] overflow-y-hidden"
             ></textarea>
             <div
               class="flex items-center justify-between mt-2 pt-2 border-t border-[var(--color-border)]"
