@@ -4,7 +4,7 @@
 @variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --font-sans:        'Inter', system-ui, -apple-system, sans-serif;
+  --font-sans:        'Inter', 'Noto Sans Khmer', system-ui, -apple-system, sans-serif;
 
   /* Deep blue-gold — authoritative legal palette.
      Every color in the app derives from this block; recolor here only. */

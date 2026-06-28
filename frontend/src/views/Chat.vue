@@ -102,7 +102,28 @@ async function deleteConversation(id) {
   }
 }
 
-const renderMarkdown = (src) => DOMPurify.sanitize(marked(src));
+marked.setOptions({ breaks: true });
+
+const KHMER_DIGITS = "០១២៣៤៥៦៧៨៩";
+const khmerToArabic = (s) =>
+  s.replace(/[០-៩]/g, (c) => KHMER_DIGITS.indexOf(c));
+
+const KHMER_LETTERS = "កខគឃងចឆជឈញដឋឌឍណតថទធនបផពភមយរលវសហឡអ";
+const khmerLetterToLatin = (c) => {
+  const i = KHMER_LETTERS.indexOf(c);
+  return i >= 0 && i < 26 ? String.fromCharCode(97 + i) : c;
+};
+
+function preprocessKhmer(src) {
+  return src
+    .replace(/^([០-៩]+)\.\s/gm, (_, d) => khmerToArabic(d) + ". ")
+    .replace(/^([កខគឃងចឆជឈញដឋឌឍណតថទធនបផពភមយរលវសហឡអ])\.\s/gm,
+      (_, c) => khmerLetterToLatin(c) + ". ")
+    .replace(/^(#{1,6})\s*([០-៩]+)\.\s/gm,
+      (_, hashes, d) => hashes + " " + khmerToArabic(d) + ". ");
+}
+
+const renderMarkdown = (src) => DOMPurify.sanitize(marked(preprocessKhmer(src)));
 
 const messages = ref([]);
 const userInput = ref("");
@@ -1311,6 +1332,29 @@ const suggestions = [
 .fold-leave-to {
   opacity: 0;
   transform: translateY(-10px);
+}
+
+/* Mixed Khmer/English — generous line-height for tall Khmer glyphs, soft wrap */
+.msg-content {
+  overflow-wrap: break-word;
+  word-break: normal;
+  line-break: loose;
+}
+.msg-content :deep(p),
+.msg-content :deep(li),
+.msg-content :deep(blockquote) {
+  line-height: 1.9;
+}
+.msg-content :deep(h1),
+.msg-content :deep(h2),
+.msg-content :deep(h3) {
+  line-height: 1.5;
+}
+.msg-content :deep(ol) {
+  list-style-type: decimal;
+}
+.msg-content :deep(ol ol) {
+  list-style-type: lower-alpha;
 }
 
 summary::-webkit-details-marker {
