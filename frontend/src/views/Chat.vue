@@ -51,8 +51,15 @@ async function loadConversation(id) {
     if (!resp.ok) return false;
     const data = await resp.json();
     currentConversationId.value = id;
-    messages.value = data.messages.map((m, i) => ({
-      id: `loaded-${i}`,
+    // Render in stable server order, keyed by each row's real database id so
+    // the v-for tracks identity (not list position) across re-fetches/polls.
+    // The sort is belt-and-suspenders in case the API ever returns rows out
+    // of order — the backend already orders by (created_at, id).
+    const ordered = data.messages
+      .slice()
+      .sort((a, b) => (a.id ?? 0) - (b.id ?? 0));
+    messages.value = ordered.map((m, i) => ({
+      id: m.id ?? `loaded-${i}`,
       role: m.role,
       content: m.content,
       sources: m.sources || [],
@@ -74,13 +81,20 @@ async function loadConversation(id) {
 
 async function selectConversation(id) {
   if (id === currentConversationId.value) return;
+  // Background any in-flight stream (it keeps generating + saving server-side),
+  // then open the chosen conversation and resume its stream if still live.
+  abortActiveStream();
   if (await loadConversation(id)) {
     router.replace({ name: "chat", params: { id } });
     if (isMobile.value) sidebarOpen.value = false;
+    resumePending(id);
   }
 }
 
 function newChat() {
+  // Background any in-flight stream — it finishes and saves on its own, and is
+  // waiting for you (live or complete) when you reopen that conversation.
+  abortActiveStream();
   currentConversationId.value = null;
   messages.value = [];
   userInput.value = "";
@@ -221,7 +235,10 @@ async function awaitPendingResponse(convId) {
   const msgs = messages.value;
   if (!msgs.length) return;
   const last = msgs[msgs.length - 1];
-  if (last.role === "assistant" && last.content && last.usage) return;
+  // A finalized assistant turn always carries usage — that, not the presence
+  // of text, is the reliable "this turn is done" signal. (Relying on order
+  // here is now safe: the backend returns messages in deterministic order.)
+  if (last.role === "assistant" && last.usage) return;
 
   // Ensure there's an assistant bubble to fill
   let assistantIdx = msgs.length - 1;
@@ -267,27 +284,263 @@ async function awaitPendingResponse(convId) {
   isLoading.value = false;
 }
 
-const onBeforeUnload = (e) => {
-  if (isLoading.value) e.preventDefault();
-};
-
 onMounted(async () => {
   window.addEventListener("keydown", onGlobalKeydown);
-  window.addEventListener("beforeunload", onBeforeUnload);
   fetchConversations();
   fetchUsage();
   const routeId = route.params.id;
   if (routeId) {
     const ok = await loadConversation(routeId);
     if (!ok) router.replace({ name: "home" });
-    else awaitPendingResponse(routeId);
+    else resumePending(routeId);
   }
 });
 onUnmounted(() => {
   window.removeEventListener("keydown", onGlobalKeydown);
-  window.removeEventListener("beforeunload", onBeforeUnload);
   stopTicker();
 });
+
+// --- streaming engine -------------------------------------------------------
+// A generation streams into a message OBJECT captured by reference (never a
+// list position), so the user can navigate away and the tokens never land in
+// the wrong conversation. activeController tracks the current foreground stream
+// so navigating away can abort the client read — the server keeps generating
+// and saving on its own (decoupled background thread), so nothing is lost.
+let activeController = null;
+const NARRATION_MAX = 400;
+
+function freshAssistantPlaceholder() {
+  return {
+    id: "pending-" + Date.now(),
+    role: "assistant",
+    content: "",
+    sources: [],
+    usage: null,
+    toolGroups: [],
+    toolsExpanded: false,
+    researching: false,
+    researchStart: null,
+    researchSeconds: null,
+    timestamp: null,
+  };
+}
+
+// Wipe an existing message's streamed fields so a resume replay rebuilds it
+// cleanly (the server replays the whole turn from the beginning).
+function resetStreamedFields(m) {
+  m.content = "";
+  m.sources = [];
+  m.toolGroups = [];
+  m.toolsExpanded = false;
+  m.researching = false;
+  m.researchStart = null;
+  m.researchSeconds = null;
+  m.isError = false;
+  m.usage = null;
+}
+
+function toolStartOn(msg, event) {
+  const step = {
+    toolId: event.tool_id,
+    tool: event.tool,
+    label: (toolLabels[event.tool] || ["Working"])[0],
+    input: event.input || {},
+    status: "running",
+    startTick: tick.value,
+    summary: null,
+  };
+  const groups = msg.toolGroups;
+  const current = groups[groups.length - 1];
+  if (groupStarters.has(event.tool) || !current) {
+    groups.push({
+      label: step.label,
+      tool: event.tool,
+      input: step.input,
+      status: "running",
+      steps: [step],
+    });
+  } else {
+    current.steps.push(step);
+    current.status = "running";
+  }
+}
+
+function toolDoneOn(msg, event) {
+  for (const group of msg.toolGroups) {
+    const step = group.steps.find((s) => s.toolId === event.tool_id);
+    if (step) {
+      step.status = event.is_error ? "error" : "done";
+      step.summary = event.summary;
+      if (group.steps.every((s) => s.status !== "running"))
+        group.status = "done";
+      break;
+    }
+  }
+}
+
+// Apply one parsed SSE event to a target assistant message. ctx carries the
+// per-stream narration buffer ({ pending }); hooks.onConversationId fires when
+// a brand-new conversation gets its id.
+function applyStreamEvent(event, msg, ctx, hooks = {}) {
+  switch (event.type) {
+    case "conversation_id":
+      hooks.onConversationId?.(event.conversation_id);
+      break;
+    case "sources":
+      msg.sources = event.sources;
+      break;
+    case "content":
+      // Text mid-research is buffered: short bursts are narration for the
+      // research card; past NARRATION_MAX we treat it as the real answer.
+      if (msg.researching) {
+        ctx.pending += event.text;
+        if (ctx.pending.length > NARRATION_MAX) {
+          msg.researching = false;
+          msg.content += ctx.pending;
+          ctx.pending = "";
+        }
+      } else {
+        msg.content += event.text;
+      }
+      break;
+    case "tool_start": {
+      // Text gathered before a tool call is research narration, not the
+      // answer — fold it into the card and clear the stage.
+      const note = (msg.content + ctx.pending).trim();
+      if (note) msg.toolGroups.push({ note, status: "done", steps: [] });
+      msg.content = "";
+      ctx.pending = "";
+      if (!msg.researchStart) msg.researchStart = Date.now();
+      msg.researching = true;
+      toolStartOn(msg, event);
+      break;
+    }
+    case "tool_done":
+      toolDoneOn(msg, event);
+      msg.synthTick = tick.value;
+      if (msg.researchStart)
+        msg.researchSeconds = Math.max(
+          1,
+          Math.round((Date.now() - msg.researchStart) / 1000),
+        );
+      break;
+    case "usage":
+      msg.usage = {
+        input_tokens: event.input_tokens,
+        output_tokens: event.output_tokens,
+        cache_read: event.cache_read_input_tokens || 0,
+        cache_write: event.cache_creation_input_tokens || 0,
+      };
+      break;
+    case "done":
+      msg.researching = false;
+      msg.content += ctx.pending; // a short final answer may sit in the buffer
+      ctx.pending = "";
+      break;
+    case "error":
+      msg.researching = false;
+      msg.toolGroups.forEach((g) => {
+        if (g.status === "running") g.status = "error";
+        g.steps.forEach((s) => {
+          if (s.status === "running") s.status = "error";
+        });
+      });
+      {
+        // Append, never assign: a mid-run failure must not destroy the partial
+        // answer already on screen. Only an answerless message is a pure error.
+        const notice = `Error: ${event.message}`;
+        msg.isError = !msg.content;
+        msg.content = msg.content ? `${msg.content}\n\n*${notice}*` : notice;
+      }
+      break;
+  }
+}
+
+// Read an SSE response body, invoking onEvent for each parsed `data:` frame.
+async function consumeSSE(response, onEvent) {
+  const reader = response.body.getReader();
+  const decoder = new TextDecoder();
+  let buffer = "";
+  while (true) {
+    const { value, done } = await reader.read();
+    if (done) break;
+    buffer += decoder.decode(value, { stream: true });
+    const frames = buffer.split("\n\n");
+    buffer = frames.pop();
+    for (const frame of frames) {
+      if (!frame.startsWith("data: ")) continue;
+      onEvent(JSON.parse(frame.slice(6)));
+    }
+  }
+}
+
+// Background the foreground stream: abort the client read (the server keeps
+// generating + saving) and free the composer so a new chat is usable.
+function abortActiveStream() {
+  if (activeController) {
+    const c = activeController;
+    activeController = null; // clear first so the aborted stream's finally is a no-op
+    c.abort();
+  }
+  isLoading.value = false;
+  stopTicker();
+}
+
+// Reconnect to an in-flight generation for convId and stream its remaining
+// tokens straight into the on-screen message. Falls back to the database poll
+// when nothing is live (already finished, or running on another worker).
+async function resumePending(convId) {
+  const msgs = messages.value;
+  if (!msgs.length) return;
+  const last = msgs[msgs.length - 1];
+  if (last.role === "assistant" && last.usage) return; // already finalized
+
+  let target;
+  if (last.role === "assistant") {
+    target = last;
+  } else {
+    msgs.push(freshAssistantPlaceholder());
+    target = msgs[msgs.length - 1];
+  }
+
+  const controller = new AbortController();
+  activeController = controller;
+  isLoading.value = true;
+  startTicker();
+  const ctx = { pending: "" };
+  let live = false;
+  try {
+    const resp = await fetch(`${baseUrl}/api/chat/stream/${convId}/live`, {
+      credentials: "include",
+      signal: controller.signal,
+    });
+    if (!resp.ok) throw new Error("resume unavailable");
+    await consumeSSE(resp, (event) => {
+      if (event.type === "idle") return; // nothing generating right now
+      if (!live) {
+        // First live event: discard the partial the DB load placed here and
+        // let the replay rebuild the turn, so content is never double-printed.
+        live = true;
+        resetStreamedFields(target);
+      }
+      applyStreamEvent(event, target, ctx);
+    });
+  } catch {
+    /* fall through to the poll fallback below */
+  } finally {
+    if (activeController === controller) {
+      activeController = null;
+      isLoading.value = false;
+      stopTicker();
+    }
+  }
+
+  // Nothing was streaming live and the user didn't navigate away — use the
+  // existing DB poll so a just-finished or cross-worker answer still resolves.
+  if (!live && !controller.signal.aborted) {
+    await awaitPendingResponse(convId);
+  }
+}
 
 async function sendMessage() {
   if (!userInput.value.trim() && pastedItems.value.length === 0) return;
@@ -337,65 +590,19 @@ async function sendMessage() {
     usage: null,
     timestamp: new Date().toISOString(),
   });
-  const lastIndex = messages.value.length - 1;
+  const assistantMsg = messages.value[messages.value.length - 1];
 
   userInput.value = "";
   pastedItems.value = [];
+  const controller = new AbortController();
+  activeController = controller;
   isLoading.value = true;
   startTicker();
   await resetInputHeights();
 
   placeQuestion(userMsgId);
 
-  // Tool events land in the message as they arrive, so the research card
-  // narrates progress in real time.
-  //
-  // Text that arrives mid-research is buffered silently: short bursts are
-  // narration destined for the card, and streaming them would jolt the
-  // screen for a sentence that vanishes moments later. Past this length we
-  // assume it is the actual answer and release it to the normal stream.
-  const NARRATION_MAX = 400;
-  let pending = "";
-
-  const toolStart = (event) => {
-    const step = {
-      toolId: event.tool_id,
-      tool: event.tool,
-      label: (toolLabels[event.tool] || ["Working"])[0],
-      input: event.input || {},
-      status: "running",
-      startTick: tick.value,
-      summary: null,
-    };
-
-    const groups = messages.value[lastIndex].toolGroups;
-    const current = groups[groups.length - 1];
-    if (groupStarters.has(event.tool) || !current) {
-      groups.push({
-        label: step.label,
-        tool: event.tool,
-        input: step.input,
-        status: "running",
-        steps: [step],
-      });
-    } else {
-      current.steps.push(step);
-      current.status = "running";
-    }
-  };
-
-  const toolDone = (event) => {
-    for (const group of messages.value[lastIndex].toolGroups) {
-      const step = group.steps.find((s) => s.toolId === event.tool_id);
-      if (step) {
-        step.status = event.is_error ? "error" : "done";
-        step.summary = event.summary;
-        if (group.steps.every((s) => s.status !== "running"))
-          group.status = "done";
-        break;
-      }
-    }
-  };
+  const ctx = { pending: "" };
 
   try {
     const body = { message: fullMessage };
@@ -408,6 +615,7 @@ async function sendMessage() {
       headers: { "Content-Type": "application/json" },
       credentials: "include",
       body: JSON.stringify(body),
+      signal: controller.signal,
     });
 
     if (response.status === 401) {
@@ -417,116 +625,40 @@ async function sendMessage() {
     }
     if (!response.ok) throw new Error(`Server error: ${response.status}`);
 
-    const reader = response.body.getReader();
-    const decoder = new TextDecoder();
-    let buffer = "";
-
-    while (true) {
-      const { value, done } = await reader.read();
-      if (done) break;
-
-      buffer += decoder.decode(value, { stream: true });
-      const frames = buffer.split("\n\n");
-      buffer = frames.pop();
-
-      for (const frame of frames) {
-        if (!frame.startsWith("data: ")) continue;
-        const event = JSON.parse(frame.slice(6));
-
-        if (event.type === "conversation_id") {
-          currentConversationId.value = event.conversation_id;
-          router.replace({ name: "chat", params: { id: event.conversation_id } });
-        } else if (event.type === "sources") {
-          messages.value[lastIndex].sources = event.sources;
-        } else if (event.type === "content") {
-          const msg = messages.value[lastIndex];
-          if (msg.researching) {
-            pending += event.text;
-            if (pending.length > NARRATION_MAX) {
-              msg.researching = false;
-              msg.content += pending;
-              pending = "";
-            }
-          } else {
-            msg.content += event.text;
+    await consumeSSE(response, (event) =>
+      applyStreamEvent(event, assistantMsg, ctx, {
+        onConversationId: (id) => {
+          // Adopt the new conversation's URL only if the user is still on the
+          // screen they sent from (a fresh "New chat"). If they've navigated
+          // away, leave their view alone — the answer keeps saving server-side.
+          if (controller.signal.aborted) return;
+          if (currentConversationId.value == null && route.params.id == null) {
+            currentConversationId.value = id;
+            router.replace({ name: "chat", params: { id } });
           }
-        } else if (event.type === "tool_start") {
-          const msg = messages.value[lastIndex];
-          // Text gathered before this tool call is research narration, not
-          // the answer — fold it into the card and clear the stage. Only
-          // text that nothing follows survives as the answer.
-          const note = (msg.content + pending).trim();
-          if (note) msg.toolGroups.push({ note, status: "done", steps: [] });
-          msg.content = "";
-          pending = "";
-          if (!msg.researchStart) msg.researchStart = Date.now();
-          msg.researching = true;
-          toolStart(event);
-        } else if (event.type === "tool_done") {
-          toolDone(event);
-          const msg = messages.value[lastIndex];
-          msg.synthTick = tick.value; // the between-tools phase starts here
-          if (msg.researchStart)
-            msg.researchSeconds = Math.max(
-              1,
-              Math.round((Date.now() - msg.researchStart) / 1000),
-            );
-        } else if (event.type === "usage") {
-          messages.value[lastIndex].usage = {
-            input_tokens: event.input_tokens,
-            output_tokens: event.output_tokens,
-            cache_read: event.cache_read_input_tokens || 0,
-            cache_write: event.cache_creation_input_tokens || 0,
-          };
-        } else if (event.type === "done") {
-          const msg = messages.value[lastIndex];
-          msg.researching = false;
-          // A short final answer may still sit in the narration buffer.
-          msg.content += pending;
-          pending = "";
-        } else if (event.type === "error") {
-          const msg = messages.value[lastIndex];
-          msg.researching = false;
-          msg.toolGroups.forEach((g) => {
-            if (g.status === "running") g.status = "error";
-            g.steps.forEach((s) => {
-              if (s.status === "running") s.status = "error";
-            });
-          });
-          // Append, never assign: a mid-run failure must not destroy the
-          // partial answer already on screen. Only an answerless message
-          // is a pure error and excluded from future history.
-          const notice = `Error: ${event.message}`;
-          msg.isError = !msg.content;
-          msg.content = msg.content ? `${msg.content}\n\n*${notice}*` : notice;
-        }
-      }
-    }
+        },
+      }),
+    );
   } catch {
+    if (controller.signal.aborted) return; // backgrounded — the server saves
     const errorText = "Sorry, I could not reach the server. Please try again";
-    if (lastIndex >= 0) {
-      const msg = messages.value[lastIndex];
-      msg.researching = false;
-      msg.toolGroups.forEach((g) => {
-        if (g.status === "running") g.status = "error";
-        g.steps.forEach((s) => {
-          if (s.status === "running") s.status = "error";
-        });
+    assistantMsg.researching = false;
+    assistantMsg.toolGroups.forEach((g) => {
+      if (g.status === "running") g.status = "error";
+      g.steps.forEach((s) => {
+        if (s.status === "running") s.status = "error";
       });
-      msg.isError = !msg.content;
-      msg.content = msg.content ? `${msg.content}\n\n*${errorText}*` : errorText;
-    } else {
-      messages.value.push({
-        id: (Date.now() + 1).toString(),
-        role: "assistant",
-        content: errorText,
-        isError: true,
-        timestamp: new Date().toISOString(),
-      });
-    }
+    });
+    assistantMsg.isError = !assistantMsg.content;
+    assistantMsg.content = assistantMsg.content
+      ? `${assistantMsg.content}\n\n*${errorText}*`
+      : errorText;
   } finally {
-    isLoading.value = false;
-    stopTicker();
+    if (activeController === controller) {
+      activeController = null;
+      isLoading.value = false;
+      stopTicker();
+    }
     fetchConversations();
     fetchUsage();
   }

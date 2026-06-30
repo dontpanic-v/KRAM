@@ -11,6 +11,7 @@ from psycopg2.extras import Json
 
 from database.connection import get_connection
 from models.schemas import ChatRequest, ChatResponse, Turn
+import services.live as live
 from services.agent import run, run_stream
 from services.auth import require_user
 
@@ -44,10 +45,21 @@ async def health_check():
 def _load_history(cur, conv_id):
     cur.execute(
         "SELECT role, content FROM messages "
-        "WHERE conversation_id = %s ORDER BY created_at;",
+        "WHERE conversation_id = %s AND content <> '' "
+        "ORDER BY created_at, id;",
         (conv_id,),
     )
-    return [Turn(role=r[0], content=r[1]) for r in cur.fetchall()]
+    turns = [Turn(role=r[0], content=r[1]) for r in cur.fetchall()]
+    # Drop trailing user turn(s) with no completed assistant reply. A
+    # concurrent request to the same conversation commits its user message and
+    # an empty assistant placeholder *before* generating; without this guard,
+    # a second request would feed the model an empty assistant message or two
+    # user messages in a row — both of which Bedrock rejects. The empty
+    # placeholder is already excluded by the content filter above; this removes
+    # the now-dangling user turn so history stays well-formed and alternating.
+    while turns and turns[-1].role == "user":
+        turns.pop()
+    return turns
 
 
 @router.post("/chat", response_model=ChatResponse)
@@ -89,12 +101,17 @@ async def chat_stream(req: ChatRequest, _user=Depends(require_user)):
             if not conv_id:
                 raise HTTPException(status_code=500, detail="Could not create conversation")
             history = []
-            conn.commit()
 
+        # The conversation (if new), the user message, and the assistant
+        # placeholder all commit together below. Committing them atomically
+        # means a failure mid-setup can't leave a phantom empty conversation.
         cur.execute(
-            "INSERT INTO messages(conversation_id, role, content) VALUES(%s, %s, %s);",
-            (conv_id, "user", req.message),
+            "INSERT INTO messages(conversation_id, role, content) "
+            "VALUES(%s, 'user', %s) RETURNING id;",
+            (conv_id, req.message),
         )
+        row = cur.fetchone()
+        user_msg_id = row[0] if row else None
 
         # Pre-insert assistant placeholder so partial content can be flushed
         cur.execute(
@@ -112,8 +129,10 @@ async def chat_stream(req: ChatRequest, _user=Depends(require_user)):
     finally:
         conn.close()
 
-    event_queue = asyncio.Queue()
     loop = asyncio.get_running_loop()
+    # Register this generation so a refreshed/returning client can reconnect
+    # and resume the stream (see GET /chat/stream/{id}/live).
+    gen = live.start(hash_id, loop)
 
     def _flush(mid, content):
         c = get_connection()
@@ -125,12 +144,18 @@ async def chat_stream(req: ChatRequest, _user=Depends(require_user)):
         finally:
             c.close()
 
-    def _finalize(mid, cid, uid, content, sources, usage):
+    def _finalize(mid, umid, cid, uid, content, sources, usage):
         c = get_connection()
         try:
             cr = c.cursor()
             if not content:
-                cr.execute("DELETE FROM messages WHERE id = %s;", (mid,))
+                # No answer was produced (error or empty generation). Drop the
+                # whole turn — the empty assistant placeholder AND its user
+                # message — so a reload shows a clean state and the dangling
+                # user turn can't poison the next request's history.
+                cr.execute(
+                    "DELETE FROM messages WHERE id IN (%s, %s);", (mid, umid)
+                )
             else:
                 cr.execute(
                     "UPDATE messages SET content = %s, sources = %s, usage = %s "
@@ -179,29 +204,74 @@ async def chat_stream(req: ChatRequest, _user=Depends(require_user)):
                         "cache_read_input_tokens": event.get("cache_read_input_tokens", 0),
                         "cache_creation_input_tokens": event.get("cache_creation_input_tokens", 0),
                     }
-                loop.call_soon_threadsafe(event_queue.put_nowait, event)
+                gen.publish(event)
 
                 now = time.monotonic()
                 if full_content and now - last_flush >= 2:
                     _flush(msg_id, full_content)
                     last_flush = now
         except Exception as e:
-            loop.call_soon_threadsafe(
-                event_queue.put_nowait,
-                {"type": "error", "message": str(e)},
-            )
+            gen.publish({"type": "error", "message": str(e)})
         finally:
-            _finalize(msg_id, conv_id, user_id, full_content, sources_data, usage_data)
-            loop.call_soon_threadsafe(event_queue.put_nowait, None)
+            _finalize(msg_id, user_msg_id, conv_id, user_id, full_content, sources_data, usage_data)
+            gen.finish()
+            live.end(hash_id, gen)
 
     threading.Thread(target=_generate_and_save, daemon=True).start()
 
     async def stream():
         yield f"data: {json.dumps({'type': 'conversation_id', 'conversation_id': hash_id})}\n\n"
-        while True:
-            event = await event_queue.get()
-            if event is None:
-                break
-            yield f"data: {json.dumps(event)}\n\n"
+        q = gen.subscribe()
+        try:
+            while True:
+                event = await q.get()
+                if event is None:
+                    break
+                yield f"data: {json.dumps(event)}\n\n"
+        finally:
+            gen.unsubscribe(q)
+
+    return StreamingResponse(stream(), media_type="text/event-stream")
+
+
+@router.get("/chat/stream/{conversation_id}/live")
+async def chat_stream_live(conversation_id: str, _user=Depends(require_user)):
+    """Reconnect to an in-progress generation and stream its remaining tokens.
+
+    Lets a refreshed or returning client resume a live answer smoothly instead
+    of polling the database. If nothing is generating for this conversation
+    (already finished, or running in another worker), emit a single 'idle'
+    event so the client falls back to loading the saved answer.
+    """
+    user_id = _user["id"]
+
+    conn = get_connection()
+    try:
+        cur = conn.cursor()
+        cur.execute(
+            "SELECT id FROM conversations WHERE hash_id = %s AND user_id = %s;",
+            (conversation_id, user_id),
+        )
+        if not cur.fetchone():
+            raise HTTPException(status_code=404, detail="Conversation not found")
+        cur.close()
+    finally:
+        conn.close()
+
+    gen = live.get(conversation_id)
+
+    async def stream():
+        if gen is None:
+            yield f"data: {json.dumps({'type': 'idle'})}\n\n"
+            return
+        q = gen.subscribe()
+        try:
+            while True:
+                event = await q.get()
+                if event is None:
+                    break
+                yield f"data: {json.dumps(event)}\n\n"
+        finally:
+            gen.unsubscribe(q)
 
     return StreamingResponse(stream(), media_type="text/event-stream")

@@ -18,7 +18,7 @@ def list_conversations(_user=Depends(require_user)):
         cur = conn.cursor()
         cur.execute(
             "SELECT hash_id, title, updated_at FROM conversations "
-            "WHERE user_id = %s ORDER BY updated_at DESC;",
+            "WHERE user_id = %s ORDER BY updated_at DESC, id DESC;",
             (_user["id"],),
         )
         rows = cur.fetchall()
@@ -45,16 +45,17 @@ def get_conversation(conv_id: str, _user=Depends(require_user)):
             raise HTTPException(status_code=404, detail="Conversation not found")
 
         cur.execute(
-            "SELECT role, content, sources, usage FROM messages "
-            "WHERE conversation_id = %s ORDER BY created_at;",
+            "SELECT id, role, content, sources, usage FROM messages "
+            "WHERE conversation_id = %s ORDER BY created_at, id;",
             (conv[0],),
         )
         msgs = [
             {
-                "role": r[0],
-                "content": r[1],
-                "sources": r[2] or [],
-                "usage": r[3],
+                "id": r[0],
+                "role": r[1],
+                "content": r[2],
+                "sources": r[3] or [],
+                "usage": r[4],
             }
             for r in cur.fetchall()
         ]

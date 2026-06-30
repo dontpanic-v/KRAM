@@ -39,6 +39,17 @@ async def lifespan(app):
 
     conn = get_connection()
     cur = conn.cursor()
+
+    # A prior process may have died mid-stream (generation runs in daemon
+    # threads), leaving committed-but-empty assistant placeholders
+    # (content=''). Nothing is writing them now, so sweep them — otherwise
+    # they render as blank bubbles and a reload polls them for ~60s waiting on
+    # an answer that will never arrive.
+    cur.execute("DELETE FROM messages WHERE role = 'assistant' AND content = '';")
+    if cur.rowcount:
+        print(f"Swept {cur.rowcount} orphaned empty assistant placeholder(s).")
+    conn.commit()
+
     cur.execute("SELECT count(*) FROM chunks;")
     row_count = cur.fetchone()[0]
     cur.close()
