@@ -21,11 +21,22 @@ onMounted(() => window.addEventListener("resize", onResize));
 onUnmounted(() => window.removeEventListener("resize", onResize));
 const usage = ref(null);
 
+// The one place that knows what a dead session means: forget the stale user
+// and send the app back to login. Every authenticated fetch below routes
+// through this on a 401 so a session that died between page load and the
+// user's first action (e.g. a Secure cookie that never actually persisted)
+// surfaces immediately instead of silently failing until sendMessage.
+function handleAuthFailure() {
+  auth.user = null;
+  router.push({ name: "login" });
+}
+
 async function fetchConversations() {
   try {
     const resp = await fetch(`${baseUrl}/api/conversations`, {
       credentials: "include",
     });
+    if (resp.status === 401) return handleAuthFailure();
     if (resp.ok) conversations.value = await resp.json();
   } catch {
     /* best-effort */
@@ -37,6 +48,7 @@ async function fetchUsage() {
     const resp = await fetch(`${baseUrl}/api/usage`, {
       credentials: "include",
     });
+    if (resp.status === 401) return handleAuthFailure();
     if (resp.ok) usage.value = await resp.json();
   } catch {
     /* best-effort */
@@ -48,6 +60,10 @@ async function loadConversation(id) {
     const resp = await fetch(`${baseUrl}/api/conversations/${id}`, {
       credentials: "include",
     });
+    if (resp.status === 401) {
+      handleAuthFailure();
+      return false;
+    }
     if (!resp.ok) return false;
     const data = await resp.json();
     currentConversationId.value = id;
@@ -619,8 +635,7 @@ async function sendMessage() {
     });
 
     if (response.status === 401) {
-      auth.user = null;
-      router.push({ name: "login" });
+      handleAuthFailure();
       return;
     }
     if (!response.ok) throw new Error(`Server error: ${response.status}`);

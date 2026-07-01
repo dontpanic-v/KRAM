@@ -1,7 +1,7 @@
 <script setup>
 import { ref } from "vue";
 import { useRouter } from "vue-router";
-import { auth } from "@/auth";
+import { auth, checkAuth } from "@/auth";
 
 const router = useRouter();
 const username = ref("");
@@ -31,9 +31,16 @@ async function login() {
       return;
     }
 
-    const user = await resp.json();
-    auth.user = user;
-    auth.checked = true;
+    // The login response body alone doesn't prove the browser kept the
+    // session cookie (e.g. a Secure cookie silently fails to persist over
+    // plain HTTP, or a proxy/tracking-prevention layer strips it). Re-check
+    // via a real cookie-authenticated request before trusting we're in.
+    const confirmedUser = await checkAuth();
+    if (!confirmedUser) {
+      error.value =
+        "Signed in, but the browser didn't keep the session. Check that the site is loaded over HTTPS and cookies aren't blocked.";
+      return;
+    }
     router.push("/");
   } catch {
     error.value = "Could not reach the server";
