@@ -10,9 +10,9 @@ from fastapi.responses import StreamingResponse
 from psycopg2.extras import Json
 
 from database.connection import get_connection
-from models.schemas import ChatRequest, ChatResponse, Turn
+from models.schemas import ChatRequest, Turn
 import services.live as live
-from services.agent import run, run_stream
+from services.agent import run_stream
 from services.auth import require_user
 
 router = APIRouter()
@@ -23,14 +23,17 @@ _limit_env = os.getenv("BUDGET_LIMIT")
 BUDGET_LIMIT = float(_limit_env) if _limit_env else None
 
 
-def _check_budget(cur):
+def _check_budget(cur, user_id):
     if BUDGET_LIMIT is None:
         return
+    # Per-user budget: one user can no longer exhaust everyone else's allowance,
+    # and each user is limited only by their own spend. NOTE: BUDGET_LIMIT now
+    # applies per user rather than as a single global cap.
     cur.execute("""
         SELECT COALESCE(
             SUM(input_tokens::float * %s + output_tokens::float * %s) / 1000000, 0
-        ) FROM usage_log;
-    """, (INPUT_COST_PER_M, OUTPUT_COST_PER_M))
+        ) FROM usage_log WHERE user_id = %s;
+    """, (INPUT_COST_PER_M, OUTPUT_COST_PER_M, user_id))
     row = cur.fetchone()
     spent = row[0] if row else 0
     if spent >= BUDGET_LIMIT:
@@ -62,11 +65,6 @@ def _load_history(cur, conv_id):
     return turns
 
 
-@router.post("/chat", response_model=ChatResponse)
-def chat(request: ChatRequest, _user=Depends(require_user)):
-    return run(request.message, request.history)
-
-
 @router.post("/chat/stream")
 async def chat_stream(req: ChatRequest, _user=Depends(require_user)):
     user_id = _user["id"]
@@ -75,7 +73,7 @@ async def chat_stream(req: ChatRequest, _user=Depends(require_user)):
     try:
         cur = conn.cursor()
 
-        _check_budget(cur)
+        _check_budget(cur, user_id)
 
         if req.conversation_id:
             cur.execute(

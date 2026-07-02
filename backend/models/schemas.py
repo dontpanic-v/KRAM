@@ -13,11 +13,6 @@ class ChatRequest(BaseModel):
         description="The question about Cambodian law"
     )
     conversation_id: Optional[str] = None
-    history: List[Turn] = Field(
-        default_factory=list,
-        max_length=8,
-        description="Recent conversation turns, oldest first"
-    )
 
 class ChunkSource(BaseModel):
     law_name: str

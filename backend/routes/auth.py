@@ -82,8 +82,8 @@ def usage(_user=Depends(require_user)):
             SELECT COALESCE(
                 SUM(input_tokens::float * %s + output_tokens::float * %s)
                 / 1000000, 0
-            ) FROM usage_log;
-        """, (INPUT_COST_PER_M, OUTPUT_COST_PER_M))
+            ) FROM usage_log WHERE user_id = %s;
+        """, (INPUT_COST_PER_M, OUTPUT_COST_PER_M, _user["id"]))
         row = cur.fetchone()
         spent = row[0] if row else 0
         cur.close()
