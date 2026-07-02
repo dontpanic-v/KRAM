@@ -128,7 +128,8 @@ LLM_TEMPERATURE=0.3
 LLM_MAX_TOKENS=8192
 ALLOWED_ORIGINS=http://localhost:5173
 BEDROCK_KEEPALIVE_SECONDS=240
-SESSION_SECRET=change-me-use-a-random-string
+# Required. Generate: python -c "import secrets; print(secrets.token_urlsafe(48))"
+SESSION_SECRET=<paste-a-generated-secret-at-least-32-chars>
 BUDGET_LIMIT=100
 ```
 

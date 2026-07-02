@@ -27,7 +27,7 @@ services:
       LLM_TIMEOUT: "120"
       LLM_TEMPERATURE: "0.3"
       LLM_MAX_TOKENS: "8192"
-      SESSION_SECRET: ${SESSION_SECRET}
+      SESSION_SECRET: "${SESSION_SECRET:?SESSION_SECRET must be set to a strong random value}"
 
   frontend:
     build: ./frontend
