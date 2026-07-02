@@ -14,6 +14,7 @@ from services.auth import (
     require_user,
     verify_password,
 )
+from services.ratelimit import rate_limit_login
 
 _limit_env = os.getenv("BUDGET_LIMIT")
 BUDGET_LIMIT = float(_limit_env) if _limit_env else None
@@ -27,7 +28,7 @@ class LoginRequest(BaseModel):
 
 
 @router.post("/login")
-def login(req: LoginRequest, response: Response):
+def login(req: LoginRequest, response: Response, _rl=Depends(rate_limit_login)):
     conn = get_connection()
     try:
         cur = conn.cursor()
