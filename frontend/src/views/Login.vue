@@ -59,7 +59,7 @@ async function login() {
         <div class="flex items-center gap-2.5">
           <span class="poly-logo shrink-0"></span>
           <span
-            class="text-[0.9375rem] font-bold tracking-[0.12em] uppercase text-[var(--color-ink)]"
+            class="text-[1.0625rem] font-bold tracking-[0.12em] uppercase text-[var(--color-ink)]"
           >
             Kram
           </span>
@@ -75,7 +75,7 @@ async function login() {
           >
             Welcome to Kram (ក្រម)
           </h1>
-          <p class="text-[0.9375rem] text-[var(--color-ink-muted)] mb-7">
+          <p class="text-[1.0625rem] text-[var(--color-ink-muted)] mb-7">
             Cambodian Legal Intelligence
           </p>
 
@@ -86,7 +86,7 @@ async function login() {
               placeholder="Username"
               autocomplete="username"
               :disabled="loading"
-              class="w-full h-12 px-3.5 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] text-base text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] outline-none transition-colors duration-150 focus:border-brand disabled:opacity-50"
+              class="w-full h-12 px-3.5 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] text-[1.125rem] text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] outline-none transition-colors duration-150 focus:border-brand disabled:opacity-50"
             />
             <input
               v-model="password"
@@ -95,12 +95,12 @@ async function login() {
               autocomplete="current-password"
               :disabled="loading"
               @keydown.enter.prevent="login"
-              class="w-full h-12 px-3.5 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] text-base text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] outline-none transition-colors duration-150 focus:border-brand disabled:opacity-50"
+              class="w-full h-12 px-3.5 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] text-[1.125rem] text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] outline-none transition-colors duration-150 focus:border-brand disabled:opacity-50"
             />
 
             <p
               v-if="error"
-              class="text-[0.8125rem] leading-[1.5] text-[#dc2626] m-0"
+              class="text-[0.9375rem] leading-[1.5] text-[#dc2626] m-0"
             >
               {{ error }}
             </p>
@@ -108,14 +108,14 @@ async function login() {
             <button
               type="submit"
               :disabled="loading || !username.trim() || !password"
-              class="w-full h-12 rounded-lg bg-brand text-white font-medium text-base border-0 cursor-pointer transition-colors duration-150 hover:bg-brand-dim disabled:opacity-40 disabled:cursor-not-allowed"
+              class="w-full h-12 rounded-lg bg-brand text-white font-medium text-[1.125rem] border-0 cursor-pointer transition-colors duration-150 hover:bg-brand-dim disabled:opacity-40 disabled:cursor-not-allowed"
             >
               {{ loading ? "Signing in..." : "Sign in" }}
             </button>
           </form>
 
           <p
-            class="mt-8 text-center text-[0.6875rem] tracking-[0.02em] text-[var(--color-ink-faint)]"
+            class="mt-8 text-center text-[0.8125rem] tracking-[0.02em] text-[var(--color-ink-faint)]"
           >
             Kram · Cambodian Legal Intelligence
           </p>

@@ -839,14 +839,14 @@ const suggestions = [
           </button>
           <span class="poly-mini-static shrink-0"></span>
           <span
-            class="text-[0.8125rem] font-bold tracking-[0.12em] uppercase text-[var(--color-ink)] hidden sm:inline"
+            class="text-[0.9375rem] font-bold tracking-[0.12em] uppercase text-[var(--color-ink)] hidden sm:inline"
           >
             Kram
           </span>
         </div>
         <span
           v-if="sessionCost > 0"
-          class="text-[0.6875rem] text-[var(--color-ink-faint)] tabular-nums"
+          class="text-[0.8125rem] text-[var(--color-ink-faint)] tabular-nums"
         >
           ${{ sessionCost.toFixed(4) }}
           <span v-if="sessionSaved > 0" class="text-emerald-400 hidden sm:inline">(-${{ sessionSaved.toFixed(4) }})</span>
@@ -875,7 +875,7 @@ const suggestions = [
             <PasteChips :items="pastedItems" @remove="removePasted" />
             <p
               v-if="inputError"
-              class="m-0 mb-2 text-[0.75rem] leading-[1.5] text-[#dc2626]"
+              class="m-0 mb-2 text-[0.875rem] leading-[1.5] text-[#dc2626]"
             >
               {{ inputError }}
             </p>
@@ -888,13 +888,13 @@ const suggestions = [
               :disabled="isLoading"
               placeholder="How can I help you today?"
               rows="3"
-              class="block w-full bg-transparent resize-none outline-none border-0 font-sans text-base leading-[1.65] text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] max-h-[15rem] overflow-y-hidden"
+              class="block w-full bg-transparent resize-none outline-none border-0 font-sans text-[1.125rem] leading-[1.65] text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] max-h-[15rem] overflow-y-hidden"
             ></textarea>
             <div
               class="flex items-center justify-between mt-2.5 pt-2 border-t border-[var(--color-border)]"
             >
               <span
-                class="text-[0.6875rem] tracking-[0.02em] select-none text-[var(--color-ink-faint)] hidden sm:inline"
+                class="text-[0.8125rem] tracking-[0.02em] select-none text-[var(--color-ink-faint)] hidden sm:inline"
               >
                 Kram · Cambodian Legal Intelligence
               </span>
@@ -924,7 +924,7 @@ const suggestions = [
               v-for="s in suggestions"
               :key="s.label"
               @click="userInput = s.label"
-              class="flex items-center gap-1.5 px-3 sm:px-3.5 py-1.5 rounded-full border border-[var(--color-border)] bg-transparent font-sans text-[0.75rem] sm:text-[0.8125rem] cursor-pointer text-[var(--color-ink-muted)] transition-colors duration-[120ms] hover:border-brand hover:text-[var(--color-ink)] text-left"
+              class="flex items-center gap-1.5 px-3 sm:px-3.5 py-1.5 rounded-full border border-[var(--color-border)] bg-transparent font-sans text-[0.875rem] sm:text-[0.9375rem] cursor-pointer text-[var(--color-ink-muted)] transition-colors duration-[120ms] hover:border-brand hover:text-[var(--color-ink)] text-left"
             >
               <svg
                 width="13"
@@ -978,12 +978,12 @@ const suggestions = [
                       class="w-44 text-left rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-2.5 cursor-pointer font-sans transition-colors duration-150 hover:border-brand/40"
                     >
                       <p
-                        class="m-0 text-[0.5625rem] leading-[1.6] text-[var(--color-ink-faint)] line-clamp-5 break-words"
+                        class="m-0 text-[0.625rem] leading-[1.6] text-[var(--color-ink-faint)] line-clamp-5 break-words"
                       >
                         {{ a.preview }}
                       </p>
                       <span
-                        class="inline-block mt-2 px-1.5 py-px rounded border border-[var(--color-border)] text-[0.5625rem] font-semibold tracking-[0.08em] uppercase text-[var(--color-ink-faint)]"
+                        class="inline-block mt-2 px-1.5 py-px rounded border border-[var(--color-border)] text-[0.625rem] font-semibold tracking-[0.08em] uppercase text-[var(--color-ink-faint)]"
                       >
                         Pasted
                       </span>
@@ -992,12 +992,12 @@ const suggestions = [
                   <template v-for="(a, ai) in msg.attachments" :key="'x-' + ai">
                     <div
                       v-if="a.expanded"
-                      class="w-full max-h-64 overflow-y-auto rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-3 text-[0.75rem] leading-[1.6] text-[var(--color-ink-muted)] whitespace-pre-wrap break-words"
+                      class="w-full max-h-64 overflow-y-auto rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-3 text-[0.875rem] leading-[1.6] text-[var(--color-ink-muted)] whitespace-pre-wrap break-words"
                     >{{ a.text }}</div>
                   </template>
                   <div
                     v-if="msg.content"
-                    class="bg-brand text-white px-4 py-2.5 rounded-[1.125rem] rounded-br-[0.25rem] text-[0.9375rem] sm:text-[0.9375rem] leading-[1.65]"
+                    class="bg-brand text-white px-4 py-2.5 rounded-[1.125rem] rounded-br-[0.25rem] text-[1.0625rem] leading-[1.65]"
                   >
                     {{ msg.content }}
                   </div>
@@ -1034,7 +1034,7 @@ const suggestions = [
                         <Transition name="word">
                           <span
                             :key="toolsSummaryLabel(msg)"
-                            class="text-[0.875rem] font-medium whitespace-nowrap"
+                            class="text-[1rem] font-medium whitespace-nowrap"
                             :class="msg.researching ? 'shimmer-text' : 'text-[var(--color-ink)]'"
                           >{{ toolsSummaryLabel(msg) }}</span>
                         </Transition>
@@ -1042,12 +1042,12 @@ const suggestions = [
 
                       <span
                         v-if="msg.researching && phaseDetail(msg)"
-                        class="text-[0.8125rem] text-[var(--color-ink-faint)] truncate max-w-[15rem]"
+                        class="text-[0.9375rem] text-[var(--color-ink-faint)] truncate max-w-[15rem]"
                       >{{ phaseDetail(msg) }}</span>
 
                       <span
                         v-if="!msg.researching && msg.researchSeconds"
-                        class="text-[0.75rem] text-[var(--color-ink-faint)] tabular-nums"
+                        class="text-[0.875rem] text-[var(--color-ink-faint)] tabular-nums"
                       >{{ msg.researchSeconds }}s</span>
 
                       <svg
@@ -1075,12 +1075,12 @@ const suggestions = [
                               <!-- narration the model wrote between tool calls -->
                               <div
                                 v-if="group.note"
-                                class="tool-step note pl-[22px] py-1 pr-2 text-[0.8125rem] leading-[1.6] text-[var(--color-ink-faint)]"
+                                class="tool-step note pl-[22px] py-1 pr-2 text-[0.9375rem] leading-[1.6] text-[var(--color-ink-faint)]"
                                 v-html="renderMarkdown(group.note)"
                               ></div>
 
                               <template v-for="step in group.steps" :key="step.toolId">
-                                <div class="tool-step relative flex items-center gap-2 min-w-0 py-[3px] pl-[22px] text-[0.875rem] leading-[1.5]">
+                                <div class="tool-step relative flex items-center gap-2 min-w-0 py-[3px] pl-[22px] text-[1rem] leading-[1.5]">
                                   <span class="absolute left-0 top-1/2 -translate-y-1/2 flex w-[11px] h-[11px] items-center justify-center rounded-full bg-[var(--color-bg)]">
                                     <span v-if="step.status === 'running'" class="node node-live"></span>
                                     <span v-else-if="step.status === 'done'" class="node node-done"></span>
@@ -1100,7 +1100,7 @@ const suggestions = [
                   <Transition name="fold">
                   <div
                     v-if="msg.content"
-                    class="msg-content m-0 text-base sm:text-[0.9375rem] leading-[1.75] text-[var(--color-ink)] [&_p]:mb-4 [&_p:last-child]:mb-0 [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:mb-4 [&_ol]:list-decimal [&_ol]:pl-5 [&_ol]:mb-4 [&_li]:mb-1 [&_strong]:font-semibold [&_h1]:text-xl [&_h1]:font-bold [&_h1]:mt-6 [&_h1]:mb-2 [&_h2]:text-lg [&_h2]:font-bold [&_h2]:mt-4 [&_h2]:mb-2 [&_h3]:text-base [&_h3]:font-bold [&_h3]:mt-3 [&_h3]:mb-1.5 [&_blockquote]:border-l-[3px] [&_blockquote]:border-brand/30 [&_blockquote]:pl-4 [&_blockquote]:text-[var(--color-ink-muted)] [&_blockquote]:my-4 [&_hr]:border-[var(--color-border-soft)] [&_hr]:my-4 [&_code]:bg-black/10 [&_code]:px-1 [&_code]:rounded [&_code]:font-mono [&_code]:text-[0.85em] [&_pre]:rounded-lg [&_pre]:p-3 sm:[&_pre]:p-4 [&_pre]:my-4 [&_pre]:overflow-x-auto [&_pre_code]:bg-transparent [&_pre_code]:p-0 [&_table]:w-full [&_table]:border-collapse [&_table]:my-4 [&_table]:text-[0.8125rem] [&_th]:bg-[var(--color-bg)] [&_th]:text-left [&_th]:font-semibold [&_th]:px-2 sm:[&_th]:px-3 [&_th]:py-2 [&_th]:border [&_th]:border-[var(--color-border-soft)] [&_td]:px-2 sm:[&_td]:px-3 [&_td]:py-2 [&_td]:border [&_td]:border-[var(--color-border-soft)]"
+                    class="msg-content m-0 text-[1.125rem] sm:text-[1.0625rem] leading-[1.75] text-[var(--color-ink)] [&_p]:mb-4 [&_p:last-child]:mb-0 [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:mb-4 [&_ol]:list-decimal [&_ol]:pl-5 [&_ol]:mb-4 [&_li]:mb-1 [&_strong]:font-semibold [&_h1]:text-[1.4375rem] [&_h1]:font-bold [&_h1]:mt-6 [&_h1]:mb-2 [&_h2]:text-[1.3125rem] [&_h2]:font-bold [&_h2]:mt-4 [&_h2]:mb-2 [&_h3]:text-[1.125rem] [&_h3]:font-bold [&_h3]:mt-3 [&_h3]:mb-1.5 [&_blockquote]:border-l-[3px] [&_blockquote]:border-brand/30 [&_blockquote]:pl-4 [&_blockquote]:text-[var(--color-ink-muted)] [&_blockquote]:my-4 [&_hr]:border-[var(--color-border-soft)] [&_hr]:my-4 [&_code]:bg-black/10 [&_code]:px-1 [&_code]:rounded [&_code]:font-mono [&_code]:text-[0.85em] [&_pre]:rounded-lg [&_pre]:p-3 sm:[&_pre]:p-4 [&_pre]:my-4 [&_pre]:overflow-x-auto [&_pre_code]:bg-transparent [&_pre_code]:p-0 [&_table]:w-full [&_table]:border-collapse [&_table]:my-4 [&_table]:text-[0.9375rem] [&_th]:bg-[var(--color-bg)] [&_th]:text-left [&_th]:font-semibold [&_th]:px-2 sm:[&_th]:px-3 [&_th]:py-2 [&_th]:border [&_th]:border-[var(--color-border-soft)] [&_td]:px-2 sm:[&_td]:px-3 [&_td]:py-2 [&_td]:border [&_td]:border-[var(--color-border-soft)]"
                     v-html="renderMarkdown(msg.content)"
                   ></div>
                   </Transition>
@@ -1122,7 +1122,7 @@ const suggestions = [
                     class="mt-3 pt-2.5 border-t border-[var(--color-border-soft)] group"
                   >
                     <summary
-                      class="text-[0.6875rem] font-semibold tracking-[0.06em] uppercase text-[var(--color-ink-faint)] cursor-pointer select-none list-none flex items-center gap-1"
+                      class="text-[0.8125rem] font-semibold tracking-[0.06em] uppercase text-[var(--color-ink-faint)] cursor-pointer select-none list-none flex items-center gap-1"
                     >
                       <svg
                         class="w-3 h-3 transition-transform duration-150 group-open:rotate-90"
@@ -1141,11 +1141,11 @@ const suggestions = [
                       <li
                         v-for="(src, idx) in msg.sources"
                         :key="idx"
-                        class="text-[0.8125rem] leading-[1.5] text-[var(--color-ink-muted)]"
+                        class="text-[0.9375rem] leading-[1.5] text-[var(--color-ink-muted)]"
                       >
                         <template v-if="src.law_name">
                           <span
-                            class="text-[0.6875rem] font-semibold uppercase tracking-[0.04em] text-[var(--color-ink-faint)] mr-1"
+                            class="text-[0.8125rem] font-semibold uppercase tracking-[0.04em] text-[var(--color-ink-faint)] mr-1"
                             >Law</span
                           >
                           {{ src.law_name }} · {{ src.section_title }} ·
@@ -1157,7 +1157,7 @@ const suggestions = [
 
                   <div
                     v-if="msg.usage"
-                    class="mt-1.5 flex items-center gap-2 sm:gap-3 flex-wrap text-[0.625rem] sm:text-[0.6875rem] text-[var(--color-ink-faint)] tabular-nums"
+                    class="mt-1.5 flex items-center gap-2 sm:gap-3 flex-wrap text-[0.75rem] sm:text-[0.8125rem] text-[var(--color-ink-faint)] tabular-nums"
                   >
                     <span>{{ msg.usage.input_tokens.toLocaleString() }} in</span>
                     <span>{{ msg.usage.output_tokens.toLocaleString() }} out</span>
@@ -1176,7 +1176,7 @@ const suggestions = [
                         msg.id === messages[messages.length - 1]?.id
                       )
                     "
-                    class="mt-2 text-[0.75rem] text-[var(--color-ink-faint)] italic"
+                    class="mt-2 text-[0.875rem] text-[var(--color-ink-faint)] italic"
                   >
                     Answered from general legal knowledge
                   </div>
@@ -1193,7 +1193,7 @@ const suggestions = [
             <PasteChips :items="pastedItems" @remove="removePasted" />
             <p
               v-if="inputError"
-              class="m-0 mb-2 text-[0.75rem] leading-[1.5] text-[#dc2626]"
+              class="m-0 mb-2 text-[0.875rem] leading-[1.5] text-[#dc2626]"
             >
               {{ inputError }}
             </p>
@@ -1206,7 +1206,7 @@ const suggestions = [
                 @keydown.enter.exact.prevent="sendMessage"
                 placeholder="Ask about Cambodian law..."
                 rows="1"
-                class="block flex-1 min-h-[1.75rem] bg-transparent resize-none outline-none border-0 font-sans text-base leading-[1.65] text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] max-h-[15rem] overflow-y-hidden"
+                class="block flex-1 min-h-[1.75rem] bg-transparent resize-none outline-none border-0 font-sans text-[1.125rem] leading-[1.65] text-[var(--color-ink)] placeholder:text-[var(--color-ink-muted)] max-h-[15rem] overflow-y-hidden"
               ></textarea>
               <button
                 @click="sendMessage"
@@ -1443,12 +1443,12 @@ const suggestions = [
 .msg-content :deep(pre code) {
   background: transparent;
   padding: 0;
-  font-size: 0.85rem;
+  font-size: 1rem;
   line-height: 1.6;
   color: inherit;
 }
 .msg-content :deep(code) {
-  font-size: 0.85rem;
+  font-size: 1rem;
 }
 
 /* Inline links */

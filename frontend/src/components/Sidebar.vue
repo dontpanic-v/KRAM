@@ -64,7 +64,7 @@ const grouped = computed(() => {
       :class="open ? 'px-4 pt-4 pb-2' : 'h-12 flex items-center justify-center'"
     >
       <div v-if="open" class="flex items-center justify-between mb-4">
-        <span class="text-lg font-bold tracking-tight text-[var(--color-ink)]">Kram</span>
+        <span class="text-[1.3125rem] font-bold tracking-tight text-[var(--color-ink)]">Kram</span>
         <div class="flex items-center gap-1">
           <button
             @click="emit('toggle')"
@@ -81,7 +81,7 @@ const grouped = computed(() => {
       <button
         v-if="open"
         @click="emit('new-chat')"
-        class="w-full flex items-center gap-2.5 px-2.5 py-2 rounded-lg text-[0.875rem] text-[var(--color-ink-muted)] bg-transparent border-0 font-sans cursor-pointer hover:bg-[var(--color-surface)] hover:text-[var(--color-ink)] transition-colors duration-150"
+        class="w-full flex items-center gap-2.5 px-2.5 py-2 rounded-lg text-[1rem] text-[var(--color-ink-muted)] bg-transparent border-0 font-sans cursor-pointer hover:bg-[var(--color-surface)] hover:text-[var(--color-ink)] transition-colors duration-150"
       >
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
           <path d="M12 5v14M5 12h14" />
@@ -118,13 +118,13 @@ const grouped = computed(() => {
     <div v-if="open" class="flex-1 overflow-y-auto px-2 pb-3 mt-1">
       <p
         v-if="grouped.length > 0"
-        class="text-[0.6875rem] font-medium text-[var(--color-ink-faint)] px-2.5 mb-1 mt-2 select-none uppercase tracking-[0.05em]"
+        class="text-[0.8125rem] font-medium text-[var(--color-ink-faint)] px-2.5 mb-1 mt-2 select-none uppercase tracking-[0.05em]"
       >
         Recents
       </p>
       <div v-for="group in grouped" :key="group.label" class="mt-3 first:mt-0">
         <p
-          class="text-[0.6875rem] font-medium text-[var(--color-ink-faint)] px-2.5 mb-1 select-none"
+          class="text-[0.8125rem] font-medium text-[var(--color-ink-faint)] px-2.5 mb-1 select-none"
         >
           {{ group.label }}
         </p>
@@ -135,7 +135,7 @@ const grouped = computed(() => {
         >
           <button
             @click="emit('select', c.id)"
-            class="w-full text-left px-2.5 py-2 rounded-lg text-[0.8125rem] leading-[1.5] border-0 bg-transparent font-sans cursor-pointer truncate transition-colors duration-150"
+            class="w-full text-left px-2.5 py-2 rounded-lg text-[0.9375rem] leading-[1.5] border-0 bg-transparent font-sans cursor-pointer truncate transition-colors duration-150"
             :class="
               c.id === currentId
                 ? 'bg-[var(--color-surface)] text-[var(--color-ink)]'
@@ -158,7 +158,7 @@ const grouped = computed(() => {
 
       <p
         v-if="grouped.length === 0"
-        class="mt-6 text-center text-[0.8125rem] text-[var(--color-ink-faint)]"
+        class="mt-6 text-center text-[0.9375rem] text-[var(--color-ink-faint)]"
       >
         No conversations yet
       </p>
@@ -180,8 +180,8 @@ const grouped = computed(() => {
           class="absolute bottom-full mb-1.5 left-2 right-2 bg-[var(--color-surface)] border border-[var(--color-border)] rounded-xl shadow-lg overflow-hidden z-10"
         >
           <div class="px-3.5 py-2.5 flex items-center justify-between">
-            <span class="text-[0.75rem] text-[var(--color-ink-muted)]">Usage</span>
-            <span class="text-[0.8125rem] tabular-nums text-[var(--color-ink)]">
+            <span class="text-[0.875rem] text-[var(--color-ink-muted)]">Usage</span>
+            <span class="text-[0.9375rem] tabular-nums text-[var(--color-ink)]">
               ${{ (usage?.spent ?? 0).toFixed(2) }}
               <template v-if="usage?.limit">
                 <span class="text-[var(--color-ink-faint)]">/ ${{ usage.limit.toFixed(0) }}</span>
@@ -191,7 +191,7 @@ const grouped = computed(() => {
           <div class="border-t border-[var(--color-border)]">
             <button
               @click="menuOpen = false; emit('logout')"
-              class="w-full text-left px-3.5 py-2.5 text-[0.8125rem] text-[var(--color-ink-muted)] bg-transparent border-0 font-sans cursor-pointer hover:bg-[var(--color-bg)] hover:text-[var(--color-ink)] transition-colors duration-150 flex items-center gap-2"
+              class="w-full text-left px-3.5 py-2.5 text-[0.9375rem] text-[var(--color-ink-muted)] bg-transparent border-0 font-sans cursor-pointer hover:bg-[var(--color-bg)] hover:text-[var(--color-ink)] transition-colors duration-150 flex items-center gap-2"
             >
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4M16 17l5-5-5-5M21 12H9" />
@@ -209,14 +209,14 @@ const grouped = computed(() => {
         :class="open && 'hover:bg-[var(--color-surface)] px-2 py-1.5'"
       >
         <span
-          class="w-8 h-8 rounded-full bg-brand text-white text-[0.8125rem] font-semibold flex items-center justify-center shrink-0"
+          class="w-8 h-8 rounded-full bg-brand text-white text-[0.9375rem] font-semibold flex items-center justify-center shrink-0"
         >
           {{ initial }}
         </span>
         <template v-if="open">
           <div class="flex-1 min-w-0 text-left">
-            <p class="text-[0.8125rem] font-medium text-[var(--color-ink)] m-0 truncate">{{ user?.username }}</p>
-            <p class="text-[0.6875rem] text-[var(--color-ink-faint)] m-0">{{ user?.role || 'user' }}</p>
+            <p class="text-[0.9375rem] font-medium text-[var(--color-ink)] m-0 truncate">{{ user?.username }}</p>
+            <p class="text-[0.8125rem] text-[var(--color-ink-faint)] m-0">{{ user?.role || 'user' }}</p>
           </div>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="text-[var(--color-ink-faint)] shrink-0">
             <path d="M7 15l5 5 5-5M7 9l5-5 5 5" />

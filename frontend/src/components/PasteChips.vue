@@ -22,12 +22,12 @@ defineEmits(["remove"]);
         </svg>
       </button>
       <p
-        class="m-0 text-[0.5625rem] leading-[1.6] text-[var(--color-ink-faint)] line-clamp-5 break-words"
+        class="m-0 text-[0.625rem] leading-[1.6] text-[var(--color-ink-faint)] line-clamp-5 break-words"
       >
         {{ p.preview }}
       </p>
       <span
-        class="inline-block mt-2 px-1.5 py-px rounded border border-[var(--color-border)] text-[0.5625rem] font-semibold tracking-[0.08em] uppercase text-[var(--color-ink-faint)]"
+        class="inline-block mt-2 px-1.5 py-px rounded border border-[var(--color-border)] text-[0.625rem] font-semibold tracking-[0.08em] uppercase text-[var(--color-ink-faint)]"
       >
         Pasted
       </span>
