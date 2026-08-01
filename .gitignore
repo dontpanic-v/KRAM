@@ -27,6 +27,9 @@ backend/data/*
 # Source PDFs (large, not for git)
 manuals/
 
+# Docs / notes (internal, not shipped)
+docs/
+
 # Temp / scratch
 temp/
 markdown/
