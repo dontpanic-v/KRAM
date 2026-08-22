@@ -1,6 +1,8 @@
 # Kram (ក្រម)
 
-A Cambodian legal information system. Citizens, businesses, and researchers ask natural-language questions about Cambodian law and receive AI-generated answers grounded in the actual legal texts, with article-level source citations.
+AI-powered Cambodian legal information system. Ask questions about Cambodian law in plain language and get answers grounded in the actual legal texts, with article-level citations.
+
+Built on a retrieval-augmented generation (RAG) architecture — forked from a general-purpose RAG project and adapted for Cambodian law. Designed for citizens, businesses, and researchers.
 
 ## Tech Stack
 
@@ -184,4 +186,4 @@ Make Cambodian law accessible to every citizen. Current focus is legal texts, wi
 
 ## License
 
-Internal project — not for redistribution.
+GPL-3.0 — see [LICENSE](LICENSE).
